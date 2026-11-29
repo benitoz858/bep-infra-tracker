@@ -1,0 +1,112 @@
+{
+  "submissions": [
+    {
+      "url": "https://mprnews.org/story/2026/11/19/minneapolis-mayor-jacob-frey-vetoes-data-center-ordinance-denial-of-police-chief-nominee",
+      "title": "Minneapolis mayor vetoes council's data center ordinance, denial of his police chief nominee",
+      "publisher": "MPR News",
+      "publicationDate": "2026-11-19",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Minneapolis City Council approved new data center regulations on a 7-6 vote",
+      "suggestedProjectName": null,
+      "note": "SITING RESTRICTION: Minneapolis City Council passed an ordinance (7-6, Nov 12) requiring case-by-case council approval of any new data center, confining new centers to existing buildings in two downtown zoning districts. Mayor Frey vetoed it Nov 19, calling it a 'de facto ban'; council needs 9 votes to override (has 7) and had a special session scheduled Nov 20, just before the existing citywide moratorium expired Nov 21. I could not confirm the outcome of that override vote or what rule (if any) is now in effect — worth a human check of post-Nov-20 Minneapolis coverage before logging a final restriction status.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.kttc.com/2026/11/17/rochester-city-council-approves-one-year-pause-data-centers/",
+      "title": "Rochester City Council approves one-year pause on data centers",
+      "publisher": "KTTC",
+      "publicationDate": "2026-11-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "the interim ordinance passes 5-1 after public hearing",
+      "suggestedProjectName": null,
+      "note": "SITING RESTRICTION: Rochester, Minnesota city council approved a one-year moratorium on new data center development via interim ordinance, 5-1, after a public hearing (8 of 10 speakers supported it). City staff said there are no pending data center applications in Rochester currently. Adds to a wave of Minnesota municipal pauses this year (Eagan, Minneapolis, Inver Grove Heights, St. Cloud, Lansing).",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10891678",
+      "title": "Donghae issues building permit for GS Group's first-phase AI data center at Bukpyeong 2nd General Industrial Complex",
+      "publisher": "The Korea Herald (Herald Corp)",
+      "publicationDate": "2026-10-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "the permit covers a 100 MW facility, the first phase of GS Group's planned 2.4 GW AI data center",
+      "suggestedProjectName": "GS Group Donghae AI Data Center Campus (Bukpyeong)",
+      "note": "New, untracked project. Donghae city (Gangwon Province, South Korea) issued a building permit for a 100 MW facility — the first building within GS Group's planned 1.2 GW first phase of a larger 2.4 GW AI data center campus (second 1.2 GW phase targeted 2029). GS's own estimate of total investment including GPUs/memory runs 30-120 trillion won (~$21-84B); GS's direct capex commitment is the lower 30 trillion won figure — treat 120T won as a loose ceiling, not confirmed capex. Separately, Korean press (Seoul Economic Daily, Korea Herald) reported a groundbreaking around Nov 28, 2026, which I could not independently verify — worth a follow-up check since it would be the more current status.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 100,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "First-phase building permit issued by Donghae city government, as reported by local/trade press; permit document itself not directly reviewed"
+        },
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 2400,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "GS Group's stated full-campus target across two 1.2 GW phases (2028, 2029); planning figure, not yet built or permitted in full"
+        }
+      ]
+    },
+    {
+      "url": "https://www.blackridgeresearch.com/news-releases/giga-energy-signs-usd-1-billion-10-year-lease-for-60-mw-ai-data-center-in-hunt-county-us",
+      "title": "Giga Energy Signs $1 Billion, 10-Year Lease for 60 MW AI Data Center in Hunt County, US",
+      "publisher": "BlackRidge Research",
+      "publicationDate": "2026-11-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Houston-based Giga Energy has signed a 10-year lease agreement valued at approximately $1 billion",
+      "suggestedProjectName": "Giga Energy Project Marl (Hunt County, Texas)",
+      "note": "New, untracked project. Giga Energy (Houston) signed a 10-year, ~$1B lease with an undisclosed US AI cloud tenant for a 60 MW, closed-loop-cooled (no municipal/groundwater) data center in Hunt County, Texas; the company calls it Project Marl, Reuters calls it Project Clay. IMPORTANT: the $1B figure is stated lease revenue over 10 years, NOT construction capex — do not record it as capex per house rules. Tenant is undisclosed. Construction reportedly started July 2026; service targeted spring 2027.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 60,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated in company lease announcement as covered press release; primary company statement not directly reviewed"
+        }
+      ]
+    },
+    {
+      "url": "https://www.itpro.com/infrastructure/data-centres/microsoft-pulls-plug-on-essex-data-center-development-over-power-supply",
+      "title": "Microsoft pulls plug on Essex data center development over power supply",
+      "publisher": "ITPro",
+      "publicationDate": "2026-10-16",
+      "sourceType": "NEWS_ARTICLE",
+      "projectId": null,
+      "suggestedProjectName": "Nscale Loughton",
+      "note": "STATUS CHANGE on tracked project 'Nscale Loughton' (Essex, UK; tracked as ANNOUNCED, ~90MW estimated, Microsoft/GB300 tenant). Reported mid-October 2026 (exact date approximate — multiple outlets place it the week of Oct 13-17; please verify against the original Telegraph/Reuters report): Microsoft withdrew as anchor tenant, reportedly because UK Power Networks told Nscale the site's grid connection — originally targeted for 2027 — may not be available until the early-to-mid 2030s. Nscale says it remains committed to Loughton and is exploring alternative (e.g. on-site) power. I could not confirm a live project ID via the tracker API (see note in report below), so please match this to the existing Nscale Loughton record manually rather than trusting any auto-match. This is older than the usual 24-72h window but flagged because it materially changes a tracked project's near-term outlook and does not appear reflected in the current project status.",
+      "excerpt": "UK Power Networks ... won't be able to supply enough power to the site until the early to mid-2030s",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.hpcwire.com/aiwire/2026/10/02/jera-dell-and-rhaelm-partner-to-scale-ai-infrastructure-in-japan/",
+      "title": "JERA, Dell and RHAELM Partner to Scale AI Infrastructure in Japan",
+      "publisher": "HPCwire / AIwire",
+      "publicationDate": "2026-10-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "JERA will supply 400 MW of power capacity for 15-25 years",
+      "suggestedProjectName": "JERA-Dell-RHAELM AI Data Center, Chiba, Japan",
+      "note": "New, untracked project, flagged despite being older than the usual 24-72h window because it is a large ($15B class), strategically notable behind-the-meter build with no fresher same-scale news found this cycle. Non-binding MOU (not yet a binding contract) among JERA (power, land adjacent to its Chiba Thermal Power Station), Dell (compute/Dell AI Factory), and RHAELM (developer/operator/financing, with Apollo Global Management as financing partner). Power is described as up to 400 MW behind-the-meter from the adjacent LNG plant (4.38 GW total station output), 15-25 year supply agreement. Target: phased start ~2028, full 400MW by 2029. ~$15B total investment cited across land/power/construction/compute, described as the first phase of a larger multi-site, multi-gigawatt Japan buildout (one FT report cites $140B long-term, unconfirmed by me).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 400,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Ceiling figure stated in non-binding MoU, phased in by 2029 per company statements relayed in press coverage"
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 15000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Total estimated investment across land, power infrastructure, construction and AI compute per company statements relayed in press coverage; non-binding MoU stage"
+        }
+      ]
+    }
+  ]
+}
