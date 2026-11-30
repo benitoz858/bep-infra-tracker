@@ -1,0 +1,64 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.neom.com/en-us/newsroom/HUMAIN-and-DataVolt-to-develop-AI-data-center-in-NEOM",
+      "title": "HUMAIN partners with DataVolt to jointly develop 100MW of a 360MW AI data center project in NEOM",
+      "publisher": "NEOM",
+      "publicationDate": "2026-08-31",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "HUMAIN partners with DataVolt to jointly develop 100MW of a 360MW AI data center project in NEOM",
+      "projectId": "datavolt-oxagon-ai-factory-neom",
+      "note": "AUDIT: tracker status is ANNOUNCED with only the Feb-2025 1.5GW full-campus target on file vs NEOM/HUMAIN's 2026-08-31 announcement that construction has broken ground on a concretely-scoped 360MW first phase (100MW co-developed by HUMAIN), targeted operational 2028 — recommend status -> UNDER_CONSTRUCTION and add a 360MW first-phase estimate alongside the existing 1.5GW full-build figure; basis (IT vs site power) is not stated by the source.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 360,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "NEOM primary announcement: first phase is 360 MW AI-ready data-center capacity (100MW co-developed by HUMAIN), construction under way, targeted operational 2028. Basis: unclear (not explicitly split IT load vs site power)."
+        }
+      ]
+    },
+    {
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-announces-successful-energization-sweetwater-1",
+      "title": "IREN Announces Successful Energization of Sweetwater 1",
+      "publisher": "IREN",
+      "publicationDate": "2026-05-01",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "successful energization of its 1.4GW Sweetwater 1 data center site in Texas",
+      "projectId": "iren-sweetwater",
+      "note": "AUDIT: metrics.csv methodology field labels the 1.4GW Sweetwater 1 (and thus the 2GW combined-hub estimate) as 'Basis: IT load'. The source describes energization of the site's high-voltage substation connecting to ERCOT — a grid/site-power milestone — with IT load explicitly ramping later as data centers are built/commissioned in phases. No source states 1.4GW/2GW as critical IT load. Recommend correcting the basis label from 'IT load' to 'site/grid power (unclear — company has not defined the metric)' and downgrading confidence from HIGH to MEDIUM; numeric value (2000MW combined) unchanged.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 2000,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "IREN's release describes the 1.4GW Sweetwater 1 figure as substation/grid-connection energization to ERCOT, not IT load; IT capacity ramps later in phases per the same release. Basis: site/grid power, unclear whether IT load — company has not defined the metric. Sweetwater 2 adds 600MW for the 2GW combined hub total."
+        }
+      ]
+    },
+    {
+      "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+      "title": "OpenAI Stargate Abilene — Epoch AI Data Centers directory",
+      "publisher": "Epoch AI",
+      "publicationDate": "2026-11-01",
+      "sourceType": "INDUSTRY_REPORT",
+      "excerpt": "824 MW of IT power... with the jump tied to Epoch marking buildings 7 and 8 as operational",
+      "projectId": "stargate-abilene-texas",
+      "note": "AUDIT: tracker's live ESTIMATED metric row for this site is 421 MW IT (dated ~May 2026, 'Buildings 1-4 operational') vs Epoch AI's directory entry now (updated ~Nov 1 2026) estimating 824 MW IT with 8 buildings live — nearly double. This is an analyst estimate, not an operator statement, so it should NOT replace the operator-sourced confirmedMw=200 (Oracle, Apr 2026, still uncontradicted); it should instead update/supersede the stale 421 MW ESTIMATED metric row. Basis: IT load per Epoch's own framing.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 824,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Basis: IT load (satellite/analyst-derived). Epoch AI directory estimate as of ~Nov 1 2026, cite as analyst estimate only — not an operator confirmation. Supersedes the tracker's stale 421 MW Epoch estimate row."
+        }
+      ]
+    }
+  ]
+}
