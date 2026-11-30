@@ -1,0 +1,91 @@
+{
+  "submissions": [
+    {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "title": "Investing in Wyoming's infrastructure, energy and workforce",
+      "publisher": "Google",
+      "publicationDate": "2026-11-05",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "a long-term, $17 billion investment in Wyoming's infrastructure, energy and workforce",
+      "suggestedProjectName": "Google Cheyenne / Switchgrass (Laramie County, Wyoming)",
+      "note": "New project, not currently tracked (distinct from the already-tracked Prometheus Hyperscale Evanston site in Uinta County). Google announced a $17B, air-cooled data center campus in the Switchgrass Industrial Park near Cheyenne, with partners Tallgrass Energy, Black Hills Energy, AEP and Related Digital; targeted full build-out 2031. Secondary reporting cites a ~702 MW Bloom Energy fuel-cell (with carbon capture) power source and a 2.7 GW design figure, but those MW/GW numbers are NOT in Google's own post, so left blank here pending primary confirmation. Capex is site capex, not IT load.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly in Google's own announcement as a long-term $17 billion investment"
+        }
+      ]
+    },
+    {
+      "url": "https://lambda.ai/blog/lambda-to-invest-33-billion-in-alabama-with-new-data-center",
+      "title": "Lambda to build new data center in Lowndes County, Alabama, investing more than $33 billion in state",
+      "publisher": "Lambda",
+      "publicationDate": "2026-11-04",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "investing more than $33 billion in state",
+      "suggestedProjectName": "Lambda Project Red Clay (Lowndes County, Alabama)",
+      "note": "New project, not currently tracked. Lambda confirmed as end-user/anchor tenant for the 'Red Clay Technology Center Campus' (aka Project Red Clay), a ~4-building, ~800-acre campus developed by Cloverleaf Infrastructure near U.S. 80 in Lowndes County. Secondary sources give capacity as either ~1 GW (Baxtel) or 1,500 MW (Cleanview) -- conflicting and not in Lambda's own post, so power left blank. Alabama Power supply still needs regulatory approval. Risk flag: the Lowndes County Commission's 3-2 vote (Oct 13) granting a $1.15B tax abatement is now the subject of a second lawsuit (Protect Lowndes County + Alabama Rivers Alliance) alleging Open Meetings/Open Records Act violations -- worth watching for a possible status change.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 33100000000,
+          "unit": "USD",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly in Lambda's own announcement as the estimated investment in Alabama"
+        }
+      ]
+    },
+    {
+      "url": "https://idahocapitalsun.com/?p=33208",
+      "title": "Boise City Council approves 6-month moratorium on large data center construction",
+      "publisher": "Idaho Capital Sun",
+      "publicationDate": "2026-11-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "voted unanimously Tuesday night to place a six-month moratorium on the construction of large new data centers",
+      "note": "SITING RESTRICTION: Boise, Idaho City Council voted unanimously (standing-room-only hearing, 100+ attendees) to impose an immediate 6-month moratorium on new large data center construction applications, proposed by Mayor Lauren McLean to let the city study hyperscale impacts before further approvals. No specific tracked project named as the trigger in this coverage.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://ksl.com/article/51646605/salt-lake-city-passes-6-month-pause-on-data-centers-seeks-future-adjustments",
+      "title": "Salt Lake City passes 6-month pause on data centers, seeks future adjustments",
+      "publisher": "KSL.com",
+      "publicationDate": "2026-11-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "adopted an ordinance enacting a temporary zoning regulation to pause the construction of new data centers for up to 180 days",
+      "note": "SITING RESTRICTION: Salt Lake City Council passed a temporary (up to 180-day) pause on new data center construction on a 6-0 vote (one member absent), added to the agenda without an advance public hearing. Coverage ties the timing to opposition over a proposed Northpoint-area data center; council staff say that specific project could still proceed under existing zoning, so the pause may not actually stop it. Some outlets (Salt Lake Tribune) headline this as a 'ban,' which overstates its legal effect -- it is a temporary zoning pause, not a permanent prohibition.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.azfamily.com/2026/11/17/spacex-plans-50b-data-center-campus-cochise-county/",
+      "title": "SpaceX plans $50B data center campus in Cochise County",
+      "publisher": "AZFamily (KTVK/KPHO)",
+      "publicationDate": "2026-11-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "SpaceX plans $50B data center campus in Cochise County",
+      "suggestedProjectName": "SpaceX/xAI Cochise County Campus (Willcox, Arizona)",
+      "note": "New project, not currently tracked. SpaceXAI affiliate 'Tombstone Resources LLC' filed a special-use permit application (case SU26-22) with Cochise County, AZ for up to 9 data center buildings on ~747 acres near Willcox Playa, plus a 24 GWh battery storage system. Reported figures (6 GW at full build-out, $50B investment, $74B combined with a Texas site) come from the applicant/press, and Cochise County's own materials note the 6GW figure is applicant-supplied and NOT independently verified -- treat power/capex claims below as estimates, not confirmed. NOTHING IS APPROVED: Planning & Zoning Commission hearing is scheduled for Dec 9, 2026, and a ~2,400-signature petition opposes the permit. Flag for a human look rather than treating as a done deal.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 6000,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Applicant-stated full-build-out demand figure in county permit filing, explicitly flagged by the county as not independently verified"
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 50000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Reported investment figure attributed to the company by press coverage of the permit application; no primary filing or company statement confirms this number directly"
+        }
+      ]
+    }
+  ]
+}
