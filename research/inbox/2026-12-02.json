@@ -1,0 +1,24 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.fox4news.com/news/denton-passes-90-day-moratorium-new-data-center-developments",
+      "title": "Denton passes 90-day moratorium on new data center developments",
+      "publisher": "FOX 4 News Dallas-Fort Worth (KDFW)",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "note": "SITING RESTRICTION: Denton, TX city council voted 6-0 on 2026-12-01 to pause new commercial data center development applications, building permits, and utility service agreements for 90 days, citywide plus Denton Municipal Electric's and the water/wastewater service territories. Extendable to 180 days after a March 2027 hearing. Explicitly does NOT apply to already-approved projects, including the tracked project 'Core Scientific Denton' (slug core-scientific-denton-coreweave in this repo's data/projects.json), which may continue building/operating unaffected. Corroborated by multiple independent outlets (Denton Record-Chronicle, WFAA, Community Impact) reporting the same 6-0 outcome and scope. This session's network sandbox blocked WebFetch to every external domain (DNS/proxy denial, not specific to this site), so the excerpt below is the article's own headline rather than a body sentence verified by direct fetch — please confirm exact wording against the source before promoting. No projectId attached because the live tracker API (tracker.bepresearch.com) was also unreachable from this sandbox, so this agent could not map tracked names to database IDs this run; a human reviewer should link this to the Core Scientific Denton record manually if relevant.",
+      "excerpt": "Denton passes 90-day moratorium on new data center developments",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://wjla.com/news/local/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology",
+      "title": "Companies sue Loudoun County for $344 million over data center, substation denials",
+      "publisher": "WJLA (ABC7 Washington)",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "note": "SITING RESTRICTION: Quantum Park LLC ($184M claimed) and Ox LLC ($160M claimed) filed suit against the Loudoun County, VA Board of Supervisors over an Oct. 20, 2026 rejection of a two-data-center rezoning application (Quantum Park) and a separate substation application denial (Ox), citing comprehensive-plan inconsistency and grid-strain concerns. Both denials predate, and the suits follow, the Board's Nov. 17, 2026 vote to pause new data center development and substation applications countywide for one year, applied retroactively to Sept. 15, 2026 — a new siting restriction with an active legal challenge. Corroborated across WJLA, Winchester Star, and Patch with consistent figures (one aggregator, VoltGrid News, reports $334M instead of $344M — treat the $10M discrepancy as unresolved). Not matched to any project already tracked in this database. This session's network sandbox blocked WebFetch to every external domain, so the excerpt is the article headline, not a body sentence confirmed by direct fetch — please verify exact wording and the $334M/$344M discrepancy against primary court filings or the source article before promoting.",
+      "excerpt": "Companies sue Loudoun County for $344 million over data center, substation denials",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
