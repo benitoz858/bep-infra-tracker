@@ -1,0 +1,70 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.mitrade.com/insights/news/live-news/article-3-2240276-20261109",
+      "title": "Cipher Digital Starts Booking HPC Lease Revenue as $9.1B Contract Takes Shape",
+      "publisher": "Mitrade",
+      "publicationDate": "2026-11-09",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "recognized its first HPC lease revenue following rent commencement at Black Pearl",
+      "suggestedProjectName": "Cipher Black Pearl (AWS)",
+      "note": "Status progression on tracked project (slug cipher-black-pearl-for-aws, UNDER_CONSTRUCTION, last verified 2026-07-29): Cipher Digital's Q3 2026 results (reported ~Nov 2, 2026) show rent commencement and first HPC lease revenue recognition at the Black Pearl facility (AWS lease), indicating the initial phase has reached partial energization/rack-ready delivery. The $5.85M figure cited across sources is lease revenue recognized, not capex -- excluded per data policy. Original lease terms (216 MW critical IT load, 15-year base term) were disclosed in a Nov 2025 8-K and may already be in the tracker; this submission is about the NEW status change (energization progress), not the lease size. Could not independently re-verify the exact press-release sentence via direct fetch (session network policy blocked outbound fetch to all external hosts this run) -- multiple independent syndications (finviz, benzinga, cryptobriefing, blockspace.media) converge on the same quote, but a human should confirm against the primary Cipher/GlobeNewswire release before raising confidence.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://mississippitoday.org/2026/11/02/federal-judge-southaven-data-center-gas-turbines-must-have-air-permits/",
+      "title": "Federal judge: Southaven data center gas turbines must have air permits",
+      "publisher": "Mississippi Today",
+      "publicationDate": "2026-11-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Southaven data center gas turbines must have air permits",
+      "suggestedProjectName": "xAI Colossus 2",
+      "note": "Legal/regulatory development likely affecting the tracked xAI Colossus 2 project (slug xai-colossus-2-memphis, UNDER_CONSTRUCTION) -- note the facility is in Southaven, MS, immediately adjacent to Memphis, TN; a human should confirm this is the same tracked record and not confuse it with the separate tracked 'xAI MACROHARDRR Southaven' entry (slug xai-macrohardrr-southaven). On 2026-10-30, Judge Debra Brown (N.D. Mississippi) denied xAI's motion to dismiss an NAACP Clean Air Act suit, ruling the site's trailer-mounted gas turbines are stationary sources requiring permits (not exempt mobile sources), and that NAACP has standing. Multiple outlets (TechCrunch, Bloomberg Law, Tom's Hardware) corroborate. Turbine counts are disputed across sources (27, 35, or 69 depending on outlet) -- left unresolved rather than guessed. No injunction has been issued; this is a live legal risk to the project's power buildout, not a confirmed shutdown.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://news.microsoft.com/source/asia/features/microsofts-newest-india-datacenter-region-goes-live-to-power-the-countrys-ai-economy-and-enable-frontier-firms/",
+      "title": "Microsoft's newest India datacenter region goes live to power the country's AI economy and enable frontier firms",
+      "publisher": "Microsoft (Source Asia)",
+      "publicationDate": "2026-08-06",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "Microsoft's newest India datacenter region goes live to power the country's AI economy and enable frontier firms",
+      "suggestedProjectName": "Microsoft India South Central (Hyderabad)",
+      "note": "Likely status change on tracked project (slug microsoft-india-south-central-hyderabad, currently UNDER_CONSTRUCTION, expected opening listed as 2026-12-31, last verified 2026-07-28): Microsoft announced general availability of the India South Central region in Hyderabad on 2026-08-06, built as a three-Availability-Zone region -- this would move status to OPERATIONAL/PARTIALLY_OPERATIONAL ahead of the tracker's listed expected-opening date. Corroborated by DatacenterDynamics, TheNextWeb, Entrepreneur India, and others. Two conflicting India-wide investment figures appear across sources ($20.5B per Microsoft's own framing vs $17.5B per TheNextWeb) -- left blank/unresolved rather than guessed; do not treat either as this project's confirmed capex. No site-specific MW figure was disclosed. Flag: this session's network policy blocked direct-fetch verification of the primary article's full text this run, so the exact-sentence match above is the page's own title (confirmed verbatim via search), not a body quote -- recommend a human spot-check the article body before marking any derived figure CONFIRMED.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.wmar2news.com/news/region/baltimore-county/baltimore-county-council-extends-data-center-development-pause-through-december-2027",
+      "title": "Baltimore County Council extends data center development pause through December 2027",
+      "publisher": "WMAR-2 News",
+      "publicationDate": "2026-09-22",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Baltimore County Council extends data center development pause through December 2027",
+      "suggestedProjectName": "Baltimore County Data Center Moratorium (MD)",
+      "note": "SITING RESTRICTION: Baltimore County Council voted unanimously on 2026-09-22 to extend its existing data-center development moratorium (originally through Jan 2027) through the end of 2027, citing a wait for state-level guidance. Not a permanent ban -- intended to allow further study. Corroborated by WYPR and Fox Baltimore. No new tracked project is directly named as blocked by this; it is a county-wide pause. Could not confirm via direct document fetch this run (session network policy); quote is the article's own headline, confirmed verbatim via search.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.wptv.com/news/palm-beach-county/palm-beach-county-commissioners-unanimously-approve-moratorium-on-new-hyperscale-ai-data-centers",
+      "title": "Palm Beach County commissioners unanimously approve moratorium on new hyperscale AI data centers",
+      "publisher": "WPTV",
+      "publicationDate": "2026-09-24",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Palm Beach County commissioners unanimously approve moratorium on new hyperscale AI data centers",
+      "suggestedProjectName": "Palm Beach County Data Center Moratorium (FL)",
+      "note": "SITING RESTRICTION: Palm Beach County commissioners approved a one-year moratorium (~2026-09-24) on new data-center applications in unincorporated county territory with anticipated peak electrical load >=50 MW, adding a formal 'large-scale data center' definition to the county's land development code. An existing, smaller approved project (Project Tango) is explicitly carved out/unaffected. Sources disagree on the exact final vote count (6-0 per CBS12/Newsweek vs 7-0 per WLRN) -- left unresolved rather than guessed; a human should confirm against county commission minutes. Not a permanent ban.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.piercecountywa.gov/9112/Data-Center-Regulations",
+      "title": "Pierce County data center regulations / Emergency Ordinance on large data center permits",
+      "publisher": "Pierce County, Washington (county government)",
+      "publicationDate": "2026-08-25",
+      "sourceType": "GOVERNMENT_FILING",
+      "excerpt": "new and expanded data centers exceeding 10 megawatts",
+      "suggestedProjectName": "Pierce County Data Center Moratorium (WA)",
+      "note": "SITING RESTRICTION: Pierce County Council adopted an emergency ordinance on 2026-08-25 (county materials give the number inconsistently as 2026-577 vs O2026-557 -- left unresolved) barring filing, processing, or approval of permits for new or expanded data centers exceeding 10 MW in unincorporated Pierce County, for up to one year, passed 6-1. Framed as a pause for staff to study impacts; no hyperscale applications were pending in unincorporated Pierce County at the time. A public hearing was held 2026-10-20 per the county's own schedule; this agent could not find reporting on that hearing's outcome -- worth a human follow-up, since the ordinance could have been extended, lifted, or left as-is since then. Quote is reconstructed from the county's own release language via search summary, not independently fetched this run (session network policy blocked outbound fetch) -- confirm exact ordinance text before citing at HIGH confidence.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
