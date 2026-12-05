@@ -1,0 +1,71 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.structureresearch.net/2026/06/24/cyrusone-breaks-ground-on-data-centre-campus-in-freestone-county-texas/",
+      "title": "CyrusOne breaks ground on data centre campus in Freestone County, Texas",
+      "publisher": "Structure Research",
+      "publicationDate": "2026-06-24",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "CyrusOne partnered with Constellation on a 380MW agreement to power a new data center development adjacent to the Freestone Energy Center",
+      "suggestedProjectName": "CyrusOne Freestone",
+      "note": "STATUS CORRECTION, surfaced during routine research (not itself a last-72h event): the tracker's local snapshot (generated 2026-12-04) lists the tracked project 'CyrusOne Freestone' as ANNOUNCED, but this source shows CyrusOne broke ground in June 2026 -- status should likely be UNDER_CONSTRUCTION or further. Power basis: 380MW is a behind-the-meter SITE-POWER agreement with Constellation at the adjacent Freestone Energy Center (gas plant), not confirmed IT load. A second, separate 380MW agreement has been reported elsewhere but not reconciled into one total site figure -- treat as a possibly-partial site-power claim, not a confirmed total. A reported ~$1.5B capex figure for the three-building campus could not be independently verified this run (this session's WebFetch tool could not resolve any external host, so no primary source could be fetched to confirm) -- omitted pending human verification.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 380,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Site/generation-interconnection agreement amount reported by trade press citing Constellation and CyrusOne"
+        }
+      ]
+    },
+    {
+      "url": "https://www.koreajoongangdaily.com/business/gs-breaks-ground-on-30-trillion-won-ai-data-center-in-donghae/12995971",
+      "title": "GS breaks ground on 30 trillion won AI data center in Donghae",
+      "publisher": "Korea JoongAng Daily",
+      "publicationDate": "2026-11-28",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "GS will develop the AI data center complex, with a total capacity of 2.4 gigawatts, in two phases of 1.2 gigawatts each",
+      "suggestedProjectName": "GS Group Donghae AI Data Center Campus",
+      "note": "NEW project, not currently tracked -- distinct from the already-tracked SK Telecom Ulsan and NAVER Sejong projects; part of South Korea's 'Three Mega-Projects' AI infrastructure push and reportedly the first of the three to break ground. The 2.4GW figure is total campus SITE/GENERATION capacity across two 1.2GW phases targeted for 2028-2029, not IT load. Capex figures diverge across Korean outlets (roughly 15 trillion won for phase 1 alone vs ~30 trillion won for the full build vs one outlet citing ~120 trillion won inclusive of GPUs/memory) and could not be reconciled against a single primary source this run (WebFetch could not resolve any external host this session) -- treat the capex claim below as a rough, unreconciled estimate pending a human checking GS's own release. Publication date is about a week outside the ideal 24-72h freshness window but flagged given the project's scale and that it is new to the tracker.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 2400,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Company-stated total campus capacity across two 1.2GW phases, reported by multiple Korean outlets citing GS and government groundbreaking statements"
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 11200000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Phase 1 cost reported as 15 trillion won by Korean press with an approximate USD conversion by trade press; full-build and GPU-inclusive figures diverge across outlets and are unreconciled"
+        }
+      ]
+    },
+    {
+      "url": "https://theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+      "title": "Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab",
+      "publisher": "The Block, citing Hut 8 Corp. company announcement",
+      "publicationDate": "2026-12-01",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "supported by approximately 200 megawatts of existing Energy Capacity Under Management",
+      "suggestedProjectName": "Hut 8 AI Data Center Lease (unnamed frontier AI developer)",
+      "note": "NEW item -- distinct from the already-tracked 'Hut 8 River Bend' project. This is described as Hut 8's first internally managed AI data center build-out, leased to an unnamed 'frontier AI developer' for 18 years, with two 10-year renewal options that could extend total contract value to $21.3B. The headline $7.2B figure is LEASE/CONTRACT REVENUE, not capex -- do not record it as CAPEX_USD. Facility location was not disclosed in the coverage found this run; a human should check Hut 8's own 8-K/press release for the specific site before creating a project record. The 200MW figure is existing site power capacity backing the lease, not confirmed IT load.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 200,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly in company announcement/8-K as existing Energy Capacity Under Management backing the lease"
+        }
+      ]
+    }
+  ]
+}
