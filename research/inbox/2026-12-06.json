@@ -1,0 +1,47 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+      "title": "Google's $17B data center: 450 jobs, tax relief plan, power bill pledge",
+      "publisher": "WRDW (NBC Augusta)",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google announced it will invest $17 billion in a new data center campus in Columbia County, Georgia",
+      "suggestedProjectName": "Google Columbia County, Georgia Data Center Campus",
+      "note": "NEW PROJECT, not currently tracked. Owner: Google/Alphabet. Location: Columbia County (near Augusta), Georgia, USA. Capex basis only - no MW/GW figure disclosed in any source found; multiple outlets explicitly note the announcement gave no megawatt figure and no utility terms with Georgia Power. ~450 long-term jobs; separate local tax deal reported at roughly $40M/year to the county for 7 years (unverified, not submitted as a claim). IMPORTANT: this is a distinct project from Google's separate ~$17B Wyoming data center announced the prior month - do not merge the two. CAVEAT: this sandbox could not reach blog.google or any external host via WebFetch/curl to verify the quote verbatim against Google's own press release; the excerpt is the most precise figure-bearing phrasing surfaced by search across WRDW, AJC, and Khaleej Times. A human should re-verify the exact wording against Google's primary announcement before treating this as a confirmed verbatim quote.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Investment figure stated in company announcement as reported across multiple news outlets (WRDW, AJC, Khaleej Times); not independently re-confirmed against Google's own press release due to this session's network access limits"
+        }
+      ]
+    },
+    {
+      "url": "https://wsmv.com/2026/12/03/nashville-zoo-sees-historic-win-zoning-board-blocks-planned-data-center-nearby-unanimous-vote/",
+      "title": "Nashville Zoo sees win as zoning board blocks planned data center nearby in unanimous vote",
+      "publisher": "WSMV (Nashville)",
+      "publicationDate": "2026-12-03",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "The Metro Board of Zoning Appeals ruled, voting 5-0 in favor of an appeal levied by the zoo against the data center",
+      "suggestedProjectName": "DC Blox Nashville Data Center (blocked)",
+      "note": "SITING RESTRICTION: Nashville/Davidson County Metro Board of Zoning Appeals voted 5-0 to uphold the Nashville Zoo's appeal, blocking DC Blox's proposed data center on zoning grounds - the board found DC Blox could not rely on older zoning rules, and the current zoning code expressly prohibits data-center use in this district. Not yet final; DC Blox may appeal in court. A reported project value of ~$700M appears only in a single secondary headline (TechRadar) and was not corroborated, so no capex claim is submitted. This project was not previously tracked. CAVEAT: WebFetch/curl could not reach any external host in this sandbox to pull the primary docket record or verify the quote verbatim; cross-checked against Fox17 and Axios Nashville coverage of the same vote, but a human should verify exact wording against the Board of Zoning Appeals record before treating it as confirmed verbatim.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council approves 90-day moratorium on data centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Denton's City Council approved a 90-day pause on new data center development on December 1, 2026, by a 6-0 vote",
+      "note": "SITING RESTRICTION: Denton, Texas City Council passed a 90-day moratorium (extendable once to 180 days) on new data center applications, building permits, and utility service agreements, effective 2026-12-01. Texas law required a 3/4 council supermajority to impose it, and bars the city from re-imposing one for 2 years after it lapses. Reviewer note: the tracker already carries 'Core Scientific Denton' (status: PARTIALLY_OPERATIONAL per the 2026-12-05 snapshot) in Denton, TX - no projectId is supplied here because this sandbox could not reach the live API to resolve the project's actual database ID (see summary). Multiple sources (Community Impact, Fox 4, NBC DFW) confirm the moratorium explicitly EXEMPTS Core Scientific and WAHA/Qumulus AI as previously-approved projects on city-owned property, so this does NOT change that project's tracked status - it is general jurisdiction-level context, not tied to a specific project, and is included for siting-risk awareness on future Denton submissions. CAVEAT: WebFetch/curl could not reach any external host in this sandbox to pull the council's ordinance/minutes directly or verify the quote verbatim; cross-checked against Fox 4 News and NBC DFW coverage of the same vote, but a human should verify exact wording before treating it as confirmed verbatim.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    }
+  ]
+}
