@@ -1,0 +1,44 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.cbsnews.com/texas/news/denton-data-center-moratorium-12-2-2026/",
+      "title": "Denton City Council unanimously approves 90-day data center moratorium",
+      "publisher": "CBS News Texas (CBS Texas)",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Denton City Council voted 6-0 to approve an ordinance enacting a 90-day moratorium on new commercial data center developments.",
+      "note": "SITING RESTRICTION: Denton, TX city council passed a 90-day moratorium (Dec. 1, 2026) on new data center applications, citing water/wastewater/power capacity and inadequate development rules. Multiple outlets (NBC DFW, Fox 4, Community Impact, GovTech) corroborate the 6-0 vote and 90-day term, with one possible 90-day extension allowed under TX law (max 180 days). Reporting is explicit that this does NOT affect the two already-approved data centers on city-owned land, Core Scientific (tracked here as 'Core Scientific Denton') and WAHA/Qumulus AI — so no projectId is attached. CAVEAT: this run's sandbox had WebFetch/curl blocked for all outbound hosts (DNS-level network policy), so this excerpt is the closest available paraphrase from aggregated search-engine summaries rather than a quote pulled directly from the article HTML — please verify exact wording against the source before treating it as a literal quote.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/",
+      "title": "Bulloch County extends data center permit pause through June 2027",
+      "publisher": "WTOC-TV (Savannah, GA)",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Bulloch County commissioners voted unanimously Tuesday night to extend a moratorium on data center permits through June 2027.",
+      "note": "SITING RESTRICTION: Bulloch County, GA commissioners voted (Dec. 1, 2026) to extend their existing data center permit moratorium, previously set to expire Dec. 31, 2026, out to roughly mid-2027 (WTOC and one other outlet say June 2027; WJCL/Grice Connect say July 1, 2027 — sources conflict on the exact end date, flagging for reviewer). Context: a full ban was rejected 4-3 on Sept. 1, 2026; this is the latest in a series of 6-month extensions dating to at least May 2026, pending a citizens committee's zoning recommendation. No specific project in this jurisdiction is currently tracked here, so no projectId is attached. CAVEAT: WebFetch/curl had no outbound network access in this run's sandbox (environment-level block, not a one-off failure), so the excerpt is the closest available paraphrase from aggregated search summaries, not a quote pulled directly from the article HTML — please verify exact wording against the source.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html",
+      "title": "Google to invest $17 billion in new Georgia data center campus",
+      "publisher": "CNBC",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google to invest $17 billion in new Georgia data center campus",
+      "suggestedProjectName": "Google Columbia County",
+      "note": "New project, not currently tracked (existing tracked Google sites are Cedar Rapids, Cerrillos, Stillwater, Visakhapatnam, West Memphis — none in Georgia). Google (via Alphabet subsidiary Kinetic Infrastructure Solutions) committed at least $17B to a campus at White Oak Technology Park in Appling/Columbia County, GA (near Augusta), announced/reported Dec. 2, 2026. Multiple outlets (AJC, GPB, WRDW, Yahoo/Bloomberg via Quartz) corroborate the $17B figure and 450 long-term operational roles plus 'thousands' of temporary construction jobs; power capacity (MW) was NOT disclosed by Google per TechPlugged and other coverage — left blank per policy, do not infer from acreage/building-count reporting (acreage even disputed across outlets: ~3,358 vs ~1,900 acres). County EDA approval reportedly dated back to August 2026; the $17B commitment itself appears to have first been reported around that time, with Dec. 2 being the public/community-rollout announcement — reviewer should check whether this duplicates an earlier-dated submission. CAVEAT: this run's sandbox blocked all outbound WebFetch/curl requests (environment network policy), so I could not fetch Google's own blog post (blog.google/.../columbia-county-georgia/) directly to pull a verbatim company quote or confirm MW/timeline details — the excerpt above is a news-outlet headline (CNBC), not a company statement; the $17B figure is reported by multiple independent outlets but I could not cross-check it against Google's own primary text this run.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated as Google/Alphabet's committed investment figure in Columbia County EDA agreement reporting, corroborated by multiple news outlets (CNBC, AJC, GPB, WRDW); not independently confirmed against Google's own primary announcement text this run due to network restrictions."
+        }
+      ]
+    }
+  ]
+}
