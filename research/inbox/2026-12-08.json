@@ -1,0 +1,41 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+      "title": "Google's $17B data center: 450 jobs, tax relief plan, power bill pledge",
+      "publisher": "WRDW-TV (Gray Media, Augusta GA)",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google announced a $17 billion investment to build a new data center campus in Columbia County, Georgia",
+      "suggestedProjectName": "Google Columbia County (Harlem/Augusta, Georgia)",
+      "note": "NEW PROJECT, not currently tracked (checked data/projects.json snapshot; existing Google entries are Cedar Rapids, Stillwater, Visakhapatnam, West Memphis — none in Georgia). Google (Will Conkling, Director of Power for the Americas) announced a $17B campus near Harlem, outside Augusta, on 2026-12-02; press event reported 450 permanent 'operational jobs' plus thousands of construction jobs, $7.5M in local community funding, and $15M statewide energy-bill funding. Georgia Power separately stated 1.9 GW of electricity demand has been approved for the site, but Conkling would not confirm that figure on the record — treat the MW claim as utility-sourced, not company-confirmed. No construction timeline or IT load disclosed; Georgia PSC approval still pending. CAVEAT: this session's outbound network blocked direct article fetch (WebFetch/curl both refused for this and most hosts), so the excerpt above is reconstructed from multiple secondary WebSearch summaries of the Dec 2 coverage (WRDW, AJC, GPB, WABE, TechStartups, Construction Review) rather than a verbatim pull of the primary article — please verify exact wording against the source link before accepting.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Company-stated investment figure at Dec 2 2026 press event; HIGH would require direct primary-source confirmation given this session could not fetch the original article"
+        },
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1900,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Georgia Power stated 1.9 GW of electricity demand approved for the site; Google itself declined to confirm this figure"
+        }
+      ]
+    },
+    {
+      "url": "https://www.govtech.com/artificial-intelligence/denton-texas-approves-data-center-development-moratorium",
+      "title": "Denton, Texas, Approves Data Center Development Moratorium",
+      "publisher": "GovTech (e.Republic)",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "only by imposing a moratorium can the City implement adequate regulations to govern this type of commercial development",
+      "note": "SITING RESTRICTION: Denton, TX City Council voted 6-0 on 2026-12-01 to adopt a 90-day moratorium halting acceptance/processing of new commercial data center development applications, building permits, and utility service agreements citywide, citing water/sewer capacity constraints. Reported as the first such pause in the Dallas-Fort Worth area. Does NOT affect Denton's two previously approved large-scale projects (Core Scientific, WAHA/Qumulus AI) — no projectId attached since this is a city-wide rule, not tied to one tracked project; a reviewer may want to link it to those two if tracked. Council can extend once via a second public hearing in March 2027, which would run the pause to 180 days (~2027-05-31). Excerpt is the ordinance's stated rationale as quoted by GovTech; corroborated by Community Impact, CBS News Texas, and Denton Record-Chronicle, but this session could not WebFetch the primary ordinance text directly (outbound network to most hosts was blocked), so please verify exact wording against the source link.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
