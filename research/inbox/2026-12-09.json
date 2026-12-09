@@ -1,0 +1,71 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.azfamily.com/2026/12/05/spacex-asks-cochise-county-rezone-another-600-acres-data-center-project/",
+      "title": "SpaceX asks Cochise County to rezone another 600 acres for data center project",
+      "publisher": "AZFamily (CBS 5 Phoenix)",
+      "publicationDate": "2026-12-05",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "SpaceX asked the county to rezone another 600 acres, nearly doubling the size of the project",
+      "suggestedProjectName": "SpaceX AI Campus / Colossus 3 (Cochise County, AZ)",
+      "note": "SITING RESTRICTION: Cochise County's Planning & Zoning Commission holds its vote today (Dec 9, 2pm local) on a special-use permit for SpaceX's reported ~$50B AI campus near Willcox. Originally filed for 747 acres; on Dec 5, days before the vote, SpaceX asked to add ~600 more acres, nearly doubling the footprint (public comment had already closed on the original application). County staff recommended approval with 13 conditions, including a cap of 15 acre-feet/year on routine water use and a ban on groundwater for industrial cooling. Arizona AG Kris Mayes asked the commission to delay pending state/federal review (rejected by the county) and says she will push a data-center moratorium bill next legislative session. Vote outcome was NOT yet reported as of research time today — treat this as a pending/scheduled event, not a confirmed status change, and check for today's result before acting on it. Dedup against the live tracker could not be checked this run: the tracker API (tracker.bepresearch.com) was unreachable from this sandbox (DNS/proxy blocked both curl and WebFetch).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 50000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Widely reported ~$50B figure for the campus in secondary press coverage; not traced to a SpaceX primary statement in the sources reviewed"
+        }
+      ]
+    },
+    {
+      "url": "https://letsdatascience.com/news/dayone-plans-5-billion-euro-data-center-campus-in-portugal-766d5ddf",
+      "title": "DayOne Plans €5 Billion Data Center Campus in Portugal",
+      "publisher": "Let's Data Science",
+      "publicationDate": "2026-12-07",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Singapore-based DayOne Data Centers plans to invest about €5 billion ($5.8 billion) in a data center campus in Pego, Portugal",
+      "suggestedProjectName": "DayOne Pego Data Center Campus",
+      "note": "New international AI datacenter announcement (company statement dated Mon Dec 7, 2026): DayOne Data Centers (Singapore) will build a 3-phase, up-to-440MW campus on the site of Portugal's former Pego coal plant, with the Municipality of Abrantes; operations targeted for 2029, plus local commitments (digital-inclusion programs, retraining ex-coal-plant workers). The 440MW figure appears to be total planned campus capacity across all 3 phases, not a confirmed IT-load number — basis not stated by the company in the sources reviewed, so treat as site/nameplate until a primary release clarifies. Could not cross-check against DayOne's own press release directly — WebFetch to external sites was blocked network-wide in this sandbox this run, so this relies on secondary reporting of the company statement. Also could not check this against the live tracker for an existing entry (API unreachable).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 5000000000,
+          "unit": "EUR",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Company statement (€5B, reported as ~$5.8B) relayed by news outlet"
+        },
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 440,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Reported as maximum capacity across all 3 build phases; IT-load vs. site-power basis not specified in the source"
+        }
+      ]
+    },
+    {
+      "url": "https://finviz.com/news/430793/applied-digital-announces-proposed-offering-of-149-billion-of-senior-secured-notes-to-fund-a-data-center-at-delta-forge-1",
+      "title": "Applied Digital Announces Proposed Offering of $1.49 Billion of Senior Secured Notes to Fund a Data Center at Delta Forge 1",
+      "publisher": "Applied Digital (press release)",
+      "publicationDate": "2026-12-07",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "intends to use the net proceeds from the offering to fund the development and construction of a 150 MW (critical IT load) data center building",
+      "suggestedProjectName": "Delta Forge 1 (Boyce, Louisiana)",
+      "note": "Financing update, not a new capex disclosure: Applied Digital subsidiary APLD ComputeCo 4 LLC proposed $1.49B of senior secured notes (due 2031, Rule 144A private placement to qualified institutional buyers) to fund a 150MW critical-IT-load building at Delta Forge 1 in Boyce, LA, and to repay a bridge loan dated Nov 20, 2026. Three subsidiaries guarantee the notes; offering was not yet priced/closed as of research time, so terms could change. One secondary outlet (unconfirmed, single source) reports the building is pre-leased to a Meta subsidiary on a 15-year term — flagging as an unverified signal rather than including it as a claim; a human should check Applied Digital's SEC filings directly. If Delta Forge 1 is already a tracked project, treat this as a financing/status update rather than a new entry — could not confirm either way since the tracker API was unreachable from this sandbox this run.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 150,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated as \"150 MW (critical IT load)\" in the company's note-offering announcement"
+        }
+      ]
+    }
+  ]
+}
