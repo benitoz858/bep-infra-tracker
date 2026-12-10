@@ -1,0 +1,95 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/",
+      "title": "Elon Musk's mega data center in West Tennessee connects to TVA power grid",
+      "publisher": "WSMV (NBC Nashville)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Colossus 2 is now connected to the TVA grid, providing nearly a gigawatt of additional power",
+      "suggestedProjectName": "xAI Colossus 2",
+      "note": "Status change on a tracked UNDER_CONSTRUCTION project -- likely matches the tracked 'xAI Colossus 2' (Tennessee) record; do NOT confuse with the separate tracked 'xAI MACROHARDRR' entry (Mississippi/Southaven) -- disambiguate before merging, and could not supply a projectId since the live API was unreachable this run. TVA reportedly posted (per outlet relay, around Nov 29, 2026) that the site connected to its grid at 500kV, adding grid-supplied power alongside the site's existing behind-the-meter gas-turbine generation. Musk's 'nearly a gigawatt' figure is his own characterization, not an independently stated TVA MW figure; secondary trackers estimate current total IT load anywhere from 946MW to 1.2GW, uncorroborated here. Basis is SITE POWER / grid interconnection capacity, not a confirmed IT-load change. CAVEAT: WebFetch to external sites was blocked network-wide this run (DNS/proxy denied every host tried, not just this one), so this excerpt is reconstructed from a web-search synthesis of the article rather than a direct page fetch -- a human should re-verify the literal quoted sentence before citing. Could not check the live tracker for the current MW-on-record or an existing duplicate: the API (tracker.bepresearch.com) was also unreachable this run.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1000,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Approximated from Musk's statement that the new grid link provides 'nearly a gigawatt' of additional power; not an exact disclosed figure and not independently confirmed by TVA"
+        }
+      ]
+    },
+    {
+      "url": "https://reneweconomy.com.au/state-orders-60-day-freeze-on-huge-data-centre-plans-amid-community-backlash/",
+      "title": "State orders 60-day freeze on huge data centre plans amid community backlash",
+      "publisher": "RenewEconomy",
+      "publicationDate": "2026-11-27",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "directed Western Downs Regional Council to defer its decision on the application for 60 business days",
+      "suggestedProjectName": "Western Downs Digital Park (Zerra DC, Dalby, Queensland, Australia)",
+      "note": "SITING RESTRICTION: Queensland Deputy Premier Jarrod Bleijie issued a government gazette notice dated 27 Nov 2026 ordering Western Downs Regional Council to defer its decision on developer Zerra DC's Western Downs Digital Park application (near Dalby, ~250km west of Brisbane) for 60 business days, while the state finalises a data-centre planning framework weighing grid, water and community impacts; one report says the minister reserved the right to 'call in' the application so the state becomes decision-maker. The campus would be Anthropic's first Australian facility (reported planned computing load 1.44GW, though one outlet instead cites a 3.24GW maximum power demand figure -- disagreement unresolved). Reported project cost is wildly inconsistent across outlets (A$32B, A$21.3B, A$14.5B, and a $10B headline all appear) -- deliberately leaving a CAPEX claim blank rather than picking one. Zerra DC lodged its development application on 17 Aug 2026; Anthropic and the developer issued a joint statement supporting the pause. This would be a NEW project for the tracker (not currently in the ~103-project snapshot reviewed). CAVEAT: WebFetch was blocked network-wide this run, so the excerpt/date are reconstructed from a web-search synthesis citing the gazette notice, not a direct fetch of the article or the gazette itself -- a human should re-verify the literal quote and confirm the exact publication date of whichever article is cited. Could not check the live tracker for a duplicate (API unreachable).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1440,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Reported as the project's planned computing load across most secondary press; one outlet instead states a 3.24GW maximum power demand figure, so treat this as contested, not confirmed"
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/softbank-files-texas-air-permit-for-southridge-data-center-near-rockdale",
+      "title": "SoftBank Files Texas Air Permit for Southridge Data Center Near Rockdale",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-05",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "The Texas Commission on Environmental Quality received the registration on November 19",
+      "suggestedProjectName": "Southridge Data Center (SoftBank, Milam/Lee County, Texas -- former Alcoa site)",
+      "note": "New project candidate -- distinct from the already-tracked Stargate/SB Energy site also in Milam County, Texas ('Stargate Milam County'); human should confirm Southridge is a separate campus on the ~4,700-acre former Alcoa smelter site SoftBank-linked entities bought in June 2026, not the same project. SoftBank-linked entity Southridge Energy TX LLC filed a standard air permit (no. 186035) for electric generating units; TCEQ's New Source Review database shows it received 19 Nov 2026 and still pending (not approved; construction not confirmed started). Secondary reporting ties the permit to a previously-reported ~1.2GW gas plant on the same land, but SoftBank has not confirmed campus capacity or which plant supplies it -- leaving POWER_MW blank per the house rule against guessing. A local group ('Move the Gas Plant') has filed a challenge to the application. CAVEAT: WebFetch to external sites, including tceq.texas.gov (where the actual filing PDF is hosted), was blocked network-wide this run, so neither the permit document nor the article was fetched directly -- this relies on a web-search synthesis of secondary reporting; a human should pull the TCEQ filing directly before treating any figure here as confirmed. Could not check the live tracker for a duplicate (API unreachable).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.wtoc.com/2026/12/04/google-claims-they-plan-building-data-center-rincon-city-works-confirm/",
+      "title": "Google claims they plan on building a data center in Rincon, city works to confirm",
+      "publisher": "WTOC (CBS Savannah)",
+      "publicationDate": "2026-12-04",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google confirmed it purchased an industrial property in Rincon, Georgia, for a potential data center campus",
+      "suggestedProjectName": "Google Rincon Data Center Campus (Effingham County, Georgia)",
+      "note": "New project candidate -- distinct from the already-tracked/previously-submitted Google Columbia County, GA campus near Augusta; do not merge. Google confirmed on Dec 3, 2026 it bought an industrial property inside the Georgia International Rail Park in Rincon (Effingham County) for a 'potential' data center campus; size, exact parcel, price, and whether it would be AI-specific are all undisclosed by Google -- leaving power/capex blank rather than guessing. A formal proposal is expected before Rincon City Council with no date yet reported; Google reportedly expects to meet city officials in January 2027. Local context: OpenAI separately has a project in the same city ('Project Camelia'), and Rincon's mayor has floated a possible future moratorium while the city tightens its data-center rules (no timetable given). This clears the 'announced by the principal company' bar (Google itself confirmed the purchase) despite being pre-proposal and largely undefined. CAVEAT: WebFetch was blocked network-wide this run, so this excerpt is reconstructed from a web-search synthesis rather than a direct fetch of the article -- a human should re-verify the literal quote. Could not check the live tracker for a duplicate (API unreachable).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://technode.global/2026/12/04/airtrunk-plans-20b-for-new-developments-in-japan-under-its-30b-roadmap/",
+      "title": "AirTrunk plans $20B for new developments in Japan under its $30B roadmap",
+      "publisher": "TechNode Global",
+      "publicationDate": "2026-12-04",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "about $20 billion in new Japan data centers, adding about 900 MW of IT capacity",
+      "suggestedProjectName": "AirTrunk Japan Expansion (multi-campus: Greater Tokyo, Osaka, GX Strategic Region)",
+      "note": "New multi-site program announcement, not a single project -- AirTrunk (Blackstone/CPP Investments-owned) announced on Dec 4, 2026 plans to invest roughly $20B (~¥3T) across multiple new Japan campuses, adding ~900MW of IT capacity and lifting its total planned Japan platform above 1.4GW / $29B; first capacity targeted from 2029. Secondary reporting breaks this into a Greater Tokyo campus (~$10B/360MW), an Osaka campus (~$4B/130MW), and a first phase (~$6B/~400MW) of an unnamed GX Strategic Region cluster with a local partner -- individual site figures carry lower confidence than the headline totals since no AirTrunk primary press release was located/fetched. Sources disagree on campus count ('at least eight' vs 'over seven') and on the headline figure (~$19B per one Bloomberg-sourced report vs ~$20B elsewhere) -- flagging as unresolved rather than picking one. A human should decide whether to track this as one program entry or split by campus once site-level detail (names, locations) firms up. CAVEAT: WebFetch was blocked network-wide this run, so this excerpt is reconstructed from a web-search synthesis, not a direct fetch of AirTrunk's own release -- re-verify before citing. Could not check the live tracker for a duplicate (API unreachable).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 900,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated as 'about 900 MW of IT capacity' in AirTrunk's announcement, relayed consistently across multiple secondary outlets"
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 20000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated as 'roughly $20 billion' investment figure, relayed consistently across most secondary outlets (one Bloomberg-sourced report instead gives ~$19B)"
+        }
+      ]
+    }
+  ]
+}
