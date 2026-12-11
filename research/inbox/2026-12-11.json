@@ -1,0 +1,36 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.kvoa.com/news/cochisecounty/spacex-data-center-campus-wins-key-vote-in-cochise-county/article_876ce882-2c75-49e7-8fb3-28f1c06a6114.html",
+      "title": "SpaceX data center campus wins key vote in Cochise County",
+      "publisher": "KVOA (NBC Tucson)",
+      "publicationDate": "2026-12-09",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Cochise County commission votes 7-2 to advance SpaceX's $50 billion data center",
+      "suggestedProjectName": "SpaceX Colossus 3 / Willcox AI Campus (Cochise County, Arizona)",
+      "note": "STATUS UPDATE / SITING RESTRICTION follow-up: this is a FOLLOW-UP to a finding this same pipeline already submitted on 2026-12-09 (see agent/daily-2026-12-09, suggestedProjectName 'SpaceX AI Campus / Colossus 3 (Cochise County, AZ)'), which explicitly flagged the vote outcome as not yet known at the time. That outcome is now reported: the Cochise County Planning & Zoning Commission approved the special-use permit 7-2 on Dec 9, 2026 (commissioners Benedict and Zoumis voted no, citing insufficient public protections/review time), with conditions on water, cooling, wildlife, noise and traffic reported consistently with the 13 conditions in the prior submission. This is NOT yet a construction green light: county staff and multiple outlets note the Board of Supervisors must still approve a separate development agreement, the Arizona Corporation Commission must sign off on power infrastructure, and the decision can be appealed to the Board of Supervisors within 15 calendar days. Reported scope differs across outlets -- 747 acres as noticed for this hearing vs. a larger ~1,351-acre footprint SpaceX is also pursuing, which some reports say needs separate county review -- so do not treat 1,351 acres as approved. Heavy public opposition reported (~1,200 comments against vs. ~147 for). Please reconcile with whatever the reviewer already recorded from the 12-09 submission rather than creating a duplicate project candidate. CAVEAT: WebFetch to external sites was blocked network-wide this run (every host attempted failed at DNS/proxy resolution, confirmed against several unrelated domains too), so this excerpt/date are reconstructed from a WebSearch synthesis of secondary reporting, not a direct fetch of the article -- a human should re-verify the literal quote before citing. Could not check the live tracker for the current record/duplicate status: the API (tracker.bepresearch.com) was also unreachable this run (DNS/proxy denied, same as all prior recent runs per the house-style notes already in this inbox history).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 50000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Widely repeated '$50 billion' figure across secondary press coverage of the project; not traced to a SpaceX primary statement in any source this run could reach"
+        }
+      ]
+    },
+    {
+      "url": "https://cardinalnews.org/2026/12/07/google-tells-judge-it-should-continue-work-at-botetourt-data-center-site-despite-his-ruling-against-it/",
+      "title": "Google tells judge it should continue work at Botetourt data center site despite his ruling against it",
+      "publisher": "Cardinal News",
+      "publicationDate": "2026-12-07",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "the developer's lawyer argued the company is not bound by the judge's order to stop construction",
+      "suggestedProjectName": "Google Botetourt County Data Center (Virginia)",
+      "note": "SITING RESTRICTION: new project candidate, not in the 103-project snapshot reviewed this run. On Nov 23, 2026 a Virginia circuit court judge (substitute judge Michael Doucette) ruled that Botetourt County's Board of Supervisors violated Virginia's transparency/open-meetings law (most outlets call it FOIA) when it approved its performance agreement with Google, voided the board's related votes, and ordered construction/activity tied to that agreement to stop -- the first time reporting surfaced of a court voiding a county's data-center approval on transparency grounds. On Dec 7, 2026, counsel for the Google-linked developer wrote the judge arguing the company itself is not bound by the stop-work order and should be permitted to keep working; as of the sources found, the court had not yet ruled on that letter, so treat the construction-halt status as actively disputed, not settled. One secondary outlet (Construction Review Online) cites a ~$3 billion project value, but I could not independently confirm that figure against a primary filing or Google statement, so CAPEX is left blank rather than asserting it. The ruling's stated path forward is a new, compliant public hearing, or a county appeal; neither has been confirmed as taken yet. CAVEAT: WebFetch to external sites was blocked network-wide this run (every host attempted -- this article, other news sites, even en.wikipedia.org as a control -- failed at DNS/proxy resolution), so this excerpt/date are reconstructed from a WebSearch synthesis of secondary reporting, not a direct fetch of the article or the court's order -- a human should pull the actual order/docket and re-verify the literal quote before citing. Could not check the live tracker for a duplicate: the API (tracker.bepresearch.com) was also unreachable this run.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    }
+  ]
+}
