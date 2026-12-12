@@ -1,0 +1,94 @@
+{
+  "submissions": [
+    {
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "publisher": "TechCrunch",
+      "publicationDate": "2026-12-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Anthropic will lease 460MW of capacity for a period of six years from Nscale's campus in West Virginia.",
+      "suggestedProjectName": "Nscale Monarch Compute Campus (West Virginia)",
+      "note": "New, untracked project. Nscale began a 'managed ramp-down' / construction pause at its Monarch Compute Campus (Mason County, WV) on or before Dec 10 2026, pending financing it expects to close Q1 2027 (Nvidia backstop talks reportedly delayed). Per Nscale's own statement (via Crypto Briefing): \"We are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing.\" Anthropic's reported ~460MW/six-year/~$45B compute deal (Bloomberg/Reuters sourcing, not confirmed by either company) is tied to this site; one report says Anthropic can exit if delivery slips, with a Feb 2027 financing deadline cited by one outlet only. IT-load basis: 460MW is Anthropic's contracted share of the ~1.35GW first-phase campus (per a separate March 2026 Nscale/Microsoft announcement of a now-lapsed 1.35GW LOI), not site power or generation capacity. Nscale also dropped a $1.65B Anyscale acquisition and delayed its IPO to 2027 amid the same cash crunch.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 460, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Bloomberg reporting citing people familiar with the Anthropic-Nscale deal; not confirmed by either company"},
+        {"metricType": "CAPEX_USD", "numericValue": 45000000000, "unit": "USD", "confidenceLevel": "MEDIUM", "methodology": "Reuters/Bloomberg reported value of the 6-year compute agreement; this is contracted compute revenue, not construction capex"}
+      ]
+    },
+    {
+      "url": "https://via.tt.se/pressmeddelande/4672000/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen",
+      "title": "Besked om nya stora elanslutningar pausas för att värna elförsörjningen",
+      "publisher": "Svenska kraftnät (via TT Nyhetsbyrån)",
+      "publicationDate": "2026-12-03",
+      "sourceType": "UTILITY_FILING",
+      "excerpt": "Mot denna bakgrund lämnar Svenska kraftnät inga besked fram till den 30 juni 2027.",
+      "note": "SITING RESTRICTION: Sweden's national grid operator Svenska kraftnät paused (announced Dec 3 2026) all new connection decisions, preliminary decisions, and material changes to existing connection offers for large loads of 50 MW or more — data centers included — nationwide until 30 June 2027, citing security-of-supply risk and a wish to assess whether new large loads should be required to bring matching new generation. Does not unwind already-signed agreements, reserved capacity, or queue position. Svenska kraftnät estimates ~2,750 MW of pending cases directly affected and a further ~6,900 MW potentially affected by the June 2027 deadline. Secondary reporting (TechRadar) ties this to risk for Google's planned first Swedish data center, but that link is not company-confirmed, so no projectId/suggestedProjectName is attached — this is a country-wide policy change, not a single-project update.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 50, "unit": "MW", "confidenceLevel": "HIGH", "methodology": "Threshold stated directly in Svenska kraftnät's official press release"}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/fluidstack-files-two-1-8b-data-center-buildings-in-cameron-county-texas",
+      "title": "Fluidstack files two $1.8B data center buildings in Cameron County, Texas",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-05",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Fluidstack files two $1.8B data center buildings in Cameron County, Texas.",
+      "suggestedProjectName": "Fluidstack Cameron County (Rio Hondo)",
+      "note": "New, untracked project — distinct from the already-tracked Fluidstack Abernathy (Hale County, TX). Fluidstack filed the first vertical-construction filings (a Texas Dept. of Licensing and Regulation / TABS registration, owner listed as Confluence Compute LLC) for two data center buildings (490,000 sq ft combined) at its Rio Hondo/Cameron County campus. Sources disagree on whether $1.8B is per building or combined for both (DataCenterDynamics implies combined; Baxtel's headline implies each) — flagging as LOW confidence pending the filing itself. Context: broke ground Sept 2026 on a $4B phase 1 (up to 1.5GW planned site capacity per Fluidstack), power to be supplied by AEP Texas via a dedicated substation; county/city (Harlingen) wastewater and drainage disputes are ongoing and unresolved.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "CAPEX_USD", "numericValue": 1800000000, "unit": "USD", "confidenceLevel": "LOW", "methodology": "Secondary trade-press report of a state TDLR construction filing; sources disagree whether figure is per-building or combined for both buildings"}
+      ]
+    },
+    {
+      "url": "https://reneweconomy.com.au/state-orders-60-day-freeze-on-huge-data-centre-plans-amid-community-backlash/",
+      "title": "State orders 60-day freeze on huge data centre plans amid community backlash",
+      "publisher": "RenewEconomy",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "directed Western Downs Regional Council to pause its assessment of the Western Downs Digital Park application for 60 business days",
+      "suggestedProjectName": "Western Downs Digital Park (Zerra DC, Dalby, Queensland)",
+      "note": "SITING RESTRICTION, and new/untracked project. Queensland's Deputy Premier Jarrod Bleijie used new state call-in powers (gazette notice dated Nov 27 2026; coverage early Dec 2026) to pause Western Downs Regional Council's assessment of Zerra DC's 'Western Downs Digital Park' application near Dalby for 60 business days, pushing any council decision into 2027; during the pause the state can call the application in and decide it directly. Cited reasons: electricity supply, water security, community impact. This follows Queensland's October 2026 move to take data-center planning approval away from local councils generally. The project itself is new to this tracker: reported ~1.44GW campus, 4 buildings phased from 2027, reported value ~A$32B (one outlet: A$21.3bn — treat with caution), and reported (not Anthropic-confirmed) to be Anthropic's first Australian data center.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 1440, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Reported project capacity (1.44GW) from multiple trade-press accounts of the development application; not confirmed by the developer"}
+      ]
+    },
+    {
+      "url": "https://coreweave.com/news/coreweave-joins-fontainebleau-digital-and-warfield-18-on-planned-development-in-indiantown-florida",
+      "title": "CoreWeave joins Fontainebleau Digital and Warfield 18 on planned development in Indiantown, Florida",
+      "publisher": "CoreWeave",
+      "publicationDate": "2026-12-10",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "deliver 192.5 megawatts of compute capacity",
+      "suggestedProjectName": "CoreWeave Indiantown (Project Growler)",
+      "note": "New, untracked project. CoreWeave announced (Dec 10 2026) plans to build a 192.5MW AI data center campus ('Project Growler') on a 146-acre former steel mill / federal Superfund site in Indiantown, FL, alongside landowner Warfield 18 and developer Fontainebleau Digital. Still needs approvals, utility review and final agreements — no construction start, cost, or completion date disclosed by the company. Florida Power & Light would serve the site; CoreWeave says it will cover full electricity/utility infrastructure costs. Notable local context: the site is reported (secondary source, unconfirmed) to be exempt from Indiantown's existing data-center moratorium, and in Aug 2026 Indiantown voters ousted all three council members seen as pro-data-center — worth watching for local pushback.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 192.5, "unit": "MW", "confidenceLevel": "HIGH", "methodology": "Stated directly in CoreWeave's own announcement"}
+      ]
+    },
+    {
+      "url": "https://www.fox4news.com/news/denton-passes-90-day-moratorium-new-data-center-developments",
+      "title": "Denton passes 90-day moratorium on new data center developments",
+      "publisher": "FOX4 (KDFW)",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "a temporary 90-day hold on accepting new development applications for commercial data centers",
+      "note": "SITING RESTRICTION: Denton, TX city council voted 6-0 on Dec 1 2026 to enact a 90-day moratorium halting acceptance/processing of new commercial data-center development applications (does not affect applications already filed). Expires Mar 1 2027 unless extended once for another 90 days (Texas law caps it at 180 days total, i.e. May 31 2027 at the latest); the city is then barred from re-imposing a data-center moratorium for 2 years. A biweekly task force is to draft utility-capacity and pollution-mitigation rules during the pause. No currently-tracked project is sited in Denton; flagging for future siting checks in the DFW area.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/",
+      "title": "Bulloch County extends data center permit pause through June 2027",
+      "publisher": "WTOC",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Bulloch County extends data center permit pause through June 2027.",
+      "note": "SITING RESTRICTION: Bulloch County, Georgia commissioners voted unanimously (Dec 1 2026) to extend their data-center permit pause, previously due to expire Dec 31 2026, through June 2027 (one secondary source gives July 1 2027, or adoption of a permanent ordinance, whichever comes first — dates conflict across outlets). Commissioners are still working on zoning/noise ordinance language; a resident quoted in coverage called the extension inadequate ('An extension to a moratorium is not a substitute for a ban'). No tracked project is sited in Bulloch County currently; flagging for future Georgia siting checks.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
