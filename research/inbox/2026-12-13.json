@@ -1,0 +1,87 @@
+{
+  "submissions": [
+    {
+      "url": "https://khaleejtimes.com/uae/uae-us-ai-campus-construction-of-first-200mw-completed-commissioning-phase-begins",
+      "title": "UAE-US AI Campus: Construction of first 200MW completed, commissioning phase begins",
+      "publisher": "Khaleej Times",
+      "publicationDate": "2026-12-08",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Construction of first 200MW completed, commissioning phase begins",
+      "projectId": "stargate-uae-abu-dhabi",
+      "note": "Status update on tracked UNDER_CONSTRUCTION project: Khazna (G42) announced at GITEX Global on Dec 8, 2026 that the first two buildings (200 MW) of the UAE-US AI Campus are construction-complete and entering commissioning. This 200 MW sits inside the 1 GW Stargate UAE cluster already tracked at estimatedMw=1000 (within the wider 5 GW campus envelope) — this is a construction-milestone/sub-tranche update, not a change to the 1 GW total. No tenant named, no energization/customer-service date given. Earlier guidance (Dec 2025) had targeted Q3 2026 for this phase; actual completion reported ~5 months later.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 200,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Khazna/G42 company statement (construction of two buildings = first 200MW of IT capacity complete) as reported by Khaleej Times; not independently fetched from the company's own release."
+        }
+      ]
+    },
+    {
+      "url": "https://greenstocknews.com/news/nasdaq/hut/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out",
+      "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+      "publisher": "Hut 8 Corp. (PR Newswire)",
+      "publicationDate": "2026-12-01",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "covers approximately 200 MW of existing, energized, interconnected utility capacity at an existing Hut 8 site",
+      "suggestedProjectName": "Hut 8 $7.2B AI lease site (site undisclosed; filings suggest possibly Vega, Amarillo TX)",
+      "note": "New project candidate, not currently tracked. Hut 8 signed an 18-year, triple-net lease with an unnamed 'developer of frontier AI models,' backed by ~200 MW of ALREADY-ENERGIZED utility capacity at an existing (unnamed) Hut 8 site; a Hut 8 affiliate will self-perform the AI build-out, targeting Q2 2027 completion. $7.2B is 18-year base-term CONTRACT/LEASE VALUE (revenue), NOT capex — capexUsd left blank per policy. One trade report (unconfirmed, filings-based inference, not company-stated) suggests the site may be Hut 8's Vega campus in Amarillo, TX — flagging as an UNVERIFIED SIGNAL for human follow-up, not entered as fact. Separate from Hut 8's River Bend (Louisiana)/Fluidstack lease already tracked elsewhere in the dataset — do not conflate.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 200,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly in Hut 8's Dec 1, 2026 press release as the existing energized/interconnected utility capacity backing the new lease."
+        }
+      ]
+    },
+    {
+      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+      "title": "Google's $17B data center: 450 jobs, tax relief plan, power bill pledge",
+      "publisher": "WRDW-TV",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google plans to spend $17 billion developing a new data center campus in Columbia County, Georgia, with 450 long-term operational roles",
+      "suggestedProjectName": "Google Columbia County (Harlem), Georgia",
+      "note": "New project, not currently tracked (distinct from Microsoft Fairwater—Atlanta, GA, already tracked, and from Google's separate Rincon, GA land purchase submitted separately). Announced Dec 2, 2026 near Harlem/Augusta, Columbia County, GA. Alphabet subsidiary Kinetic Infrastructure Solutions; Columbia County EDA approved the underlying agreement in August 2026. No megawatt figure, build-out schedule, or utility (Georgia Power) terms disclosed in the announcement — left blank. Georgia Public Service Commission approval still pending. Community commitments: $15M energy-assistance funding (Georgia-wide, raised), $1M electrician apprenticeship, $7.5M to local groups.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Company-announced investment figure as reported consistently across multiple local and trade outlets (WRDW, AJC, DCD); not independently fetched from a Google blog post."
+        }
+      ]
+    },
+    {
+      "url": "https://www.fox4news.com/news/denton-passes-90-day-moratorium-new-data-center-developments",
+      "title": "Denton passes 90-day moratorium on new data center developments",
+      "publisher": "FOX4 (KDFW)",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "voted 6-0 to approve an ordinance enacting a 90-day moratorium on new commercial data center developments",
+      "note": "SITING RESTRICTION: Denton, TX city council voted 6-0 on Dec 1, 2026 to enact a 90-day moratorium on new commercial data center development applications, building permits, and utility service agreements citywide. Does not affect Denton's two previously-approved large-scale projects (Core Scientific; WAHA/Qumulus AI), both on city-owned land — neither of those is in our tracked set, so no projectId link. Expires March 1, 2027 unless extended once (Texas law caps a single 90-day extension, and bars another moratorium for 2 years after expiry). No numeric capacity/MW-at-risk figure applies — this is a procedural development pause, not a project-specific action.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.wtoc.com/2026/12/04/google-claims-they-plan-building-data-center-rincon-city-works-confirm/",
+      "title": "Google claims they plan on building a data center in Rincon, city works to confirm",
+      "publisher": "WTOC",
+      "publicationDate": "2026-12-04",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google said it is in the early phases of evaluating a potential campus in Effingham County and has purchased an industrial property in Rincon",
+      "suggestedProjectName": "Google Rincon, Georgia (early-stage, unconfirmed scope)",
+      "note": "UNVERIFIED SIGNAL — flagging for human judgement, not a firm addition. New/early-stage: Google confirmed (to local press, not via a formal release) it purchased industrial property in Rincon, Effingham County, GA for a possible data center campus; no capacity, capex, building plan, or even confirmation it would be an AI data center has been disclosed — all left blank intentionally. Distinct from Google's $17B Columbia County project (submitted separately) and from OpenAI's nearby 3.2GW Project Camellia in the same county (not this Google parcel). Google expects to formally present to Rincon City Council, with a meeting expected January 2027. Recommend reviewer wait for a firmer company statement before promoting beyond RUMORED/PLANNING status.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    }
+  ]
+}
