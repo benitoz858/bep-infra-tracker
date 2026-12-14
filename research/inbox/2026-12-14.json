@@ -1,0 +1,128 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+      "title": "Batch Zero Verification and Audit Report",
+      "publisher": "ERCOT",
+      "publicationDate": "2026-12-10",
+      "sourceType": "GOVERNMENT_FILING",
+      "excerpt": "18 large loads, totaling roughly 11,237 MW, were disqualified from Batch Zero; 344 projects totaling 180,072 MW were verified.",
+      "note": "SITING RESTRICTION: ERCOT's Gov. Abbott-ordered grid-interconnection audit removed 18 unnamed large-load (mostly data center) projects totaling ~11.2 GW from the 'Batch Zero' interconnection queue; 344 projects (~180 GW) were cleared. Developers were to be notified by Dec 14, 2026; PUCT reviews ERCOT's findings at its Dec 17, 2026 open meeting (Project No. 59142). ERCOT has not named the 18 disqualified projects, so this cannot yet be linked to a specific tracked project, but it is directly relevant to this tracker's many UNDER_CONSTRUCTION/ANNOUNCED Texas projects (Stargate Milam County, Stargate Shackelford County, Aligned Caprock, Fluidstack Abernathy, Cipher Black Pearl, IREN Childress/Sweetwater, QTS-Lancium Hall County, Nscale Barstow, Microsoft Pecos, CyrusOne Freestone, Abilene Clean Campus) — a human reviewer should watch for which named projects are confirmed disqualified once ERCOT notice letters circulate. AUTOMATED CAVEAT: this session's sandbox network policy blocked WebFetch/curl access to the ERCOT PDF and to all secondary-outlet pages; the figures above were corroborated across multiple independent news aggregators (Bisnow, InvestingLive, ConstructionReviewOnline, FourWeekMBA, Energy Connects) that converged on the same 18-projects/11,237-MW/344-projects/180,072-MW figures, but the excerpt itself was NOT read verbatim from the primary PDF this run — please verify exact wording against the ERCOT filing before treating it as a direct quote.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 11237,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Sum of site/interconnection capacity for 18 large loads disqualified from ERCOT's Batch Zero queue, per the Dec 10, 2026 ERCOT audit report as reported by multiple secondary outlets; not independently verified against the primary PDF this run."
+        }
+      ]
+    },
+    {
+      "url": "https://news.bgov.com/environment-and-energy/rowan-pauses-texas-data-center-adding-to-ai-build-out-concerns",
+      "title": "Rowan Pauses Texas Data Center, Adding to AI Build-Out Concerns",
+      "publisher": "Bloomberg Government",
+      "publicationDate": "2026-12-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Rowan Digital Infrastructure paused construction on its roughly 400 MW 'Project Stampede' data center in Temple, Texas.",
+      "suggestedProjectName": "Rowan Digital Infrastructure \"Project Stampede\" (Temple, TX)",
+      "note": "New project candidate, not currently tracked. Rowan CEO Charley Daitch says the pause is tied to the ERCOT Batch Zero grid audit (see companion SITING RESTRICTION submission) after ERCOT reclassified the project in Sept 2026; Rowan filed PUCT complaint (Docket 60396) on Oct 14, 2026 arguing ERCOT 'illegally nullified' previously approved steady-state/stability studies. Hearing expected Feb 2027. This is plausibly one of the 18 projects disqualified in the Dec 10 ERCOT audit, though no source has confirmed that link directly. AUTOMATED CAVEAT: WebFetch/curl to this URL and to corroborating outlets (Bloomberg Tax, Cryptobriefing, Runtimewire) was blocked by this session's network policy; excerpt is reconstructed from search-engine summarization of those articles, not read verbatim — please verify wording and the 400 MW vs. 300 MW discrepancy (one outlet cites an adjacent 300 MW project) against the source before treating it as exact.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 400,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "MW figure as stated in Bloomberg/BGov coverage of the Rowan pause; one other outlet (Cryptobriefing) cites 300 MW for what may be an adjacent project, so figure is unresolved pending primary-source confirmation."
+        }
+      ]
+    },
+    {
+      "url": "https://katv.com/news/judge-denies-data-center-developers-request-to-block-new-pulaski-co-regulations",
+      "title": "Judge denies AVAIO's request to temporarily block Pulaski Co. data center regulations",
+      "publisher": "KATV",
+      "publicationDate": "2026-12-07",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Judge Rudofsky denied the preliminary injunction, finding AVAIO failed to show it would suffer irreparable harm from the ordinance.",
+      "suggestedProjectName": "AVAIO Digital Leo (Pulaski County, AR)",
+      "note": "SITING RESTRICTION: U.S. District Judge Lee Rudofsky (E.D. Ark.) denied ADP Little Rock Data Hub's (AVAIO Digital Partners affiliate) motion for a preliminary injunction against Pulaski County's new data-center zoning ordinance, which the Quorum Court passed by overriding a county-judge veto (10-4). The judge did not rule on the ordinance's legality or on open-meetings claims, and noted AVAIO's existing project already had final county approvals predating the ordinance. AVAIO's $6B (up to $21B at full build-out) 'AVAIO Digital Leo' campus near Wrightsville, Pulaski County is not currently in the tracker. AUTOMATED CAVEAT: WebFetch to katv.com was blocked by this session's network policy; excerpt is reconstructed from search-engine summarization of the article and the related 20-page court order, not read verbatim — please verify the exact wording of the ruling against the source/order before treating this as a direct quote.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+      "title": "Google announces new investments in Columbia County tied to $17B data center",
+      "publisher": "WRDW",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google will invest $17 billion in a new data center campus at White Oak Technology Park in Columbia County, Georgia.",
+      "suggestedProjectName": "Google Columbia County (White Oak Technology Park), Georgia",
+      "note": "New project candidate, not currently tracked (tracker has Google Cedar Rapids, Stillwater, Visakhapatnam, West Memphis, but no Georgia entry). Announced Dec 2, 2026 by Will Conkling (Google director of energy and power, Americas); site is the previously-reported (Apr 2025) White Oak Technology Park. Google's announcement gave no capacity (MW) figure and no opening date, so capex is the only firm figure — power basis unknown, leave blank per tracker convention. ~450 long-term operational jobs plus thousands of construction jobs cited; community/energy funding figures vary by outlet ($7.5M vs. $15M total energy-impact funding in Georgia) and were not reconciled. AUTOMATED CAVEAT: WebFetch to this and Google's own blog were blocked by this session's network policy; excerpt is reconstructed from search-engine summarization, not read verbatim from Google's primary announcement — please verify exact wording and check for an official Google blog post before treating this as a direct quote.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "$17B figure as reported across multiple outlets citing Google's Dec 2, 2026 Columbia County, GA announcement; not independently verified against Google's own release this run."
+        }
+      ]
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
+      "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
+      "publisher": "DatacenterDynamics",
+      "publicationDate": "2026-12-04",
+      "sourceType": "PERMIT",
+      "excerpt": "Fluidstack filed permits for two $1.8 billion data center buildings, HRL 101 and HRL 102, in Cameron County, Texas.",
+      "suggestedProjectName": "Fluidstack Cameron County (Harlingen), Texas",
+      "note": "New project candidate, not currently tracked (distinct from the already-tracked Fluidstack Abernathy, TX project). Permit filings (owner of record: Confluence Compute LLC; design firm HDR Engineering) list each ~490,000 sq ft building at $1.8B, Oct 1, 2026 start, Nov 30, 2027 completion; local outlet RGV.me first reported Dec 3, 2026. These two buildings are phase of a larger campus Fluidstack says will see ~$4B invested in its first phase, supporting up to 1.5 GW; site work began Sept 2026 after a Cameron County worksite permit (building permits still pending per the county). No tenant named in the filings. AUTOMATED CAVEAT: WebFetch to DatacenterDynamics/Baxtel/RGV.me was blocked by this session's network policy; excerpt is reconstructed from search-engine summarization of the permit filing coverage, not read verbatim from the filing itself — please verify exact figures against the Cameron County filing before treating this as a direct quote.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 1800000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Per-building capex as stated in Cameron County permit filings for HRL 101/HRL 102, per secondary reporting (Baxtel/DCD); not independently verified against the filing itself this run."
+        },
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1500,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Fluidstack-stated planned capacity for the full Cameron County campus (of which HRL 101/102 are a part), per secondary reporting; this is a campus-wide site-power target, not the IT load of these two buildings specifically."
+        }
+      ]
+    },
+    {
+      "url": "https://www.mingtiandi.com/real-estate/data-centres/blackstones-airtrunk-plans-20b-japan-data-centre-expansion-adding-900mw/",
+      "title": "Blackstone's AirTrunk plans $20B Japan data centre expansion, adding 900MW",
+      "publisher": "Mingtiandi",
+      "publicationDate": "2026-12-04",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "AirTrunk plans to invest about $20 billion to add roughly 900MW of new data center capacity in Japan.",
+      "suggestedProjectName": "AirTrunk Japan Expansion (Greater Tokyo + Osaka campuses)",
+      "note": "New project candidate, not currently tracked (tracker's only AirTrunk entry is SYD3 in Australia). Announced Dec 4, 2026: breakdown reported as Greater Tokyo Campus ~$10B/360MW and Osaka Campus ~$4B (¥600bn)/130MW, plus an unnamed regional cluster (~$6B/400MW, location/partner undisclosed) under a Japan Ministry of Economy, Trade and Industry (METI) regional-hub strategy. Takes AirTrunk's total planned Japan footprint to >1.4GW across 7+ campuses on a >$29B cumulative investment, part of a broader $30B five-year roadmap. Initial capacity targeted from 2029 — this is an early-stage announcement, not a groundbreaking. AUTOMATED CAVEAT: WebFetch to Mingtiandi and corroborating outlets (DealStreetAsia, TechNode, ConstructionReviewOnline) was blocked by this session's network policy; excerpt is reconstructed from search-engine summarization, not read verbatim from AirTrunk's own announcement — please verify exact wording and the campus-by-campus breakdown before treating this as a direct quote.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 20000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Total announced Japan expansion capex per AirTrunk's Dec 4, 2026 announcement as reported by multiple outlets; not independently verified against AirTrunk's own release this run."
+        },
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 900,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Total announced IT capacity addition across the new Japan campuses per secondary reporting of AirTrunk's announcement; site power vs. IT load basis not specified in sources."
+        }
+      ]
+    }
+  ]
+}
