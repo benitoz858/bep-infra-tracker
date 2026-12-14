@@ -1,0 +1,148 @@
+{
+  "submissions": [
+    {
+      "url": "https://futurumgroup.com/insights/ai-platforms/oracle-q1-fy-2027-ai-infrastructure-contracts-convert-into-growth/",
+      "title": "Oracle Q1 FY2027: AI Infrastructure Contracts Convert Into Growth",
+      "publisher": "Futurum Group (reporting Oracle's Q1 FY2027 earnings call)",
+      "publicationDate": "2026-09-10",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "Six of eight campus buildings representing 618 megawatts and 75% of total capacity have now been delivered to the customer.",
+      "projectId": "stargate-abilene-texas",
+      "note": "AUDIT: tracker's confirmedMw=200 (Oracle, April 2026) is now stale. Oracle's own Q1 FY2027 earnings call (2026-09-10) states six of eight buildings / 618 MW / 75% of total capacity are now delivered to the customer. ALSO: metrics.csv already contains an internal bug independent of this new figure -- a CONFIRMED-confidence POWER_MW row holds numeric_value=300 while its own methodology text says '200 MW operator-confirmed operating (Oracle, April 2026)', i.e. the stored value contradicts its own cited rationale. Recommend reconciling all three numbers (project.power.confirmedMw, the two metrics.csv rows) to the newest primary figure. Basis is ambiguous in Oracle's own wording ('total capacity... delivered to the customer') -- could be read as IT load delivered to OpenAI or total facility capacity; recommend confirming against the full transcript before finalizing basis label.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 618,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated by Oracle co-CEO on the Q1 FY2027 (2026-09-10) earnings call as megawatts 'delivered to the customer' across six of eight Abilene campus buildings (75% of total site capacity). Basis: likely IT load delivered to OpenAI, but Oracle's own phrasing ('total capacity') does not fully disambiguate IT load vs. total facility power -- flag as needing confirmation against full transcript wording."
+        }
+      ]
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2025/05/13/3080314/0/en/HUMAIN-and-NVIDIA-Announce-Strategic-Partnership-to-Build-AI-Factories-of-the-Future-in-Saudi-Arabia.html",
+      "title": "HUMAIN and NVIDIA Announce Strategic Partnership to Build AI Factories of the Future in Saudi Arabia",
+      "publisher": "HUMAIN (via GlobeNewswire)",
+      "publicationDate": "2025-05-13",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "HUMAIN is making a major investment to build AI factories in the Kingdom of Saudi Arabia with a projected capacity of up to 500 megawatts",
+      "projectId": "humain-ai-factories-phase-1-riyadh-dammam",
+      "note": "AUDIT: metrics.csv records POWER_MW=200 at HIGH confidence, citing this exact GlobeNewswire release as the source. But the release's own excerpt -- already stored verbatim in this project's own sources.csv row -- states 'a projected capacity of up to 500 megawatts', an explicit target/projection figure, never 200 MW anywhere in the cited text. The 200 MW (100 MW each for Riyadh and Dammam) figure appears to trace to a later, separate CEO interview (reported by Bloomberg, Aug 2025), not to this release. Recommend either (a) re-citing the 200 MW figure to the actual source that states it and downgrading confidence from HIGH since that source is trade-press CEO commentary, not a company release, or (b) if no primary source directly states 200 MW, correcting the citation to reflect the 500 MW figure this source actually contains (also clearly a target, not current capacity -- correctly excluded from confirmedMw).",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 500,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "HUMAIN's own press release states 'a projected capacity of up to 500 megawatts' for the overall Saudi AI factories program -- explicitly a projection/target, not current operating capacity, and not broken down by IT load vs. site power. The tracker's currently-cited 200 MW (100 MW each at two sites) figure does not appear in this release at all and should be re-sourced separately."
+        }
+      ]
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/softbanks-sb-energy-to-build-and-operate-openais-12gw-stargate-data-center-in-milam-county-texas/",
+      "title": "SoftBank's SB Energy to Build and Operate OpenAI's 1.2GW Stargate Data Center in Milam County, Texas",
+      "publisher": "DataCenterDynamics",
+      "publicationDate": "2026-01-09",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI has selected SB Energy to build and operate its 1.2 gigawatt data center in Milam County, Texas",
+      "projectId": "stargate-milam-county",
+      "note": "AUDIT: tracker's owner.name = 'Oracle' for this project, but every source found identifies SB Energy (a SoftBank Group company) as the developer/operator at Milam County, with OpenAI as the customer; no source ties Oracle to this specific site. Recommend changing owner.name to 'SB Energy (SoftBank)'. SEPARATELY: the 1.2 GW full-site target (disclosed via a Jan 2026 OpenAI/SB Energy partnership announcement) is not yet captured in project.power.estimatedMw (currently null) despite predating this project's lastVerifiedAt (2026-07-27) -- recommend adding it as a clearly-labeled build-out TARGET, not current/confirmed capacity. Note: OpenAI and SoftBank's $500M+$500M investment into SB Energy itself (for solar/storage) is correctly NOT recorded as this project's capex -- it funds the energy company, not this site's construction.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1200,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Reported full-campus build-out target per the OpenAI/SB Energy partnership announcement (two buildings, projected in-service 2027-2028). Basis: site/campus capacity target, not current operating or confirmed IT load -- should populate estimatedMw only, never confirmedMw."
+        }
+      ]
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/gpus/softbank-acquires-foxconns-ohio-facility-to-build-stargate-ai-servers",
+      "title": "SoftBank acquires Foxconn's Ohio facility to build Stargate AI servers",
+      "publisher": "Tom's Hardware",
+      "publicationDate": "2025-09-04",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "SoftBank acquires Foxconn's Ohio facility... $375 million deal... Foxconn will continue to operate the plant",
+      "projectId": "stargate-lordstown-ohio",
+      "note": "AUDIT: tracker's owner.name = 'Oracle' for this project, but reporting consistently identifies SoftBank as the acquirer/developer of the Lordstown, Ohio facility (with Foxconn continuing to operate it day-to-day), and other reporting (e.g. Fortune) names only Shackelford County, Dona Ana County, and an undisclosed Midwest site as Oracle-developed Stargate sites -- Lordstown is not among them. Recommend changing owner.name to 'SoftBank' (noting Foxconn as facility operator). FLAG FOR FOLLOW-UP, not filed as fact: secondary reporting (Business Journal Daily, via the Lordstown mayor) suggests the Lordstown facility may be primarily an AI-server manufacturing plant rather than a data center housing GPUs -- recommend verifying project type/classification before the next audit. Also unverified: a single trade-press mention (Baxtel) of a Lordstown Village Council permit moratorium on large-scale data center construction -- could not corroborate, needs follow-up.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.neom.com/en-us/newsroom/HUMAIN-and-DataVolt-to-develop-AI-data-center-in-NEOM",
+      "title": "HUMAIN partners with DataVolt to jointly develop 100MW of a 360MW AI data center project in NEOM",
+      "publisher": "NEOM",
+      "publicationDate": "2026-08-31",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "HUMAIN partners with DataVolt to jointly develop 100MW of a 360MW AI data center project in NEOM",
+      "projectId": "datavolt-oxagon-ai-factory-neom",
+      "note": "AUDIT: tracker's analystNotes/methodology describe phase one as '~300 MW targeted for 2028', sourced only to a non-primary DataCenterDynamics 'reportedly' estimate. A newer primary NEOM announcement (~2026-08-31, corroborated by Zawya, TradeArabia, Semafor and DCD construction coverage) states phase one is actually sized at 360 MW, of which 100 MW is jointly committed/under construction with HUMAIN as partner (construction has broken ground per Semafor, 2026-09-07, which also reports Nebius as anchor customer for the first 100MW). The overall 1.5 GW campus target (project.power.estimatedMw) is unaffected and remains correctly un-confirmed. Recommend updating the phase-one figure from 300 MW to 360 MW and refreshing the source citation; also consider whether status should move off ANNOUNCED now that groundbreaking has reportedly occurred.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 360,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "NEOM's own announcement states phase one of the Oxagon AI data center is sized at 360 MW, with 100 MW jointly developed by HUMAIN and DataVolt now under construction. Basis: site/phase capacity target for the full first phase (100 MW sub-portion reportedly broken ground); not yet energized, so should remain in estimatedMw, not confirmedMw."
+        }
+      ]
+    },
+    {
+      "url": "https://www.nextbigfuture.com/2026/06/major-ai-data-center-build-projects-timelines-status-2026-2028.html",
+      "title": "Major AI Data Center Build Projects — Timelines, Status 2026-2028",
+      "publisher": "NextBigFuture",
+      "publicationDate": "2026-06-01",
+      "sourceType": "INDUSTRY_REPORT",
+      "excerpt": "Reported approximate accelerator count at full build.",
+      "projectId": "xai-colossus-2-memphis",
+      "note": "AUDIT: internal inconsistency, not a new external fact. metrics.csv still carries a GPU_COUNT row of 555,000 (LOW confidence, sourced to this NextBigFuture estimate), while project.compute.estimatedGpuCount has already been updated to 440,000 (per analystNotes, an Epoch AI estimate adopted as the current figure). The two fields contradict each other inside the same record. Recommend retiring/updating the 555,000 metrics row to match the adopted 440,000 figure (or vice versa, whichever the team judges more current), so the metrics table and project-level field agree. Both figures are non-primary analyst/trade-press estimates -- neither should ever populate confirmedGpuCount, which correctly remains null.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "GPU_COUNT",
+          "numericValue": 440000,
+          "unit": "GPUs",
+          "confidenceLevel": "LOW",
+          "methodology": "Epoch AI analyst estimate already adopted at the project level (project.compute.estimatedGpuCount=440000); the metrics.csv table has not been updated to match and still shows a stale, superseded 555,000 NextBigFuture estimate. Basis: estimated installed accelerator count, not confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://vantage-dc.com/wp-content/uploads/2025/08/VDC_DataSheet_Frontier.pdf",
+      "title": "Vantage Data Centers — Frontier Campus Data Sheet",
+      "publisher": "Vantage Data Centers",
+      "publicationDate": "2025-08-19",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "1.4GW of critical IT load",
+      "projectId": "stargate-shackelford-county",
+      "note": "AUDIT: the 1.4GW/IT-load figure and the 3,700,000 sq ft / 1,200-acre specs are currently cited to openai.com/index/five-new-stargate-sites/, but that OpenAI post appears only to name Shackelford County as a site, not to state these specs -- they trace to Vantage Data Centers' own Frontier campus release/data sheet instead. Recommend re-pointing the source_url for these fields to Vantage's own materials (OpenAI's post remains the right citation for the deal/site-naming itself). SEPARATELY, flagging an unresolved conflict: Vantage/Bisnow reporting gives 1,200 acres (matches tracker), but a congressional fact sheet attributed to Oracle/OpenAI (arrington.house.gov, Sept 2025) states '10 buildings on 700 acres totaling 3.7 million square feet' for this same site -- building count and square footage agree across both, but acreage conflicts by 500 acres. The 1.4GW IT-load figure itself is not in dispute and needs no numeric change; filing primarily for the citation fix and the acreage conflict, which the current schema has no dedicated field for -- recommend manual review at /ingest.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/fir-hills-inc-claims-it-plans-to-build-3gw-35bn-ai-data-center-in-south-korea/",
+      "title": "Fir Hills Inc claims it plans to build 3GW '$35bn' AI data center in South Korea",
+      "publisher": "DataCenterDynamics",
+      "publicationDate": "2025-02-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Fir Hills/SFR estimates that the 3GW data center will need at least $10 billion in investment, possibly increasing to $35 billion",
+      "projectId": "fir-hills-stock-farm-road-3gw-ai-data-center-jeollanam-do",
+      "note": "AUDIT: metrics.csv records CAPEX_USD=$35,000,000,000 at HIGH confidence, treating it as the project's capex figure. But the cited DCD article itself frames $35B as the upper end of a stated $10B-$35B range ('will need at least $10 billion... possibly increasing to $35 billion'), not a settled figure -- and the project remains RUMORED with no construction documented. Recommend downgrading confidence from HIGH to MEDIUM/LOW and/or recording the range explicitly rather than only the ceiling figure. No change recommended to the 3,000 MW power figure, which is already correctly held as an unconfirmed target.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 35000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Source states a $10B-$35B range ('at least $10 billion... possibly increasing to $35 billion'), not a settled figure; project is RUMORED with no construction documented. Recording the ceiling of the range at HIGH confidence overstates certainty -- recommend LOW/MEDIUM and noting the range."
+        }
+      ]
+    }
+  ]
+}
