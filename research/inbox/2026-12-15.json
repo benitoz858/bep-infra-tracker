@@ -1,0 +1,64 @@
+{
+  "submissions": [
+    {
+      "url": "https://fourweekmba.com/ai-ercot-disqualifies-18-large-loads-11-2-gw-in-texas-audit/",
+      "title": "ERCOT Disqualifies 18 Large Loads, 11.2 GW, in Texas Audit",
+      "publisher": "FourWeekMBA",
+      "publicationDate": "2026-12-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Texas's grid operator has disqualified 18 proposed large loads, totalling 11,237 megawatts.",
+      "note": "SITING RESTRICTION: ERCOT filed its Batch Zero Eligibility Verification and Audit Report with the PUCT (Project No. 59142) on 2026-12-10, the deliverable from Gov. Abbott's Aug 3, 2026 audit directive covering every Texas Large Load (data center/crypto-mining) interconnection request >=75MW. Of 362 Large Loads in the batch, 110 had already energized, 344 total (~180,072 MW) cleared verification, and 18 (~11,237 MW) were disqualified and lose their place in the interconnection queue (can reapply in a future batch study). This is a GRID-CONNECTION/interconnection-queue restriction, not a generation or confirmed IT-load figure -- it governs whether a proposed load may proceed toward energization, not how much power is actually delivered. PUCT takes up the findings at its Dec 17, 2026 open meeting; worth a follow-up check after that date. Primary filing: https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf -- this session's network policy blocked WebFetch to both ercot.com and the news-article host, so the exact wording above is from search-engine-extracted text, not a direct read of either source; please verify against the PDF before treating at HIGH confidence. Could not cross-reference the 18 disqualified or 344 cleared projects against tracker project IDs this run because tracker.bepresearch.com was also unreachable from this session -- several tracked Texas projects (e.g. Stargate-adjacent, hyperscaler builds) may be among either group.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 11237,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "ERCOT Batch Zero audit: megawatts associated with the 18 Large Load interconnection requests disqualified in the Dec 10 2026 verification report, per secondary reporting; primary PDF not independently fetched this run"
+        }
+      ]
+    },
+    {
+      "url": "https://cryptobriefing.com/rowan-pauses-texas-data-center-grid-audit/",
+      "title": "Rowan pauses Texas data center amid state grid audit, Bloomberg reports",
+      "publisher": "Crypto Briefing (citing Bloomberg)",
+      "publicationDate": "2026-12-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "ERCOT's reclassification means Rowan no longer has certainty on when the project can connect to the grid at full capacity.",
+      "suggestedProjectName": "Rowan Digital Infrastructure -- Project Stampede (Temple, TX)",
+      "note": "STATUS CHANGE: Rowan Digital Infrastructure (CEO Charley Daitch) paused its 'Project Stampede' data center near Temple, TX after ERCOT reclassified its grid interconnection request amid the same Abbott-ordered Batch Zero audit covered in a companion finding submitted alongside this one. Size is reported inconsistently across outlets -- 300 MW (Bloomberg's original figure) vs 400 MW (other outlets) -- so no power claim is attached here; treat the MW figure as unconfirmed until checked against Rowan's own statement or the ERCOT docket. Could not check this against tracker project IDs this run (tracker API unreachable); may already exist under a different project name -- please check for an existing Temple, TX / Rowan entry before creating a new one.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council approves 90-day moratorium on data centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Denton City Council voted 6-0 to approve an ordinance enacting a 90-day moratorium on new commercial data center developments.",
+      "note": "SITING RESTRICTION: Denton, TX city council unanimously (6-0) passed a 90-day moratorium (~Dec 1, 2026) halting acceptance/processing of new commercial data center development applications, building permits, and utility service agreements citywide. Denton's two previously-approved large-scale projects on city-owned land (Core Scientific; WAHA/Qumulus AI) are explicitly exempted. Texas law allows one 90-day extension (separate vote required) that could stretch the pause to ~180 days (through ~May 31, 2027) -- worth a follow-up check. This is ~2 weeks old as of this run (2026-12-15); flagging in case an earlier daily sweep already caught it -- if so, please treat as a duplicate.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "title": "Investing in Columbia County, Georgia",
+      "publisher": "Google",
+      "publicationDate": "2026-12-02",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "Google announced a $17 billion investment to develop a new data center campus in Columbia County, Georgia.",
+      "suggestedProjectName": "Google -- Columbia County, Georgia Data Center Campus",
+      "note": "NEW PROJECT: Google committed $17B to a new data center campus in Columbia County, Georgia (near Augusta), citing ~450 long-term operational roles plus a construction-phase workforce. This is Google's second $17B US data center announcement within about a month, after its Nov 5, 2026 Wyoming campus (Laramie County/Cheyenne, ~702MW of AEP Bloom fuel-cell generation in the supply mix) -- the Wyoming item is NOT included as a separate finding here since it is over 40 days old and likely already in the queue from an earlier run; flagging only for awareness/dedup context. The $17B figure is total committed investment as stated by Google, not a disclosed IT load or site power figure -- Google's announcement does not appear to break out MW. This session's network policy blocked WebFetch to blog.google, so the exact source wording above was reconstructed from search-engine-extracted text rather than a direct read of the post; please verify phrasing against Google's blog before treating at HIGH confidence. Publication date is an estimate (~Dec 2, 2026, inferred from search context) -- please confirm against the live post.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Company-stated total investment commitment for the campus, per Google's announcement as reported by multiple secondary outlets; not independently fetched from blog.google this run"
+        }
+      ]
+    }
+  ]
+}
