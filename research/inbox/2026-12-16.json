@@ -1,0 +1,86 @@
+{
+  "submissions": [
+    {
+      "url": "https://fourweekmba.com/ai-nscale-pauses-anthropics-460mw-site-until-financing-closes/",
+      "title": "Nscale Pauses Anthropic's 460MW Site Until Financing Closes",
+      "publisher": "FourWeekMBA",
+      "publicationDate": "2026-12-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Nscale Pauses Anthropic's 460MW Site Until Financing Closes",
+      "suggestedProjectName": "Nscale Monarch Compute Campus (Mason County, WV)",
+      "note": "NEW PROJECT, not currently tracked. Nscale began what it called a 'managed ramp-down' of construction (reported starting Dec 9, 2026) at its Monarch Compute Campus, an approx. 8GW site in Mason County, West Virginia, intended to host Anthropic workloads under a compute-services agreement widely reported at up to $45B (that figure is contract/services value, not construction capex - excluded from claims below). Nscale says the pause is temporary, tied to project financing, with financing expected to close Q1 2027; its S-1 reportedly lets Anthropic terminate any tranche delivered late. UNRESOLVED CONFLICT FOR REVIEWER: outlets disagree on Anthropic's committed share of the campus - some cite 460MW (used below), others cite 1.38GW of an initial capacity figure. Separately, Nscale publicly denied FT reporting that its board is considering selling the site. Wide coverage: TechCrunch (2026-12-10), Construction Dive, Bisnow, Irish News, Crypto Briefing. Primary-source confirmation (Nscale's own statement/S-1) could not be fetched directly in this session due to network restrictions - recommend a human check Nscale's investor/press page before promoting this claim's confidence.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 460,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Secondary-source figure for Anthropic's committed share of the campus; disputed by other outlets reporting 1.38GW instead. Not independently confirmed against a primary Nscale statement."
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/microsoft-exits-nscale-s-50mw-loughton-data-center-deal-in-essex",
+      "title": "Microsoft Exits Nscale's 50MW Loughton Data Center Deal in Essex",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-10-19",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Microsoft Exits Nscale's 50MW Loughton Data Center Deal in Essex",
+      "projectId": "nscale-loughton-for-microsoft",
+      "note": "STATUS CHANGE on a tracked project, currently listed ANNOUNCED - this appears unreflected in current status. Microsoft has withdrawn as anchor tenant from Nscale's Loughton (Essex, UK) campus and was reportedly the only signed customer for the site. Reporting attributes the exit to UK Power Networks telling Nscale it cannot supply sufficient grid power until the early-to-mid 2030s. Nscale says it remains committed to the project and the UK, and is exploring on-site generation and an accelerated grid connection; it continues separate Microsoft work in Norway, Portugal, and the US. Coverage: ITPro, City AM, Mobile World Live, Silicon.co.uk, Business Matters. Flagging for reviewer: this news is from Oct-Nov 2026 (outlets give inconsistent dates between Oct 19 and Nov 15), older than this run's ideal 24-72h window, but the loss of the sole anchor tenant appears unreflected in the current ANNOUNCED status and is material enough to surface now. Recommend reviewing toward PAUSED or AT-RISK pending Nscale's own statement, which could not be fetched directly in this session.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council Approves 90-Day Moratorium on Data Centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Denton City Council Approves 90-Day Moratorium on Data Centers",
+      "suggestedProjectName": "N/A - jurisdiction-wide siting restriction, Denton, Texas",
+      "note": "SITING RESTRICTION: Denton, Texas city council voted (reported as unanimous / 6-0) on Dec 1, 2026 to adopt a 90-day moratorium on new commercial data center development: it pauses acceptance and processing of new data center development applications, building permits, and utility service agreements citywide. Denton's two previously approved large-scale projects on city-owned land (Core Scientific, WAHA/Qumulus AI) are explicitly exempted and unaffected. Texas law permits one single 90-day extension (to a maximum 180 days, through roughly May 31, 2027); after expiry the city cannot impose another data center moratorium for two years. Corroborated by Fox4 News, NBC DFW, GovTech. No currently tracked project is named as directly affected by this ordinance (the exempted projects are untouched); submitting as a new general restriction for the Denton, TX jurisdiction in case the siting/restrictions model wants it as a standalone entry.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://cryptobriefing.com/applied-digital-prices-secured-notes-delta-forge/",
+      "title": "Applied Digital Prices $1.49 Billion in Secured Notes for Delta Forge 1",
+      "publisher": "Crypto Briefing",
+      "publicationDate": "2026-12-08",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Applied Digital Prices $1.49 Billion in Secured Notes for Delta Forge 1",
+      "suggestedProjectName": "Applied Digital Delta Forge 1 (Boyce, Louisiana)",
+      "note": "NEW PROJECT, appears distinct from the already-tracked 'Applied Digital Polaris Forge 1' (Ellendale, ND) - do not merge. An Applied Digital subsidiary priced $1.49B in senior secured notes (8.5% coupon, due 2031, priced at 95.607%, Fitch preliminary BB-) on Dec 8, 2026 to help fund a 150MW data center in Boyce, Louisiana, leased to what some outlets report as a Meta subsidiary (Applied Digital itself has described the tenant only as an unnamed investment-grade hyperscaler - treat the Meta identification as unconfirmed/secondary). IMPORTANT - the $1.49B is bond proceeds, not confirmed total project capex: Crypto Briefing reports most of it funds construction, with the remainder repaying a $300M bridge loan and funding reserves/fees, so excluded from claims below to avoid conflating financing size with capex. FourWeekMBA reports roughly two-thirds of proceeds are contingent on a Louisiana power approval with a June 30, 2027 deadline (substation/transmission line still pending per Fitch, via Fortune). Closing reported as expected around Dec 11, 2026 but not independently confirmed.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 150,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Consistently reported site capacity across multiple secondary sources (Crypto Briefing, Baxtel, Blockspace); not confirmed against a primary Applied Digital filing in this session."
+        }
+      ]
+    },
+    {
+      "url": "https://www.intelligentcio.com/north-america/2026/11/17/giga-energy-reveals-us1b-lease-on-project-clay-a-60mw-ai-data-centre-in-texas/",
+      "title": "Giga Energy Reveals US$1B Lease on Project Clay, a 60MW AI Data Centre in Texas",
+      "publisher": "IntelligentCIO",
+      "publicationDate": "2026-11-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Giga Energy Reveals US$1B Lease on Project Clay, a 60MW AI Data Centre in Texas",
+      "suggestedProjectName": "Giga Energy Project Clay (Hunt County, Texas)",
+      "note": "NEW PROJECT. Giga Energy announced (Nov 17, 2026) a 10-year, approx. $1 billion lease with an undisclosed US AI cloud provider for a 60MW data center campus (~30 acres) in Hunt County, Texas, near Dallas. Giga will develop, own, and operate the site for the customer; it reportedly broke ground in July 2026 and targets spring 2027 service entry, with water-free cooling. IMPORTANT - per this tracker's own rule, the $1B figure is 10-year lease/contract revenue, NOT capex, and is excluded from claims below; only the MW figure is submitted as a claim. One secondary analysis refers to the same deal as 'Project Marl' rather than 'Project Clay' - most outlets (Construction Review, Baxtel, Dallas Innovates, BIC Magazine) use 'Project Clay'. Tenant identity is undisclosed in all sources reviewed.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 60,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Consistently reported site capacity across multiple secondary sources; not confirmed against a primary Giga Energy press release in this session."
+        }
+      ]
+    }
+  ]
+}
