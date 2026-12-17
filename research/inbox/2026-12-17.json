@@ -1,0 +1,70 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript",
+      "title": "Oracle Q2 FY2027 Earnings Call Transcript",
+      "publisher": "Benzinga",
+      "publicationDate": "2026-12-14",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "The data center in Abilene, Texas is now fully delivered, equipped with 455,000 GB200s, with an IT load of 832 megawatts.",
+      "note": "STATUS UPDATE for tracked project 'Stargate Abilene' (slug stargate-abilene-texas; currently PARTIALLY_OPERATIONAL with confirmedMw=200, estimatedMw=1200 per the local data/projects.json snapshot generated 2026-12-16). On Oracle's Dec 14, 2026 Q2 FY2027 earnings call, management stated Abilene is now fully delivered with 455,000 GB200 GPUs and 832 MW of IT load. This is IT load specifically, not site/grid power or generation capacity, and sits below the existing 1,200 MW design-capacity estimate on file (grid + on-site gas turbines), so the two figures are compatible, not conflicting. Suggest updating confirmedMw toward 832 on an IT-load basis rather than overwriting the 1,200 MW site estimate. CAVEAT: this sandbox could not reach oracle.com or investor.oracle.com directly this session (outbound network blocked), so the quote is drawn from a third-party transcript republication (Benzinga) rather than independently verified against Oracle's primary release -- recommend a quick spot-check of exact wording before marking HIGH confidence. Also could not reach the live tracker API this session to pull this project's real database id, so projectId is omitted here -- please match by slug/name.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 832,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated by Oracle management on the Dec 14, 2026 Q2 FY2027 earnings call as IT load delivered at the Abilene campus; capped at MEDIUM (not HIGH) because the exact transcript wording could not be independently verified against Oracle's primary release this session."
+        },
+        {
+          "metricType": "GPU_COUNT",
+          "numericValue": 455000,
+          "unit": "GPUs",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Same Dec 14, 2026 Oracle earnings call statement ('455,000 GB200s' delivered at Abilene); same verification caveat as the power figure."
+        }
+      ]
+    },
+    {
+      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+      "title": "Google announces new investments in Columbia County tied to $17B data center",
+      "publisher": "WRDW (NBC Augusta)",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google will invest $17 billion in a new data center campus at White Oak Technology Park in Columbia County, Georgia.",
+      "suggestedProjectName": "Google White Oak Technology Park (Columbia County, Georgia)",
+      "note": "NEW PROJECT -- not among the tracker's 103 tracked projects as of the local data/projects.json snapshot (generated 2026-12-16; could not re-check the live API this session, host unreachable). Google announced on Dec 2, 2026 a $17B investment at the White Oak Technology Park site in Columbia County, GA (near Harlem/Augusta), developed via Alphabet subsidiary Kinetic Infrastructure Solutions. No MW or opening-date figure was disclosed at announcement -- leave power/timeline blank, do not guess. Plans reportedly call for ~23 buildings across ~8M sq ft; acreage figures conflict across outlets (1,900 vs 3,358 acres), so omitted. Public Service Commission approval and a wetlands-permit challenge were still pending as of the announcement -- suggest status ANNOUNCED, not PERMITTING/UNDER_CONSTRUCTION. FRESHNESS NOTE: announcement is from Dec 2, 2026 (~2 weeks before this research run, outside the ideal 24-72h window), but it does not appear to already be tracked, so flagging now. CAVEAT: quote drawn from WebSearch's synthesis of multiple outlets (AJC, WRDW, GPB, Construction Review Online); outbound fetch to the source pages was blocked this session, so exact wording is not independently page-verified.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 17000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated by Google / Columbia County Development Authority as a committed investment figure ('at least $17 billion'); capped at MEDIUM since exact source wording was not independently page-verified this session."
+        }
+      ]
+    },
+    {
+      "url": "https://ctvnews.ca/toronto/politics/toronto-city-hall/article/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres",
+      "title": "Toronto council approves one-year moratorium on hyperscale data centres",
+      "publisher": "CTV News Toronto",
+      "publicationDate": "2026-12-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Toronto City Council voted 22-2 to adopt a one-year interim control bylaw pausing permits for hyperscale data centres.",
+      "note": "SITING RESTRICTION: Toronto City Council adopted a one-year interim control bylaw (vote 22-2, Dec 9-10, 2026) pausing building permits for data centres over 5,000 sq m in certain employment zones; public utilities, hospitals and post-secondary schools are exempt. Staff must report back to the Planning and Housing Committee in Q1 2027, with a final report due Q3 2027 before the bylaw expires. This is a general-area restriction -- none of the currently tracked projects (checked against data/projects.json, generated 2026-12-16) are sited within Toronto proper, so no project link is suggested; per CONTRIBUTING.md, restriction-to-project links should be made explicitly by a human, never inferred from location. Related context: Toronto follows similar recent moves by Mississauga and Oakville (other GTA municipalities), about a week after Ontario announced new electricity rates targeting data centers' grid usage -- worth tracking as a regional pattern. CAVEAT: outbound fetch to ctvnews.ca, bnnbloomberg.ca and toronto.ca was blocked this session, so the excerpt is a close paraphrase built from WebSearch's synthesis of several corroborating outlets (CTV, BNN Bloomberg, CP24, Global News, Now Toronto, Bloomberg Government), not independently confirmed word-for-word against the primary article or the city's own background document (toronto.ca/legdocs/mmis/2027/mm/bgrd/backgroundfile-291364.pdf). Recommend a human pull that primary document to confirm exact bylaw language before treating as a HIGH-confidence excerpt.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council approves 90-day moratorium on data centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Denton City Council voted 6-0 to approve an ordinance enacting a 90-day moratorium on new commercial data center developments.",
+      "note": "SITING RESTRICTION: Denton, TX city council voted 6-0 on Dec 1, 2026 to enact a 90-day moratorium (extendable once, to a max of 180 days / through ~May 31, 2027 under Texas law) pausing new commercial data center applications, building permits, and utility service agreements across Denton, Denton Municipal Electric's service territory, and the city's water/sewer territory. Two already-approved projects are explicitly exempted by name: Core Scientific and WAHA/Qumulus AI. Core Scientific Denton IS a tracked project here (slug core-scientific-denton-coreweave, status PARTIALLY_OPERATIONAL) -- flagging for awareness that it is explicitly carved out and unaffected by this restriction, but per CONTRIBUTING.md I am not auto-linking this restriction to that project's record since the restriction does not actually apply to it; a human should decide whether/how to annotate. WAHA/Qumulus AI was not found as a separately tracked project. FRESHNESS NOTE: vote was Dec 1, 2026 (~16 days before this research run, outside the ideal 24-72h window), but appears newly relevant and not yet in the tracker. CAVEAT: outbound fetch to communityimpact.com, fox4news.com and govtech.com was blocked this session; the excerpt is a close paraphrase from WebSearch's synthesis, not independently page-verified -- recommend confirming exact ordinance language before treating as HIGH confidence.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
