@@ -1,0 +1,42 @@
+{
+  "submissions": [
+    {
+      "url": "https://stockanalysis.com/stocks/orcl/transcripts/749603-q2-2027/",
+      "title": "Oracle (ORCL) Q2 FY2027 Earnings Call Transcript",
+      "publisher": "Oracle Corporation (Q2 FY2027 earnings call, hosted transcript via StockAnalysis.com)",
+      "publicationDate": "2026-12-14",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "Abilene was fully delivered with 455,000 GB200 GPUs across 832 megawatts of IT load",
+      "suggestedProjectName": "Stargate Abilene (OpenAI / Oracle, Texas)",
+      "note": "On Oracle's Dec 14, 2026 Q2 FY2027 earnings call, co-CEO Clay Magouyrk said the Abilene, TX Stargate campus is now fully delivered — 455,000 GB200 GPUs across 832 MW of IT LOAD (not site/grid power draw, which is higher). This is Oracle's first gigawatt-class Stargate campus to reach full delivery and a likely status change (UNDER_CONSTRUCTION -> ONLINE/OPERATIONAL) if the tracker's existing Abilene/Stargate Texas record hasn't already been updated. IMPORTANT CAVEATS: (1) This session's outbound network policy blocked WebFetch/curl to all external hosts this run, including Oracle's own investor-relations site and every news domain tried, so I could not independently fetch the primary transcript PDF (https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf) to confirm the exact wording — the figure is corroborated identically across multiple independent transcript publishers (StockAnalysis.com, Fool.com, Yahoo Finance, Longbridge, Futunn) attributing it to Magouyrk's remarks, but is relayed via secondary transcript services rather than confirmed by me against primary text. Please spot-check the Oracle PDF link directly. (2) The tracker's own /api/projects endpoint (tracker.bepresearch.com) was also unreachable from this session (DNS/proxy policy blocked the host entirely), so I could not check whether Abilene/Stargate Texas already exists under an existing projectId -- please check for an existing record before creating a new project to avoid a duplicate.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 832,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "IT load, stated by Oracle co-CEO Clay Magouyrk on Dec 14 2026 earnings call per convergent transcript-service reporting; not independently verified against Oracle's primary transcript text this run due to session network restrictions"
+        },
+        {
+          "metricType": "GPU_COUNT",
+          "numericValue": 455000,
+          "unit": "GPUs",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "GB200 GPU count stated by Oracle co-CEO on the same call, per the same secondary transcript reporting"
+        }
+      ]
+    },
+    {
+      "url": "https://futurumgroup.com/insights/oracle-q2-fy-2027-faster-cloud-deployments-accelerate-revenue-growth/",
+      "title": "Oracle Q2 FY2027: Faster Cloud Deployments Accelerate Revenue Growth",
+      "publisher": "Futurum Group",
+      "publicationDate": "2026-12-14",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "we would expect operating margins to be somewhat lower in Q3 and Q4 as we start the ramp-up of Shackelford, another project in Texas",
+      "suggestedProjectName": "Stargate Shackelford / Vantage Frontier (OpenAI / Oracle, Texas)",
+      "note": "On the same Dec 14, 2026 earnings call, Oracle management said the Shackelford County, TX Stargate site (Vantage's 'Frontier' campus, ~20km from Abilene) is now entering active ramp-up, which management flagged will pressure near-term operating margins -- i.e. this is a status change signal (permitting/construction -> active ramp-up), not yet a completed-capacity claim. Secondary reporting (Tikr, Blockspace.media) separately describes Shackelford as 'fully permitted' with near-term Vera Rubin rack deliveries, but I could not pin an exact verbatim quote with a specific MW figure for that claim given WebFetch/curl were blocked to all external hosts this run, so no numeric claim is attached here -- flagging for a human to check Oracle's primary transcript and Vantage/Oracle's own site pages for the permitting and capacity figures. Also unable to check against the tracker's existing project list (tracker.bepresearch.com was unreachable this run) for whether this project is already tracked under a different ID.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
