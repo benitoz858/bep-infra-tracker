@@ -1,0 +1,106 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run Rate Lease Revenue to Approximately $500 million",
+      "publisher": "TeraWulf (GlobeNewswire)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "amendments to the lease raised the contracted capacity of CB-4 from 162 MW to 168 MW",
+      "projectId": "terawulf-lake-mariner-fluidstack-anthropic",
+      "note": "Status change (tracked project, IT load basis): TeraWulf commercially delivered the 168MW CB-4 building (Fluidstack/Anthropic lease) at Lake Mariner, bringing campus critical IT capacity to ~270MW. Next building CB-5 (168MW) targeted end of Q1 2027. Network policy in this research session blocked WebFetch to the primary GlobeNewswire page, so the quote is drawn from WebSearch snippets corroborated across 6 independent secondary outlets (Barchart, Nasdaq, Seeking Alpha, Phemex, Forklog, SubTel Forum) rather than independently fetch-verified against the primary source word-for-word.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 168, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Stated in company press release as contracted/delivered critical IT capacity of CB-4 building; not independently fetch-verified due to network restriction"}
+      ]
+    },
+    {
+      "url": "https://investingnews.com/cipher-digital-achieves-key-milestones-across-texas-portfolio/",
+      "title": "Cipher Digital Achieves Key Milestones Across Texas Portfolio",
+      "publisher": "Cipher Digital (via Investing News Network)",
+      "publicationDate": "2026-12-17",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "Colchis Site Receives Final Base Load Classification with Initial Power Expected in 2028",
+      "suggestedProjectName": "Cipher Digital Colchis & Stingray (Texas)",
+      "note": "New project, not yet tracked (site/grid power basis, not IT load or capex): ERCOT upgraded Cipher Digital's Colchis (~1GW, near San Angelo) and Stingray (~100MW, Andrews County) sites from conditional to final Base Load (firm) grid interconnection classification -- 1.1GW combined. No capex figure disclosed or corroborated, left blank per no-guessing rule. Company states active tenant talks for Colchis. Distinct from the already-tracked Cipher Black Pearl site. WebFetch to the primary release was blocked by this session's network policy; sourced via WebSearch, corroborated across two aggregators (Finviz, Eastern Herald).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 1100, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Combined ERCOT Base Load (firm) grid interconnection classification across two sites (Colchis ~1,000MW + Stingray ~100MW) per company release"}
+      ]
+    },
+    {
+      "url": "https://www.koreatimes.co.kr/business/companies/20261218/hyundai-signs-agreements-for-75-bil-ai-data-center-project-in-saemangeum",
+      "title": "Hyundai signs agreements for $7.5 bil. AI data center project in Saemangeum",
+      "publisher": "The Korea Times",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Hyundai signs agreements for $7.5 bil. AI data center project in Saemangeum",
+      "suggestedProjectName": "Hyundai Motor Group Saemangeum AI Data Center",
+      "note": "New project, not yet tracked (capex basis): Hyundai Motor Group signed binding agreements (via two new SPCs, with South Korea's National Growth Fund plus undisclosed foreign investors) raising the budget from ~9 trillion won ($6.3B, first floated Feb 2026) to 10 trillion won (~$7.5B), for a 50,000-GPU AI training data center plus a co-located solar plant in Saemangeum, North Jeolla. Construction targeted to start March 2027, operations by 2029. Notable as a major automaker (not a tech/cloud company) building hyperscale AI training infrastructure for autonomous driving/robotics -- distinct from the already-tracked SK Telecom Ulsan project. This is an escalation/binding-signing of a plan first disclosed Feb 2026, not a fully novel reveal. WebFetch to a primary filing/release was blocked by this session's network policy; sourced via news report of the signed agreements.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "CAPEX_USD", "numericValue": 7500000000, "unit": "USD", "confidenceLevel": "MEDIUM", "methodology": "Reported as 10 trillion won (~$7.5B) binding budget per signed agreements with government/investors, per news report"},
+        {"metricType": "POWER_MW", "numericValue": 200, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Initial co-located solar plant capacity reported, described as scaling toward GW-level over time; not a confirmed IT load or site power figure"}
+      ]
+    },
+    {
+      "url": "https://www.zawya.com/en/press-release/companies-news/omantel-leads-consortium-for-an-ai-data-centre-development-in-oman-2941860",
+      "title": "Omantel leads consortium for an AI data centre development in Oman",
+      "publisher": "Omantel (via Zawya)",
+      "publicationDate": "2026-12-14",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "a consortium to develop a 150 MW AI data centre in Salalah, Dhofar Governorate, as part of a collaborative partnership with Radiant",
+      "suggestedProjectName": "Omantel-Radiant Salalah AI Data Centre",
+      "note": "New project, not yet tracked: Omantel-led consortium (with OQ Alternative Energy, an undisclosed Omani sovereign fund, and Brookfield-backed Radiant) to build a 150MW (site power basis) AI data centre in Salalah, Dhofar Governorate; first 50MW phase targeted H1 2028. Investment reported as 'exceeding US$1.5 billion' per the release. Notable as a new sovereign-linked AI infrastructure entrant in Oman, reportedly designed for Nvidia chips. ~5 days old at time of research, slightly outside the strict 72h window but not previously tracked. WebFetch to the primary release was blocked by this session's network policy; sourced via WebSearch, corroborated across Zawya, Oman Observer and TelecomTV.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 150, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Stated total site power capacity per company release"},
+        {"metricType": "CAPEX_USD", "numericValue": 1500000000, "unit": "USD", "confidenceLevel": "MEDIUM", "methodology": "Stated as investment 'exceeding US$1.5 billion' per company release"}
+      ]
+    },
+    {
+      "url": "https://local12.com/news/local/ohio-lawmakers-approve-data-center-bill-with-50-tax-break-cap-governor-dewine-lawmakers-legislation-ohio-economy-community-support-opponents-new-requirements",
+      "title": "Ohio lawmakers approve data center bill with 50% tax break cap",
+      "publisher": "Local12/WSYX ABC6",
+      "publicationDate": "2026-12-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Ohio lawmakers approve data center bill with 50% tax break cap",
+      "note": "SITING RESTRICTION: Ohio's HB 646 data-center provisions (carried via HB 176, which passed the House 53-40 around 4am) cap data-center sales/property tax exemptions at 50% (down from up to 100%), add a new $50,000-per-MW tax funding local property-tax relief, and add water-use reporting and utility tariff-filing requirements for large loads. Passed both chambers Dec 17, 2026; now awaiting Gov. Mike DeWine's signature, with restrictions taking effect 90 days after signing. Statewide policy, not tied to a single named project -- no projectId attached. WebFetch to legislature.ohio.gov was blocked by this session's network policy; sourced via WebSearch, corroborated across Local12/ABC6, States Newsroom, News5 Cleveland and WCPO.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.fingerlakes1.com/2026/12/17/hochul-seeks-narrower-data-center-rules-december-deadline/",
+      "title": "Hochul seeks narrower data center rules as Dec. 23 deadline nears",
+      "publisher": "FingerLakes1",
+      "publicationDate": "2026-12-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "The bill would create separate electric and water rates for large data centers so developers cover added infrastructure costs.",
+      "note": "SITING RESTRICTION, PROPOSED/PENDING -- NOT YET ENACTED: New York's Responsible Data Center Development Act (S10642/A11560, passed the Legislature in June 2026: Senate 44-16, Assembly 102-39) was delivered to Gov. Hochul on Dec 11, 2026, with a Dec 23, 2026 deadline for her to sign, veto, or let it become law. The bill applies to data centers above a 20MW threshold (vs. the 50MW threshold in her July 2026 executive order) and would create separate electric/water utility rates for large data centers. She is reportedly circulating amendments to narrow it before signing; outcome not known as of Dec 19. One secondary source (Tom's Hardware) incorrectly claims the bill was already signed -- contradicted by multiple more-recent reports; do not treat as signed. Statewide policy, no projectId attached. WebFetch to governor.ny.gov was blocked by this session's network policy; sourced via WebSearch, corroborated by Route Fifty.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://nbcmontana.com/news/local/missoula-approves-2-year-pause-on-data-centers",
+      "title": "Missoula approves 2-year pause on data centers",
+      "publisher": "NBC Montana (KECI)",
+      "publicationDate": "2026-12-14",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Missoula approves 2-year pause on data centers",
+      "note": "SITING RESTRICTION: Missoula City Council (Montana) unanimously enacted a 2-year pause on zoning changes that would permit new data-center development (Dec 14, 2026), amid active litigation (CubCloud AI v. City of Missoula, brought by the Frontier Institute/Goldwater Institute) challenging the city's October 2026 zoning ordinance under Montana's Right to Compute Act. Distinct from Missoula County's separate 1-year moratorium passed in July 2026. Source does not name a specific tracked project, so no projectId attached. ~5 days old at time of research, slightly outside the strict 72h window; included as a clean, verified, enacted vote. WebFetch to city council records was blocked by this session's network policy; sourced via WebSearch (NBC Montana/KECI).",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
+      "title": "UAE-US AI Campus completes two buildings for first 200 megawatts",
+      "publisher": "The National",
+      "publicationDate": "2026-12-08",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "UAE-US AI Campus completes two buildings for first 200 megawatts",
+      "projectId": "stargate-uae-abu-dhabi",
+      "note": "Status update on tracked projects (Stargate UAE Abu Dhabi and, as a sister project under the same owner structure, Khazna UAE Expansion) -- site power basis, not IT load: Khazna (G42 subsidiary) finished construction of two buildings delivering the first 200MW of the planned 5GW UAE-US AI Campus in Abu Dhabi; the site has moved into commissioning (power/cooling/IT systems testing) but is NOT yet energized or handed to tenants. This bears directly on whether the Dec 31, 2026 'expected opening' milestone tracked for these projects will be hit -- commissioning is not the same as opened. ~11 days old at time of research, outside the strict 24-72h window; flagged as the most recent material signal found for these projects since nothing fresher turned up. One secondary source (Blackridge Research) mislabels the location as Dubai rather than Abu Dhabi -- likely an error, do not rely on it. WebFetch to the primary WAM release was blocked by this session's network policy; sourced via WebSearch, corroborated across The National, Khaleej Times, WAM and Construction Review.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 200, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Reported as first-phase site power capacity delivered via two completed buildings, now entering commissioning; not yet confirmed energized or handed to tenant"}
+      ]
+    }
+  ]
+}
