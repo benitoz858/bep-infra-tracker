@@ -1,0 +1,110 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "publisher": "TeraWulf Inc. (GlobeNewswire)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "projectId": "terawulf-lake-mariner-fluidstack-anthropic",
+      "note": "TeraWulf's own release says building CB-4 (168 MW of contracted critical IT capacity, four 42 MW data halls) is now in commercial operation at Lake Mariner, lifting the campus to 270 MW of revenue-generating IT capacity (incl. 60 MW to Core42). Next building, CB-5 (also 168 MW), is expected by end of Q1 2027. Figure is IT load, not site/generation power. Tracker currently shows only a 360 MW total estimate with no confirmed figure for this project. Caveat: outbound fetch to the primary GlobeNewswire page was blocked by this session's network sandbox, so exact wording could not be re-verified against the live page in this run -- please confirm before raising confidence.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 168, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Company press release states the CB-4 building was delivered with 168 MW of contracted critical IT capacity; confidence capped below HIGH because the source page could not be re-fetched in this run to confirm exact wording."}
+      ]
+    },
+    {
+      "url": "https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/",
+      "title": "Oracle Completes OpenAI's Abilene Stargate Data Center Campus Ahead of Schedule",
+      "publisher": "eWeek",
+      "publicationDate": "2026-12-15",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "the campus houses 455,000 Nvidia GB200 GPUs across 832 MW of IT load",
+      "projectId": "stargate-abilene-texas",
+      "note": "Oracle co-CEO Clay Magouyrk said on the company's FY2027 Q2 earnings call (Dec 14) that the Abilene campus is complete, ahead of schedule, with 832 MW of IT load and 455,000 Nvidia GB200 GPUs. Tracker currently shows confirmedMw=200 / estimatedMw=1200 (total site capacity incl. non-IT systems) and status PARTIALLY_OPERATIONAL -- this is a material step up toward full completion. IT-load basis per the source; distinct from the ~1.2 GW total site power figure already on file. Corroborated by multiple outlets (Baxtel, Construction Review, FT via AI Weekly) describing the same Dec 14 earnings disclosure. Caveat: WebFetch to the source was blocked in this sandbox, so the exact earnings-call wording could not be independently re-verified -- treat as a secondary-source paraphrase of an executive statement until confirmed.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 832, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Reported as Oracle co-CEO's own stated IT-load figure on the Q2 FY2027 earnings call (Dec 14, 2026), per eWeek and corroborating outlets; not independently verified against a transcript in this run."}
+      ]
+    },
+    {
+      "url": "https://openai.com/index/stargate-sb-energy-partnership/",
+      "title": "Stargate: SB Energy partnership",
+      "publisher": "OpenAI",
+      "publicationDate": "2026-01-09",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "OpenAI has also selected SBE to build and operate its previously-announced 1.2 GW data center site in Milam County",
+      "projectId": "stargate-milam-county",
+      "note": "OpenAI's own announcement confirms SB Energy (SoftBank subsidiary) as the builder/operator of the already-tracked 1.2 GW Milam County site; tracker currently has no power or capex figures recorded for this project at all, so this fills a real gap even though the announcement itself is from Jan 2026. Newer angle (Dec 1, 2026, per The Information/Reuters via Baxtel, NOT an OpenAI statement): OpenAI is reportedly in talks to deploy ~300 MW of its custom 'Jalapeno' chips at this site -- described explicitly as talks, not a signed deal, so keep this at LOW confidence. The 1.2 GW figure looks like site/interconnection scale; the 300 MW figure (if it firms up) would be a first-phase IT load. Caveat: WebFetch to openai.com was blocked in this sandbox.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 1200, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "OpenAI's own Jan 2026 announcement describes the site as its 'previously-announced 1.2 GW data center site in Milam County'; appears to be site-level capacity, not a stated IT load."},
+        {"metricType": "POWER_MW", "numericValue": 300, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Dec 1, 2026 report (The Information/Reuters, via Baxtel) that OpenAI is 'in talks' to deploy roughly 300 MW of custom Jalapeno chips at the site; explicitly a report of talks, not a confirmed deal."}
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "passed a one-year moratorium on data centers above 2 megawatts",
+      "note": "SITING RESTRICTION: The Town of Plattsburgh, NY (Clinton County) voted Dec 17, 2026 to pass a one-year moratorium barring any new data center above 2 MW, citing grid-capacity and noise concerns. This is well below New York's own statewide moratorium threshold (over 50 MW). A separate City of Plattsburgh ordinance (Local Law P-2, covering crypto-mining/blockchain/AI facilities) is still pending its own vote. No BEP-tracked project currently sits in this jurisdiction, so no projectId applies -- flagging as a new restriction precedent for the siting-restrictions database. Caveat: WebFetch to the source was blocked in this sandbox, so the exact article wording could not be re-verified in this run.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot -- and that is in doubt",
+      "publisher": "Baxtel (citing Wall Street Journal)",
+      "publicationDate": "2026-12-13",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot -- and that is in doubt",
+      "projectId": "stargate-lordstown-ohio",
+      "note": "Per the Wall Street Journal (Dec 12, 2026), reported by Baxtel: OpenAI has exited its Stargate agreement at the former SoftBank/GM plant in Lordstown, OH, reportedly partly over doubts about operator SkyVault's technology maturity. What remains is a 42 MW proof-of-concept building whose zoning permit is disputed and which sits under Lordstown's own local data-center moratorium; Baxtel now lists the site's status as 'In Doubt.' Tracker currently shows UNDER_CONSTRUCTION with no MW figure at all -- this is a major downgrade from the gigawatt-scale ambitions originally announced for this site (per OpenAI's Sept 2025 announcement) to a disputed 42 MW pilot. Caveat: WebFetch to the source was blocked in this sandbox, so the exact WSJ wording could not be independently re-verified -- this is secondary reporting of a primary WSJ story, not the WSJ article itself.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 42, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Secondary reporting (Baxtel, citing WSJ) describes a 42 MW proof-of-concept building as what remains at the site after OpenAI's exit; not independently verified against the WSJ article in this run."}
+      ]
+    },
+    {
+      "url": "https://www.wtoc.com/2026/12/06/another-lawsuit-challenges-effingham-county-zoning-rules-tied-openai-data-center/",
+      "title": "Another lawsuit challenges Effingham County zoning rules tied to OpenAI data center",
+      "publisher": "WTOC",
+      "publicationDate": "2026-12-06",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Another lawsuit challenges Effingham County zoning rules tied to OpenAI data center",
+      "suggestedProjectName": "OpenAI Project Camellia (Effingham County, Georgia)",
+      "note": "NEW PROJECT -- not currently tracked. OpenAI/Octans GA LLC's 'Project Camellia' in Effingham County, GA contracted with Georgia Power for 3.2 GW (announced mid-2026). Reported cost varies by outlet -- about $20B per WTOC vs ~$30B per DataCenterDynamics -- neither is an OpenAI-stated capex figure, so leave capex blank/LOW until a primary number surfaces. The site is now the subject of multiple suits: three Effingham County residents filed a civil RICO/racketeering complaint on Nov 6, 2026 in Effingham County State Court alleging the land deal and zoning approval process were concealed from the public (named defendants include OpenAI, Octans GA LLC, the county's Industrial Development Authority, six county commissioners, the county manager, and the authority's CEO); a separate zoning suit was filed in Superior Court around Dec 3, 2026; and this Dec 6 article reports yet another zoning-rules challenge. A Sept 21, 2026 suit by a conservation group (Southern Environmental Law Center) over open-meetings/open-records issues is also pending. None of the suits currently filed seek to enjoin construction outright. Power basis is a Georgia Power interconnection/generation commitment, not a disclosed IT load. SITING RESTRICTION-adjacent: flagging the zoning litigation specifically because it concerns the legality of the approval process itself. Caveat: WebFetch to the source was blocked in this sandbox.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 3200, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Multiple outlets describe a Georgia Power interconnection/generation contract of 3.2 GW for the site; not an OpenAI-stated IT load figure, and not independently verified in this run."}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/microsoft-exits-nscale-s-50mw-loughton-data-center-deal-in-essex",
+      "title": "Microsoft exits Nscale's 50MW Loughton data center deal in Essex",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-10-19",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Microsoft exits Nscale's 50MW Loughton data center deal in Essex",
+      "projectId": "nscale-loughton-for-microsoft",
+      "note": "CORRECTION to stale tracker data: this project's analyst notes (last verified Jul 28, 2026) still describe it as 'serving Microsoft Azure,' but Microsoft withdrew as anchor tenant around Oct 18-19, 2026 (first reported by The Telegraph; corroborated by DatacenterDynamics, ITPro, CityAM, and BM Magazine as of Nov 15, 2026; also covered by Reuters). Reported driver is grid-connection delay -- national grid power for the site is now not expected until the 2030s per reporting -- though neither company has publicly confirmed the exact cause, and Reuters notes the reason was not specified. Nscale says it remains committed to building the site (would still be the UK's largest AI data center) and is seeking a replacement customer and alternative power sources; the withdrawal may affect Nscale's planned US listing (~$35B target valuation). This is not a 24-72h-fresh story -- flagging explicitly because the live tracker entry does not appear to reflect it roughly two months later. Caveat: WebFetch to the source was blocked in this sandbox.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/",
+      "title": "Elon Musk's mega data center in West Tennessee connects to TVA power grid",
+      "publisher": "WSMV",
+      "publicationDate": "2026-11-30",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "almost a gigawatt of additional power",
+      "projectId": "xai-colossus-2-memphis",
+      "note": "xAI's Colossus 2 (Memphis) connected to the TVA grid over Thanksgiving weekend (~Nov 28-30, 2026). Musk described this as adding 'almost a gigawatt of additional power,' though TVA did not confirm a specific capacity figure or how much is immediately available to the site (per Baxtel, Dec 1). This is in addition to -- not a replacement for -- the tracker's existing 'On-site generation' power source note (gas turbines); the site is now dual-sourced from grid plus on-site generation. Distinct from Epoch AI's Aug 2026 IT-load estimate of 946 MW already reflected in the tracker's analyst notes -- this TVA figure is additional grid capacity, not a new confirmed IT-load total. A permanent gas plant allowing removal of ~69 temporary turbine units is still expected mid-2027. Not within the 24-72h window -- flagging because it postdates the tracker's last-verified analyst note (Aug 1, 2026). Caveat: WebFetch to the source was blocked in this sandbox, and the MW figure is Musk's own unconfirmed claim, not a TVA-stated number.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 1000, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Musk's own stated 'almost a gigawatt of additional power' from the new TVA grid connection, per WSMV/Baxtel reporting; TVA did not confirm a figure, so this is an unconfirmed operator claim relayed via press coverage."}
+      ]
+    }
+  ]
+}
