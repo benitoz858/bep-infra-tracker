@@ -1,0 +1,85 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/",
+      "title": "Oracle Completes OpenAI's Abilene Stargate Data Center Campus Ahead of Schedule",
+      "publisher": "eWeek",
+      "publicationDate": "2026-12-14",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "the campus houses 455,000 Nvidia GB200 GPUs across 832 megawatts of IT load",
+      "suggestedProjectName": "Stargate Abilene",
+      "note": "SITE STATUS UPDATE for tracked project 'Stargate Abilene' (slug stargate-abilene-texas, currently PARTIALLY_OPERATIONAL at 200MW confirmed): Oracle co-CEO Clay Magouyrk said on the Dec 14 2026 FQ2'27 earnings call that the campus is complete and fully operational at 832MW IT load / 455,000 GB200 GPUs, ahead of schedule. IT-load basis, not the 1.2GW total-site power design. This session's network policy blocked WebFetch to the primary Oracle/Investing.com transcript, so the quote is relayed via secondary press coverage (eWeek/Baxtel) and should be checked against the primary transcript before raising confidence.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 832, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Oracle co-CEO stated on Q2 FY27 earnings call, IT-load basis; relayed via secondary press coverage, not independently verified against primary transcript"},
+        {"metricType": "GPU_COUNT", "numericValue": 455000, "unit": "GPUs", "confidenceLevel": "MEDIUM", "methodology": "Same earnings-call statement, GB200 GPU count, relayed via secondary press coverage"}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot - and that is in doubt",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-13",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI has withdrawn from its Stargate agreement at SoftBank's former General Motors plant in Lordstown, Ohio",
+      "suggestedProjectName": "Stargate Lordstown",
+      "note": "SITE STATUS UPDATE for tracked project 'Stargate Lordstown' (slug stargate-lordstown-ohio, currently UNDER_CONSTRUCTION): per the Wall Street Journal (Dec 12 2026, as reported by Baxtel Dec 13), OpenAI has withdrawn from the main Stargate agreement at the former GM/SoftBank plant. Only a disputed 42MW SkyVault proof-of-concept building remains; its zoning permit is contested and the property sits under Lordstown's own data-center moratorium. SoftBank booked a ~\u00a572.5B impairment on the property in its Nov 10 2026 half-year results. Recommend reviewer consider downgrading status toward PAUSED pending confirmation. The original WSJ article was unreachable this run (network policy); excerpt is Baxtel's direct characterization of the WSJ report, not the WSJ's own wording - verify before citing as a direct WSJ quote.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 42, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Remaining disputed pilot-building capacity per secondary reporting of a WSJ story, not company-confirmed"}
+      ]
+    },
+    {
+      "url": "https://www.blackridgeresearch.com/news-releases/terawulf-delivers-168-mw-ai-data-hall-for-fluidstack-and-anthropic-in-new-york-us",
+      "title": "TeraWulf Delivers 168 MW AI Data Hall for Fluidstack and Anthropic in New York, US",
+      "publisher": "TeraWulf (press release, mirrored by Blackridge Research)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "TeraWulf Delivers 168 MW AI Data Hall for Fluidstack and Anthropic in New York",
+      "suggestedProjectName": "TeraWulf Lake Mariner",
+      "note": "SITE STATUS UPDATE for tracked project 'TeraWulf Lake Mariner' (slug terawulf-lake-mariner-fluidstack-anthropic, currently UNDER_CONSTRUCTION, ~360MW estimated): TeraWulf's CB-4 building (168MW IT load, four 42MW halls) is complete and generating lease revenue, bringing Lake Mariner's total revenue-generating IT capacity to roughly 270MW (including a separate ~60MW Core42 arrangement). Leased to Fluidstack to support Anthropic workloads; Google reportedly provides ~$1.8B of credit support on the Fluidstack leases. A further CB-5 building (160MW) is still under construction. IT-load basis throughout; lease revenue is not capex. The primary GlobeNewswire release (globenewswire.com, 2026-12-16) was unreachable this run (network policy) - this excerpt is the press-release headline as mirrored by a secondary outlet, not independently re-verified against GlobeNewswire.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 168, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Company press release states CB-4 building capacity; accessed via secondary mirror, not re-verified against primary GlobeNewswire release"}
+      ]
+    },
+    {
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
+      "title": "UAE-US AI Campus completes two buildings for first 200 megawatts",
+      "publisher": "The National",
+      "publicationDate": "2026-12-08",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "construction completed on the two buildings delivering the first 200 megawatts of compute capacity",
+      "suggestedProjectName": "Stargate UAE",
+      "note": "SITE STATUS UPDATE for tracked project 'Stargate UAE' (slug stargate-uae-abu-dhabi, currently UNDER_CONSTRUCTION): developer Khazna Data Centres says construction is complete on the first two buildings (200MW), the first phase of the eventual 1GW Stargate UAE cluster within the larger 5GW UAE-US AI Campus. Buildings have entered the commissioning phase - construction-complete, not yet confirmed energized/operational. IT-capacity basis per developer statement via local press; not independently re-verified (WebFetch to this source was blocked by network policy this run).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 200, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Developer (Khazna Data Centres) statement on construction completion of first-phase buildings, reported by The National; buildings in commissioning, not yet confirmed energized"}
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Town officials in Plattsburgh Thursday night passed a one-year moratorium on data centers",
+      "note": "SITING RESTRICTION: the Town of Plattsburgh, NY (Clinton County) passed a one-year moratorium on new data centers above 2MW at its Dec 17 2026 meeting (reported Dec 18) - a stricter threshold than New York State's own 50MW trigger. This is distinct from a separate, earlier City of Plattsburgh crypto/AI measure (Local Law P-2, reported 300kW threshold) whose final outcome I could not confirm. No project currently in the tracker is sited in Plattsburgh; flagging for siting-restriction coverage in case it bears on an unlisted project or a future submission.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.foxcarolina.com/2026/12/15/spartanburg-county-council-approves-3-data-centers-sweeping-unanimous-vote/",
+      "title": "Spartanburg County Council approves 3 data centers in sweeping unanimous vote",
+      "publisher": "FOX Carolina (WHNS)",
+      "publicationDate": "2026-12-15",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "AIB's CLT 2, CLT 3 and CLT 4 data centers would add up to 165 megawatts of IT capacity",
+      "suggestedProjectName": "AIB Data Center Spartanburg (CLT2/CLT3/CLT4)",
+      "note": "SITING: Spartanburg County Council (SC) gave final, unanimous approval on Dec 14-15 2026 to three new AIB-developed data center buildings - CLT2 (65MW), CLT3 (50MW), CLT4 (50MW), 165MW combined IT capacity - under a development agreement reportedly including ~$39M in community commitments over 15 years. This appears to proceed under or alongside the county's existing data-center moratorium (reported to apply above 65MW); the exemption basis is unclear from press coverage and should be confirmed. A headline $6.9B capex figure circulating in some outlets appears to cover six total AIB-related projects, not just these three, so capex is left blank per the unknown-stays-blank rule. Not previously tracked under this name in the current data snapshot (generated 2026-12-20).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 165, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Combined IT capacity of three approved buildings (CLT2 65MW + CLT3 50MW + CLT4 50MW) per local news reporting of the county council vote"}
+      ]
+    }
+  ]
+}
