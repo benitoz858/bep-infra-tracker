@@ -1,0 +1,125 @@
+{
+  "submissions": [
+    {
+      "url": "https://baxtel.com/news/oracle-delivers-832mw-abilene-stargate-campus-to-openai-ahead-of-schedule",
+      "title": "Oracle delivers 832MW Abilene Stargate campus to OpenAI ahead of schedule",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-15",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Oracle delivers 832MW Abilene Stargate campus to OpenAI ahead of schedule",
+      "projectId": "stargate-abilene-texas",
+      "note": "AUDIT: tracker's confirmed power is 200 MW (Oracle's April 2026 'In Abilene, 200MW is already operational' statement). Oracle's Dec 14, 2026 FQ2 earnings call (co-CEO Clay Magouyrk) states the campus is now complete at 832 MW of IT load with 455,000 GB200 GPUs, corroborated independently by eWeek, Construction Review Online, FourWeekMBA and Dealroom. Basis: IT load, operator-stated. Recommend confirmedMw 200 -> 832, within the existing 1,200 MW estimated ceiling. Could not WebFetch Oracle's own transcript/press release directly (this session's network policy blocks the host) -- recommend the human reviewer pull the primary transcript before committing, though multiple independent outlets corroborate the figure.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 832,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated by Oracle co-CEO on FQ2 FY27 earnings call (Dec 14, 2026) as delivered IT load for the completed Abilene campus (455,000 GB200 GPUs). Basis: IT load (operator statement)."
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot and that is in doubt",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-13",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot and that is in doubt",
+      "projectId": "stargate-lordstown-ohio",
+      "note": "AUDIT: tracker shows status UNDER_CONSTRUCTION with expectedOpeningDate 2028-12-31 and no capacity recorded, implying a gigawatt-scale site still progressing on the original Sept 2025 Stargate announcement. WSJ reported Dec 12, 2026 (via Baxtel's summary) that OpenAI has withdrawn from the Lordstown agreement entirely; the only facility on site is a 42 MW pilot building whose zoning permit is disputed under Lordstown's data-center moratorium, and SoftBank booked a Y72.5B impairment on the property in its H1 FY results (filed Nov 10, 2026). Recommend status UNDER_CONSTRUCTION -> PAUSED (or CANCELLED pending review), and that the row no longer imply gigawatt-scale capacity. Could not WebFetch the WSJ original or Baxtel directly (network-blocked); corroborated independently by SoftBank's own impairment filing per the same reporting -- recommend reviewer confirm against SoftBank's H1 FY2026 results and the WSJ piece directly.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 42,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Reported scale of the only facility now under development at the site (a pilot building), per WSJ reporting relayed by Baxtel; basis unclear (site vs IT). Project-level 1+ GW ambition from the original announcement is no longer applicable per the same reporting."
+        }
+      ]
+    },
+    {
+      "url": "https://www.sherwood.news/tech/openai-pulls-out-of-stargate-norway-hands-data-center-off-to-microsoft/",
+      "title": "OpenAI pulls out of Stargate Norway, hands data center off to Microsoft",
+      "publisher": "Sherwood News",
+      "publicationDate": "2026-04-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI pulls out of Stargate Norway, hands data center off to Microsoft",
+      "projectId": "stargate-norway-kvandal-narvik",
+      "note": "AUDIT: tracker row still describes this as an 'Nscale-Aker 50/50 JV, OpenAI offtaker' with status UNDER_CONSTRUCTION as of lastVerifiedAt 2026-07-28 -- i.e. it was still wrong when the tracker was last checked, three months after the change. Multiple outlets (The Register, TechCrunch, ITPro, Sherwood, Computerworld) reported in April 2026 that OpenAI dropped plans to buy capacity directly from the Narvik site; Microsoft is taking the capacity instead, with an OpenAI spokesperson confirming the change to CNBC. The 230 MW / 100,000-GPU figures and construction status may still be roughly right for the facility itself, but the tenant/offtaker framing (OpenAI) is stale and should read Microsoft, with the 'Stargate Norway' branding itself reportedly being dropped. Could not WebFetch any of these sources directly (network-blocked this session) -- recommend reviewer verify via The Register or a direct OpenAI/Microsoft statement before changing the tenant field.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "OTHER",
+          "numericValue": null,
+          "text_value": "OpenAI is no longer the offtaker for this site; Microsoft has taken on the capacity instead, as of an April 2026 change widely reported but apparently never reflected in this row.",
+          "unit": "",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Reported by multiple independent outlets (The Register, TechCrunch, ITPro, Sherwood News) citing an OpenAI spokesperson's confirmation to CNBC; not independently WebFetched this session."
+        }
+      ]
+    },
+    {
+      "url": "https://www.theregister.com/2026/03/27/microsoft_ai_crusoe/",
+      "title": "Microsoft takes up residence next to OpenAI, Oracle at Crusoe's 900 MW Texas datacenter expansion",
+      "publisher": "The Register",
+      "publicationDate": "2026-03-27",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Microsoft takes up residence next to OpenAI, Oracle at Crusoe's 900 MW Texas datacenter expansion",
+      "projectId": "abilene-clean-campus-crusoe",
+      "note": "AUDIT: tracker row still frames tenancy as unresolved ('OpenAI declined the expansion and Microsoft is reported to be in talks', confidenceScore 48, LOW confidence, single secondary source), lastVerifiedAt 2026-07-27 -- stale by about nine months. Bloomberg (Mar 24, 2026) and The Register (Mar 27, 2026) report Microsoft has confirmed as tenant for this Crusoe-developed 900 MW campus (two data halls, each 336 MW critical IT load, plus a 900 MW on-site/behind-the-meter power plant), bringing total projected capacity across the full Abilene-area Crusoe site to 2.1 GW combined. First building targeted complete/powered by mid-2027. Recommend: resolve tenant to Microsoft (confidence LOW->MEDIUM/HIGH), and record basis as site/gross power (900 MW on-site generation) vs 336 MW critical IT load per hall where both figures are needed. Could not WebFetch Bloomberg or The Register directly (network-blocked this session) -- recommend reviewer confirm via Crusoe's own press release before committing.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 336,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Each of two new data halls reported to support 336 MW of critical IT load, within a 900 MW on-site/behind-the-meter power plant (site/gross power), per Bloomberg and The Register, March 2026. Basis: IT load for 336 MW figure; 900 MW is site/generation power, not IT load -- do not conflate the two."
+        }
+      ]
+    },
+    {
+      "url": "https://www.neom.com/en-us/newsroom/HUMAIN-and-DataVolt-to-develop-AI-data-center-in-NEOM",
+      "title": "HUMAIN partners with DataVolt to jointly develop 100MW of a 360MW AI data center project in NEOM",
+      "publisher": "NEOM",
+      "publicationDate": "2026-09-01",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "HUMAIN partners with DataVolt to jointly develop 100MW of a 360MW AI data center project in NEOM",
+      "projectId": "datavolt-oxagon-ai-factory-neom",
+      "note": "AUDIT: tracker row shows status ANNOUNCED with analyst note 'no construction on this campus is documented as of mid-2026.' NEOM's own newsroom, corroborated independently by DataCenterDynamics ('HUMAIN breaks ground on NEOM's Oxagon data center'), AGBI ('construction begins on data centre at NEOM's Oxagon'), Zawya and Construction Review Online, reports HUMAIN and DataVolt broke ground around Sept 1, 2026 on a 100 MW first increment within DataVolt's 360 MW first phase of the larger 1.5 GW/$5B Oxagon campus. Recommend status ANNOUNCED -> UNDER_CONSTRUCTION. Note a basis conflict in reporting: some outlets describe the 360 MW as the full 'first phase' (matching the row's existing $5B phase-one capex), while the currently-building increment is only 100 MW of that -- treat 1500 MW/$5B as the unchanged phase-one+ceiling figures, with 100 MW as what is actually under construction now. Could not WebFetch neom.com directly (network-blocked this session) -- recommend reviewer confirm the primary release text before committing.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 100,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Reported as the capacity now under construction (first increment of DataVolt's 360 MW first phase within the 1.5 GW campus), per NEOM's own announcement and independent trade-press corroboration. Basis: unclear (IT vs site) in available reporting."
+        }
+      ]
+    },
+    {
+      "url": "https://next.ink/brief-article/la-prefecture-de-seine-et-marne-autorise-linstallation-de-campus-ia-a-fouju/",
+      "title": "La préfecture de Seine-et-Marne autorise l'installation de Campus IA à Fouju",
+      "publisher": "Next.ink",
+      "publicationDate": "2026-07-29",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "la préfecture de Seine-et-Marne a accordé le 29 juillet l'autorisation d'implanter Campus IA à Fouju",
+      "projectId": "campus-ia-fouju-ile-de-france",
+      "note": "AUDIT: tracker row shows status PERMITTING. Next.ink (and its Aug 13, 2026 brief recap) reports the Seine-et-Marne prefecture granted authorization on July 29, 2026 for Campus IA and RTE to build the data centers and electrical substation, with operating authorizations for the SPV1/SPV2/SPV4 entities covering buildings DC1, DC2 and DC4 (combined reportedly ~346 MW of the 1.4 GW headline target); the other buildings remain unauthorized, and six administrative appeals against the public inquiry are reportedly pending. This refines rather than contradicts the tracker's existing 2026-08-01 correction (only 700 MW contracted with RTE vs the 1.4 GW headline). Recommend status PERMITTING -> UNDER_CONSTRUCTION (partial authorization granted + a substation contract separately awarded to Eiffage), with a note that only a fraction of the full campus is authorized and appeals are unresolved. Could not WebFetch next.ink directly (network-blocked this session) -- recommend reviewer confirm against the prefecture's own arrêté (recueil des actes administratifs) before committing.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 346,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Reported combined capacity of the three buildings (DC1, DC2, DC4) granted operating authorization by the prefecture on 2026-07-29, out of the 1.4 GW headline target; figure is a secondary-source composite (Next.ink/FrenchWeb), basis (IT vs site) unstated."
+        }
+      ]
+    }
+  ]
+}
