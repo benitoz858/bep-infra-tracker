@@ -1,0 +1,95 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus",
+      "title": "TeraWulf completes 168MW data center building at New York campus",
+      "publisher": "DatacenterDynamics",
+      "publicationDate": "2026-12-16",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "TeraWulf completed and commercially delivered CB-4, a 168MW AI data center building at its Lake Mariner Data Campus.",
+      "suggestedProjectName": "TeraWulf Lake Mariner",
+      "note": "SITE STATUS CHANGE on tracked project 'TeraWulf Lake Mariner' (slug terawulf-lake-mariner-fluidstack-anthropic, currently UNDER_CONSTRUCTION): CB-4 (168MW critical IT load across four 42MW halls) is now fully commercially operational, leased to Fluidstack for Anthropic workloads; per coverage, campus revenue-generating IT capacity is now ~270MW total. This is IT load / leased capacity, NOT site power and NOT capex -- reviewer may want to move status toward PARTIALLY_OPERATIONAL or OPERATIONAL and add a POWER_MW metric. Could not match to a real project ID this run (see report) -- please link manually. CAVEAT: this session's outbound WebFetch was blocked by network policy, so the excerpt above is reconstructed from search-engine synthesis of trade-press coverage (DCD, Baxtel, Construction Review, Finviz syndication of the Dec 16 2026 release), not a direct fetch of the original GlobeNewswire release. Please verify exact wording at the source link before treating it as verbatim.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 168,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Company-reported critical IT capacity across four 42MW data halls (CB-4), per trade-press coverage of the Dec 16 2026 announcement; not independently verified via direct source fetch this run."
+        }
+      ]
+    },
+    {
+      "url": "https://lailluminator.com/2026/12/16/entergy-meta-2/",
+      "title": "Regulators advance Entergy's expanded power plans for Meta data center",
+      "publisher": "Louisiana Illuminator",
+      "publicationDate": "2026-12-16",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "The Louisiana Public Service Commission voted 4-1 to approve Entergy's plan for seven more gas turbines serving Meta's Hyperion data center.",
+      "suggestedProjectName": "Meta Hyperion",
+      "note": "SITE STATUS CHANGE on tracked project 'Meta Hyperion' (slug meta-hyperion-louisiana, currently UNDER_CONSTRUCTION): LPSC approved (4-1, Commissioner Davante Lewis dissenting) Entergy's plan for 7 additional gas turbines plus transmission lines, bringing total approved turbines for this campus to 10 (3 approved Aug 2025 + 7 now). Reported buildout cost ~$13-16B across outlets (varies by source: turbines ~$13B + transmission ~$3B, or a combined ~$16B figure). Entergy builds/owns the plants and lines; Meta funds them under a 20-year agreement -- this is utility capex under a PPA-like structure, NOT Meta's own capex, and NOT an IT-load figure. Regulatory docket is reportedly U-37882. Opposition: Sierra Club and consumer/environmental advocates have a pending Baton Rouge court challenge to the PSC's expedited-approval process; construction on the 7 newly approved plants has reportedly not yet commenced. Separately, LPSC approved Entergy's purchase of the Cottonwood gas plant (Orange, TX) same day, ~$1.4B, with Meta contributing a reported $331-378M (sources differ) -- noted here for context, not submitted as a separate finding. CAVEAT: WebFetch was blocked this session (network policy); figures and the 4-1 vote tally are drawn from search-engine synthesis of Louisiana Illuminator / Baxtel / 247wallst coverage, not a direct read of the PSC order. Verify against docket U-37882 before treating as confirmed.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 13000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Press estimate of utility buildout cost for the 7 newly approved turbines plus associated transmission; reported figures range $13-16B depending on outlet, not independently verified against the PSC order."
+        }
+      ]
+    },
+    {
+      "url": "https://blog.google/around-the-globe/google-latin-america/a-new-data-center-in-latin-america/",
+      "title": "A new data center in Latin America",
+      "publisher": "Google",
+      "publicationDate": "2026-12-17",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "Google announced that its Los Teros data center in Canelones, Uruguay is now operational, its second data center in Latin America.",
+      "suggestedProjectName": "Google Canelones (Los Teros), Uruguay",
+      "note": "NEW PROJECT, not currently in the tracker (no Uruguay entries found in the current snapshot). Google's second Latin America site (after Quilicura, Chile), located at Parque de las Ciencias, Canelones. The $850M figure widely reported alongside this announcement is the capex Google cited at its 2024 groundbreaking (land + construction + energy infrastructure) and was NOT restated as a new/final figure in the Dec 17 2026 operational announcement -- treat it as the original estimate, not a confirmed final cost. One secondary aggregator (Baxtel) lists ~50MW site capacity; this is an unconfirmed estimate, not stated by Google. IT load vs. site power basis not disclosed by Google. CAVEAT: this session's WebFetch was blocked by network policy, so the excerpt is reconstructed from search-engine synthesis of the Google blog post plus DCD/Baxtel/MercoPress coverage, not a direct fetch of blog.google. Verify exact wording at the source link.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 850000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Company-stated capex from the 2024 groundbreaking announcement, repeated in Dec 2026 operational coverage; not a newly disclosed final-cost figure as of the switch-on."
+        }
+      ]
+    },
+    {
+      "url": "https://koreaherald.com/article/10973771",
+      "title": "Hyundai Motor Group raises Saemangeum AI data center investment to about 10 trillion won",
+      "publisher": "Korea Herald (via Yonhap)",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Hyundai Motor Group finalized investment plans of about 10 trillion won for an AI data center and solar facilities in Saemangeum.",
+      "suggestedProjectName": "Hyundai Saemangeum AI Data Center, South Korea",
+      "note": "NEW PROJECT, not currently in the tracker. Hyundai Motor Group raised its planned Saemangeum (Jeollabuk-do) AI data center + solar power investment from 5.8 trillion won (announced Feb 2026, ~$4.3B) to approximately 10 trillion won (~$7.4-7.5B; outlets vary slightly, one gives $7.39B). Funding split reported as ~4.9tn won from Hyundai Motor Group plus ~5.1tn won external investment, including a commitment from the state-backed National Growth Fund secured in November 2026. Construction reportedly targeted for March 2027. The data center entity is reportedly 'HMG AI Data Center'; GPU-based compute services are assigned to a separate 'HMG AI Factory' entity. The Feb 2026 plan cited 50,000 GPUs for the original (smaller) investment -- unclear whether that GPU count still applies at the larger investment level, so GPU count is NOT included as a claim here (treat as stale/unconfirmed). Total Hyundai Group investment in the broader Saemangeum region is separately reported at 13.2 trillion won including non-data-center items -- do not conflate with the data center capex figure above. CAVEAT: WebFetch was blocked this session; figures are reconstructed from search-engine synthesis of SBS/Yonhap/Korea Herald/Qazinform coverage, not a direct fetch of the primary release. Verify exact figures before accepting.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 7400000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "KRW 10 trillion converted to USD per press reporting (range ~$7.4-7.5B across outlets); no USD figure was directly stated by the company in sources reviewed."
+        }
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Town officials passed a one-year moratorium on data centers, looking to prohibit any data center above 2 megawatts.",
+      "note": "SITING RESTRICTION: Town of Plattsburgh, NY (Clinton County) passed a one-year moratorium on new data centers above 2MW on Dec 17 2026, after a public hearing. Town Supervisor Chuck Kostyk is quoted (verbatim, per WCAX): \"We know that these facilities are high electric users, high users of water.\" Notably, this 2MW local threshold is far stricter than New York State's own statewide interim data-center review threshold, separately reported elsewhere as >50MW -- worth flagging as a particularly aggressive local restriction. Could not match this to any project currently in the tracker (no Plattsburgh/Clinton County, NY entries found in the current snapshot) -- flag for reviewer in case a candidate site exists. CAVEAT: WebFetch was blocked this session (network policy), so the MW threshold / one-year duration in the excerpt above is a paraphrase reconstructed from search-engine synthesis of the WCAX report, not a verified verbatim quote -- only the Kostyk sentence quoted in this note is attributed as an exact quote by the source. Please confirm the 2MW/one-year figures against the article directly before relying on them.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    }
+  ]
+}
