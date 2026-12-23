@@ -1,0 +1,106 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "publisher": "TeraWulf Inc. (GlobeNewswire)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "suggestedProjectName": "TeraWulf Lake Mariner",
+      "note": "Tracked project (slug terawulf-lake-mariner-fluidstack-anthropic; current snapshot shows estimated_power_mw=360, basis=estimated). CB-4 (168 MW critical IT across four 42MW data halls) was delivered Dec 16 2026, taking the campus to 270MW of revenue-generating critical IT capacity (210MW Fluidstack + 60MW Core42) -- a confirmed/delivered figure, distinct from the prior all-up estimate. CB-5 (160MW) expected by end of Q1 2027. This session's network policy blocked tracker.bepresearch.com and almost all other outbound hosts (including WebFetch), so I could not pull the real projectId or open the primary release directly -- please match to the slug above. Quote is the press-release headline, confirmed verbatim across independent wire reprints (Finviz, Nasdaq, SeekingAlpha).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 168,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Company press release states CB-4 delivered as 168MW critical IT capacity; could not open primary release text directly this session, figure corroborated across multiple independent wire reprints."
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus",
+      "title": "Louisiana PSC approves 5,278MW of gas plants for Meta's Hyperion campus",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-16",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Louisiana PSC approves 5,278MW of gas plants for Meta's Hyperion campus",
+      "suggestedProjectName": "Meta Hyperion",
+      "note": "Tracked project (slug meta-hyperion-louisiana). Louisiana PSC voted 4-1 on Dec 16 2026 to approve Entergy Louisiana's plan for seven new gas-fired generating units (~5,278 MW nameplate generation, in-service 2030-2031) to serve Hyperion. This is GENERATION/site-power capacity Entergy will build, not a confirmed Meta IT-load figure -- do not merge into the project's IT-load basis without checking power_mw_basis. Commissioner Davante Lewis cast the lone dissent; a Sierra Club bid to reopen the proceeding was denied same day. Second approval round (first 3 units approved Aug 2025). Figure is corroborated across Louisiana Illuminator, ESG Dive and Construction Review, though outlets disagree on total project cost ($12.9B-$16B, left blank here since unconfirmed). Could not reach the actual LPSC order or tracker.bepresearch.com from this session's network.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 5278,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Nameplate generation capacity of seven gas units approved by LPSC order, as reported by multiple outlets; basis is generation capacity, not confirmed Meta IT load."
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/loudoun-county-rejects-substation-for-stack-s-144mw-data-center-campus",
+      "title": "Loudoun County rejects substation for STACK's 144MW data center campus",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Board of Supervisors voted 7-1-1 to uphold the denial of a substation for STACK's 144MW data center campus",
+      "suggestedProjectName": "STACK Infrastructure Brambleton (Loudoun County, VA)",
+      "note": "SITING RESTRICTION: Loudoun County, VA Board of Supervisors voted 7-1-1 on Dec 15 2026 to uphold the Planning Commission's denial of a substation needed to serve a STACK Infrastructure 144MW campus in Brambleton; utility NOVEC's appeal was rejected despite county staff recommending approval. STACK has since filed suit in Loudoun County Circuit Court (no hearing scheduled). Not found in the current data/projects.csv snapshot -- likely a new entry. Single-source (Baxtel) -- I could not find independent corroboration or reach tracker.bepresearch.com to check for an existing record; flag for a second source before publishing.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 144,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Campus capacity as reported by a single news source; not independently corroborated."
+        }
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "The proposal looks to prohibit any data center above 2 megawatts",
+      "note": "SITING RESTRICTION: Town of Plattsburgh, NY passed a one-year moratorium on new data centers on Dec 17 2026, barring any facility above 2 MW -- far stricter than New York State's existing 50 MW moratorium threshold. Town Supervisor Chuck Kostyk cited concerns about electricity and water use and said the pause gives the town time to study zoning fit. Separate from a pending City of Plattsburgh (not Town) moratorium on 'high energy computing facilities' proposed by Mayor Wendell Hughes, whose status is unconfirmed -- do not conflate the two jurisdictions. No specific tracked project affected (general restriction), so no project link given.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://baxtel.com/news/ercot-delays-texas-batch-zero-grid-study-results-to-october-8-2027",
+      "title": "ERCOT delays Texas Batch Zero grid study results to October 8, 2027",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-16",
+      "sourceType": "UTILITY_FILING",
+      "excerpt": "ERCOT now plans to publish its Batch Zero study results on October 8, 2027",
+      "note": "SITING RESTRICTION: ERCOT told the PUCT on Dec 16 2026 that Batch Zero large-load interconnection study results will now post Oct 8 2027 -- about 182 days (6 months) past the Apr 9 2027 deadline in its own Planning Guide. Batch Zero governs grid-connection timing for 344 large loads totaling 180,072 MW: 208 'Base Load' projects (72,776 MW, many already energized) and 136 'Studied Load' projects (107,296 MW) still waiting on their power allocation. Stems from Gov. Abbott's Aug 2026 audit directive and the related pause on energizing new data centers/crypto facilities >=75MW. Affects interconnection timing for numerous tracked Texas projects (e.g. IREN Childress, Crusoe Goodnight, Stargate Milam/Shackelford/Wisconsin sites, Cipher Black Pearl) -- worth cross-checking each project's expected_opening_date against this. Could not reach ercot.com or tracker.bepresearch.com directly from this session's network; relying on Baxtel's report of the filing.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://koreaherald.com/article/10973771",
+      "title": "Hyundai Motor Group raises Saemangeum AI data center investment to 10 trillion won",
+      "publisher": "The Korea Herald",
+      "publicationDate": "2026-12-18",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "The total investment scale for the AI data center has increased from the previously planned 5.8 trillion won to 10 trillion won.",
+      "suggestedProjectName": "HMG AI Data Center (Saemangeum, South Korea)",
+      "note": "New project, not in tracker. Hyundai Motor Group signed agreements Dec 18 2026 raising its planned Saemangeum (Jeollabuk-do, South Korea) AI data center investment from 5.8tn to 10tn KRW -- roughly $6.8-7.4B depending on FX source, but Hyundai itself did not state a USD figure, so leave capex in USD blank rather than guess. Hyundai funds 4.9tn won itself; 5.1tn won from undisclosed outside investors, via SPC 'HMG AI Data Center'; sister entity 'HMG AI Factory' will run GPU/HPC services, targeting ~50,000 GPUs in phases for autonomous-driving/robotics training. A separate 344.2bn KRW / 200MW solar facility was also agreed to help power the site. Total group Saemangeum commitment now 13.2tn won. Construction timing conflicts across sources (this report: start March 2027; earlier Hyundai materials: groundbreaking 2027 / completion 2029) -- flag for a human to resolve. Could not WebFetch the primary release text this session (host blocked); figures rely on WebSearch synthesis of several outlets (SBS, Korea Herald, Herald Biz) that agree on the core 10tn-won number.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://baxtel.com/news/google-switches-on-850m-los-teros-data-center-in-uruguay",
+      "title": "Google switches on $850M Los Teros data center in Uruguay",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google pledged more than $850 million for the campus when it announced construction",
+      "suggestedProjectName": "Google Los Teros (Canelones, Uruguay)",
+      "note": "New project, not in tracker (checked data/projects.csv -- no Uruguay/Teros entries). Google's Canelones, Uruguay campus (Parque de las Ciencias) began operating around Dec 17 2026 -- Google's second Latin America site after Quilicura, Chile. The $850M figure is the original Aug 2024 investment pledge (land, construction, energy, associated facilities per the Uruguayan government's framing at groundbreaking) and was not restated by Google at this opening; treat as announcement-stage capex, not a confirmed opening-day figure. Google has not disclosed installed power, IT capacity or PUE -- a ~50MW figure circulating is a Baxtel estimate, not a Google disclosure, so power is left blank pending a primary figure. Cooling is hybrid air + closed-loop water; an earlier Uruguayan Environment Ministry concern over potable-water use (up to 7.6M liters/day) had delayed the project. Google's 2024 materials cited >90% renewable energy matrix for the site.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
