@@ -1,0 +1,110 @@
+{
+  "submissions": [
+    {
+      "url": "https://mgrid.org/2026/12/19/oracle-says-openais-abilene-campus-is-fully-operational-at-832-mw-of-it-load-on-a-1-2-gw-site/",
+      "title": "Oracle Says OpenAI's Abilene Campus Is Fully Operational at 832 MW of IT Load on a 1.2 GW Site",
+      "publisher": "mgrid.org",
+      "publicationDate": "2026-12-19",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Abilene campus now houses 455,000 Nvidia GB200 GPUs across 832 megawatts (MW) of IT load",
+      "projectId": "stargate-abilene-texas",
+      "note": "Oracle co-CEO Clay Magouyrk said on Oracle's Dec 14, 2026 FQ2'27 earnings call that Abilene is complete and fully operational at 832 MW IT load (site built for 1.2 GW total incl. cooling/non-IT load), ahead of schedule. Tracker currently shows PARTIALLY_OPERATIONAL with 200MW confirmed (Apr 2026 statement) -- this suggests a status change to OPERATIONAL and a confirmedMw update to 832. Figure is IT load, not site/generation power. Used slug from yesterday's data/projects.json snapshot as projectId since the live API was unreachable this run -- please confirm the ID matches.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 832, "unit": "MW", "confidenceLevel": "HIGH", "methodology": "Oracle co-CEO Clay Magouyrk stated 832 MW of IT load on the Dec 14, 2026 earnings call"},
+        {"metricType": "GPU_COUNT", "numericValue": 455000, "unit": "GPUs", "confidenceLevel": "HIGH", "methodology": "Oracle co-CEO stated 455,000 Nvidia GB200 GPUs on the same earnings call"}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot -- and that is in doubt",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-13",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "down to a 42 MW pilot -- and that is in doubt",
+      "projectId": "stargate-lordstown-ohio",
+      "note": "Baxtel (Dec 13, 2026), citing a Wall Street Journal report (Dec 12), says OpenAI withdrew from the Stargate agreement at SoftBank's former GM plant in Lordstown, OH. SoftBank's SkyVault facility is now scoped to just a 42 MW pilot whose continuation is reportedly in doubt, partly over SkyVault technology-maturity concerns; SoftBank also recorded an impairment on the property in its Nov 10 results. Suggests UNDER_CONSTRUCTION should move toward PAUSED. I could not reach the original WSJ text to verify directly -- flagging for human review before changing status.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 42, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Secondary reporting (Baxtel citing WSJ) describes the site scaled down to a 42 MW pilot"}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/louisiana-psc-approves-5-278mw-of-gas-plants-for-meta-s-hyperion-campus",
+      "title": "Louisiana PSC approves 5,278MW of gas plants for Meta's Hyperion campus",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-16",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Louisiana PSC approves 5,278MW of gas plants for Meta's Hyperion campus",
+      "projectId": "meta-hyperion-louisiana",
+      "note": "Louisiana Public Service Commission voted 4-1 on Dec 16, 2026 to approve Entergy's plan for seven new gas-fired combined-cycle units (5,278 MW nameplate generation capacity) plus transmission to serve Meta's Richland Parish 'Hyperion' campus. This is generation/utility-side capacity, not confirmed site IT load -- do not overwrite Hyperion's existing 5,000MW estimatedMw figure with this number, they measure different things. Commissioner Davante Lewis cast the lone dissenting vote citing unresolved risk to ratepayers; consumer/environmental groups have since asked a Baton Rouge court to pause the PSC's expedited-approval process pending a separate lawsuit. Recommend confirming against the primary PSC docket before recording.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 5278, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Nameplate generation capacity of seven gas units approved by the Louisiana PSC in a 4-1 vote, as reported by multiple outlets"}
+      ]
+    },
+    {
+      "url": "https://cryptobriefing.com/colossus-2-tva-grid-500kv-1gw/",
+      "title": "Colossus 2 connects to TVA grid at 500kV, adding nearly 1GW of power",
+      "publisher": "Crypto Briefing",
+      "publicationDate": "2026-11-29",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Colossus 2 connects to TVA grid at 500kV, adding nearly 1GW of power",
+      "projectId": "xai-colossus-2-memphis",
+      "note": "Musk posted on X (Nov 29, 2026) that Colossus 2 connected to the TVA grid at 500kV, claiming the tie adds nearly 1GW. TVA confirmed the physical grid connection but did NOT confirm the capacity figure, so the ~1GW number is Musk's claim only. This is a new grid-power source layered on top of the site's existing on-site gas-turbine generation (not a replacement) -- recommend recording separately from the existing 'On-site generation' power.source entry rather than merging the two. Older than the usual 72h window but it's the most recent confirmable infrastructure milestone for this project.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 1000, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Musk's unconfirmed claim of 'nearly one gigawatt' via the new TVA 500kV grid tie; TVA confirmed the connection but not the MW figure"}
+      ]
+    },
+    {
+      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+      "title": "Google's $17B data center: 450 jobs, tax relief plan, power bill pledge",
+      "publisher": "WRDW",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "will bring 450 long-term jobs and thousands of construction jobs",
+      "suggestedProjectName": "Google White Oak Technology Park (Columbia County, Georgia)",
+      "note": "Google announced Dec 2, 2026 a $17B investment in a new data center campus (reported as roughly 23 buildings) at White Oak Technology Park, Columbia County, GA, off I-20. Columbia County approved the underlying agreement with Alphabet subsidiary Kinetic Infrastructure Solutions in August 2026. Google pledges to cover 100% of energy costs tied to the project and contribute $40M/year to the county for 7 years. No MW or IT-load figure disclosed in any source found -- left blank rather than estimated. New project, not currently in the tracker.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "CAPEX_USD", "numericValue": 17000000000, "unit": "USD", "confidenceLevel": "HIGH", "methodology": "Google's own announced investment figure for the Columbia County, GA campus"}
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "the 2 megawatt is going to be pretty similar to a normal medium sized or a smaller sized industrial facility",
+      "note": "SITING RESTRICTION: The Town of Plattsburgh, NY (not the separate City of Plattsburgh proposal) passed a one-year moratorium on data centers on Dec 17, 2026, barring new data centers above 2 MW -- far below New York State's existing 50 MW moratorium threshold. Town Supervisor Chuck Kostyk is quoted explaining the 2 MW cutoff is meant to catch facilities comparable to a small-to-medium industrial plant. No tracked project is sited in Plattsburgh, NY, so no projectId is attached; flagging as a new, unusually low-threshold local restriction worth watching for copycat ordinances.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council approves 90-day moratorium on data centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "a 90-day moratorium on new commercial data center developments",
+      "note": "SITING RESTRICTION: The Denton, Texas City Council voted 6-0 on Dec 1, 2026 to enact a 90-day moratorium halting new data-center development applications, building permits, and utility service agreements; Texas law caps a single extension at another 90 days (max 180 days total, through May 31, 2027), and bars re-imposing another moratorium for two years after this one expires. Denton's two existing large-scale projects (Core Scientific; WAHA/Qumulus AI), which lease city-owned land, are explicitly exempted. No tracked project matches this location. Slightly outside the ideal 24-72h window (vote was ~3 weeks ago) but I found no fresher coverage and it is a notable, unusually strict moratorium among the wave of US local restrictions.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://koreaherald.com/article/10973771",
+      "title": "Hyundai Motor Group raises Saemangeum AI data center investment to 10 trillion won",
+      "publisher": "The Korea Herald",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "the project budget has since grown from 5.8 trillion won to 10 trillion won",
+      "suggestedProjectName": "Hyundai Motor Group Saemangeum AI Data Center",
+      "note": "Hyundai Motor Group confirmed (Dec 18, 2026) it raised its planned Saemangeum, South Korea AI data center investment from 5.8 trillion won to 10 trillion won (~$7.4B), with Hyundai funding 4.9 trillion won and seeking 5.1 trillion won from outside investors not yet named. Facility is planned for up to 50,000 GPUs (HMG AI Factory providing GPU-as-a-Service), built in phases mainly for autonomous-driving/robotics training workloads rather than general-purpose AI. A separate 344.2 billion won / 200 MW solar facility was also signed. Target for full commercial service moved up from early 2030s to 2029. New project for the tracker, not an MOU -- confirmed by the principal company's own figures via multiple Korean outlets.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "CAPEX_USD", "numericValue": 7400000000, "unit": "USD", "confidenceLevel": "MEDIUM", "methodology": "10 trillion KRW converted at approx. market rate; Hyundai's own figures are stated in won, not dollars"},
+        {"metricType": "GPU_COUNT", "numericValue": 50000, "unit": "GPUs", "confidenceLevel": "MEDIUM", "methodology": "Hyundai's stated target GPU count for the facility, to be installed gradually in phases"}
+      ]
+    }
+  ]
+}
