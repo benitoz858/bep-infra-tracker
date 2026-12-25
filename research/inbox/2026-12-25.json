@@ -1,0 +1,95 @@
+{
+  "submissions": [
+    {
+      "url": "https://mgrid.org/2026/12/19/oracle-says-openais-abilene-campus-is-fully-operational-at-832-mw-of-it-load-on-a-1-2-gw-site/",
+      "title": "Oracle Says OpenAI's Abilene Campus Is Fully Operational at 832 MW of IT Load on a 1.2 GW Site",
+      "publisher": "mgrid.org",
+      "publicationDate": "2026-12-19",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "fully delivered with 455,000 GB200s across 832 MW of IT load",
+      "suggestedProjectName": "Stargate Abilene (OpenAI / Oracle, Abilene, TX)",
+      "note": "Status change on a flagship tracked project: Oracle co-CEO Clay Magouyrk stated on the Dec 14 2026 earnings call that Abilene is fully delivered at 832 MW IT load (455,000 GB200 GPUs) on a 1.2 GW-interconnected site — ahead of the prior Q4 2026 target implied by earlier 618 MW/75%-complete disclosures. 832 MW is IT load, distinct from the 1.2 GW ERCOT site interconnection and ~360 MW of on-site gas-turbine backup. Source is a secondary report of a primary earnings-call statement — I could not fetch Oracle's own transcript/IR page directly (outbound network to it was blocked in my sandbox this run), so treat the exact wording as near-verbatim rather than independently verified. Could not map to an existing tracker projectId because the live /api/projects endpoint was also unreachable this run (see delivery note) — please match manually against the Abilene/Stargate entry.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 832, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "IT load figure stated by Oracle co-CEO on Q2 FY27 earnings call (Dec 14, 2026), per secondary reporting; not independently fetched from primary transcript this run."}
+      ]
+    },
+    {
+      "url": "https://www.entergy.com/news/entergy-louisiana-receives-lpsc-approval-for-major-infrastructure-investments-to-support-metas-data-center-and-improve-reliability",
+      "title": "Entergy Louisiana Receives LPSC Approval for Major Infrastructure Investments To Support Meta's Data Center and Improve Reliability",
+      "publisher": "Entergy (company announcement); vote also covered by Louisiana Illuminator and Baxtel",
+      "publicationDate": "2026-12-16",
+      "sourceType": "UTILITY_FILING",
+      "excerpt": "Louisiana PSC approves 5,278MW of gas plants for Meta's Hyperion campus",
+      "suggestedProjectName": "Meta Hyperion (Richland Parish, LA)",
+      "note": "Status change on a tracked project: Louisiana PSC voted 4-1 on Dec 16, 2026 to approve Entergy's plan for seven additional combined-cycle gas units (~5,278 MW generation, not IT load or site load) plus new transmission (incl. a ~100-mile 500kV line) to serve Meta's Hyperion campus. This is generation capacity backing the site, not a revised IT-load or capex figure for Hyperion itself — do not conflate with Meta's own site capex. Secondary outlets give conflicting total cost ($13B+turbines/$3B lines vs. ~$16B overall); I'm deliberately not submitting a capex claim given that spread. I linked Entergy's own press release as the primary source but fetched only the secondary coverage (Baxtel/Illuminator) to build this excerpt — could not reach entergy.com directly this run to confirm exact release wording. ProjectId omitted: live project list was unreachable (see delivery note).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 5278, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Nameplate generation capacity of 7 approved combined-cycle gas units per LPSC order, as reported by secondary coverage (Baxtel); this is new generation serving the site, not Hyperion's IT load."}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/data-centers/kuaishou-unlanqab-3",
+      "title": "ERCOT Delays Texas Batch Zero Grid Study Results to October 8, 2027",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-16",
+      "sourceType": "GOVERNMENT_FILING",
+      "excerpt": "ERCOT Delays Texas Batch Zero Grid Study Results to October 8, 2027",
+      "note": "SITING RESTRICTION: ERCOT told the Public Utility Commission of Texas on Dec 16, 2026 that its 'Batch Zero' large-load interconnection study results will now publish Oct 8, 2027 — six months past the deadline in ERCOT's own Planning Guide. This affects interconnection timing for every large-load (including AI datacenter) project queued in that batch, which plausibly includes several Texas projects already tracked. Flagging as a utility-connection-rule change per the research brief rather than attaching it to one project, since it's queue-wide. Could not fetch the underlying PUCT filing directly this run (network restricted); relying on Baxtel's report of it.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner",
+      "publisher": "TeraWulf (GlobeNewswire company announcement)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner",
+      "suggestedProjectName": "Lake Mariner (TeraWulf, Western New York)",
+      "note": "Status change on a tracked project: TeraWulf's CB-4 building (168 MW critical IT capacity, four 42 MW data halls) at Lake Mariner is complete and commercially delivered as of Dec 16, 2026, bringing revenue-generating critical IT capacity at the campus to 270 MW. Leased to Fluidstack (workloads reported tied to Anthropic) under Google-backed credit support. Deliberately NOT submitting the widely-reported '~$500M annual run-rate lease revenue' figure as a claim here — that is lease/contract revenue, not capex, per the project's own data rules. Could not fetch the GlobeNewswire release directly this run (network restricted) to confirm exact wording beyond the headline; relying on secondary coverage (DCD, Baxtel) that quotes it. ProjectId omitted — live project list unreachable this run.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 168, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Critical IT capacity of the newly-delivered CB-4 building, as stated in TeraWulf's Dec 16, 2026 press release per secondary coverage."}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/hyundai-motor-group-signs-7-5b-saemangeum-ai-data-center-investment-agreement",
+      "title": "Hyundai Motor Group Signs $7.5B Saemangeum AI Data Center Investment Agreement",
+      "publisher": "Baxtel (citing Hyundai Motor Group agreement signing)",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "data center budget rose from 5.8 trillion won to 10 trillion won",
+      "suggestedProjectName": "Hyundai Motor Group AI Data Center, Saemangeum, South Korea",
+      "note": "New project announcement, well over the $1B threshold. Hyundai Motor Group signed an investment agreement on Dec 18, 2026 with the Saemangeum Development Agency, Jeonbuk State, and Gunsan City, raising the data-center-specific budget to 10 trillion won (~$7.5B at current FX; Hyundai itself is putting in 4.9 trillion won, with 5.1 trillion won from external investors it declined to name). Separately signed: a 344.2 billion won / 200MW solar project. Full operation targeted 2029; construction-start date is disputed between outlets (March 2027 per Korea Herald vs. December 2027 per Baxtel) — flagging that discrepancy for the reviewer rather than picking one. Could not fetch Hyundai's own newsroom release directly this run (network restricted); relying on secondary coverage.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "CAPEX_USD", "numericValue": 7500000000, "unit": "USD", "confidenceLevel": "MEDIUM", "methodology": "10 trillion KRW data-center investment figure from Hyundai's Dec 18, 2026 signed agreement, converted to USD at an approximate rate; original figure is in KRW, not independently confirmed in USD by Hyundai."}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/google-switches-on-850m-los-teros-data-center-in-uruguay",
+      "title": "Google Switches On $850M Los Teros Data Center in Uruguay",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Google announced on December 17 that its second data center in Latin America is now operating",
+      "suggestedProjectName": "Los Teros / Canelones Data Center (Google, Uruguay)",
+      "note": "New-to-tracker (or status-change) candidate: Google's Canelones, Uruguay campus (Parque de las Ciencias) went live Dec 17, 2026 — Google's second Latin American site after Quilicura, Chile, after a multi-year delay over environmental review. The $850M figure traces to the Uruguayan government at groundbreaking and is NOT confirmed by Google in its own post, so I'm marking it low confidence rather than treating it as a company-stated capex figure. 50MW capacity is from Baxtel's facility database, also not Google-confirmed — flagging both as estimates per the 'say how you got there' rule. Could not fetch Google's own blog post directly this run (network restricted).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 50, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Facility-database estimate (Baxtel), not stated in Google's own announcement."},
+        {"metricType": "CAPEX_USD", "numericValue": 850000000, "unit": "USD", "confidenceLevel": "LOW", "methodology": "Figure attributed to the Uruguayan government at the project's groundbreaking per Data Center Dynamics; Google has not confirmed this figure itself."}
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "prohibit any data center above 2 megawatts",
+      "note": "SITING RESTRICTION: The Town of Plattsburgh, NY board passed a one-year moratorium on new data centers above 2 MW on Dec 17, 2026 (reported Dec 18). Note this is the TOWN of Plattsburgh — a separate, distinct City of Plattsburgh proposal on 'high-energy computing facilities' (crypto/AI/cloud) was only at the public-hearing stage (Local Law P-2 of 2026) as of mid-December and I found no confirmation it passed; don't conflate the two jurisdictions. Also relevant backdrop (not separately submitted): NY Gov. Hochul's executive order establishing a statewide moratorium-like framework on new hyperscale data centers pending state standards — a reviewer may want to check whether that's already tracked at the state level. Could not fetch the Town's actual local-law text directly this run (network restricted); relying on WCAX's report of the vote.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
