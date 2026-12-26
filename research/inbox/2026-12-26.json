@@ -158,7 +158,7 @@
         {
           "metricType": "CAPEX_USD",
           "numericValue": 6800000000,
-          "unit": "USD (converted from ~10 trillion KRW; conversion varies by outlet)",
+          "unit": "USD",
           "confidenceLevel": "MEDIUM",
           "methodology": "Multiple Korean and trade-press outlets report the 10 trillion KRW total investment figure; USD figure is a secondary-source conversion, not a Hyundai-stated USD amount."
         }
