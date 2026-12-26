@@ -1,0 +1,168 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "publisher": "TeraWulf Inc. (GlobeNewswire)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "The building holds 168 MW of contracted critical IT capacity across four 42 MW data halls.",
+      "suggestedProjectName": "TeraWulf Lake Mariner (tracked project, slug: terawulf-lake-mariner-fluidstack-anthropic)",
+      "note": "STATUS CHANGE on tracked UNDER_CONSTRUCTION project TeraWulf Lake Mariner. Current snapshot (data/projects.json, 2026-12-25) shows confirmedMw blank. This press release confirms building CB-4 (168 MW contracted IT capacity) is now in commercial operation, bringing Lake Mariner's total revenue-generating IT capacity to 270 MW -- this is contracted/leased IT capacity, not site power or generation capacity. Delivery also triggers an additional $1.2B of Google credit support (total ~$1.8B at this campus). Next building, CB-5 (also 168 MW), expected by end of Q1 2027. Could not independently re-fetch the GlobeNewswire page directly (sandbox network policy blocked the host); figures are corroborated across DCD, Benzinga, Baxtel and Finviz reprints of the same release.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 168,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly in company press release as CB-4's contracted critical IT capacity, now in commercial operation."
+        },
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 270,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Company-stated total revenue-generating/contracted critical IT capacity at Lake Mariner campus after CB-4 delivery."
+        }
+      ]
+    },
+    {
+      "url": "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/",
+      "title": "Elon Musk's mega data center in West Tennessee connects to TVA power grid",
+      "publisher": "WSMV (Nexstar)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Colossus 2 connects to TVA grid at 500kV, adding nearly 1GW of power",
+      "suggestedProjectName": "xAI Colossus 2 (tracked project, slug: xai-colossus-2-memphis)",
+      "note": "STATUS CHANGE on tracked UNDER_CONSTRUCTION project xAI Colossus 2. Snapshot lists estimatedMw 2000, confirmedMw blank, power source listed as 'On-site generation.' This report describes the site's first disclosed grid-supplied power via a new 500kV TVA interconnection (~1GW), distinct from the existing behind-the-meter gas turbine generation -- likely a new/additional power basis rather than a replacement, so flag for a human to decide how it updates the power.source field rather than overwriting it. Event is dated Nov 30, outside the usual 24-72h window, but material enough (and plausibly not yet reflected in the tracker) to flag now. Could not WebFetch the article directly to re-verify wording (host blocked by sandbox network policy); quote is as surfaced by search aggregation of this and corroborating outlets (cryptobriefing, Tom's Hardware).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1000,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "News report describing capacity of new 500kV TVA grid interconnection ('nearly 1GW'); not a company-confirmed figure."
+        }
+      ]
+    },
+    {
+      "url": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "title": "CoreWeave Planned AI Data Center Development: Ellisville, Mississippi",
+      "publisher": "CoreWeave",
+      "publicationDate": "2026-12-21",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "CoreWeave plans to invest more than US$6.1 billion to establish a 140 megawatt data center at the I-59 South Industrial Site",
+      "suggestedProjectName": "CoreWeave Ellisville (I-59 South Industrial Site, Jones County, MS)",
+      "note": "New project, not currently tracked. Multiyear investment tied to project milestones at the I-59 South Industrial Site, Ellisville/Jones County, MS. Mississippi Development Authority Data Center Incentive (sales/use tax exemption) plus county/city support; state projects >$300M in local tax revenue over the first decade, ~1,100 skilled-trades construction jobs, 40 FT jobs at completion. No start/finish date or anchor customer disclosed. Capex is company-stated planned multiyear investment, not confirmed capex-at-completion -- distinguish from a one-time figure.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 140,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly on CoreWeave's own project page as planned IT capacity."
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 6100000000,
+          "unit": "USD",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly by CoreWeave as planned multiyear investment ('more than $6.1 billion')."
+        }
+      ]
+    },
+    {
+      "url": "https://coreweave.com/news/coreweave-joins-fontainebleau-digital-and-warfield-18-on-planned-development-in-indiantown-florida",
+      "title": "CoreWeave Joins Fontainebleau Digital and Warfield 18 on Planned Development in Indiantown, Florida",
+      "publisher": "CoreWeave",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "a planned AI data center campus designed for 192.5 megawatts of compute capacity",
+      "suggestedProjectName": "CoreWeave / Fontainebleau Digital - Indiantown, FL (\"Project Growler\")",
+      "note": "New project, not tracked. Site is the 146-acre former Florida Steel Superfund property; Fontainebleau Digital and Warfield 18 are development partners, Florida Power & Light to serve the campus. Still needs approvals/utility review before construction starts -- this is a planning-stage figure, not confirmed. Notably, this project is one of three expressly exempted from the Indiantown Village Council's new pause on large-scale data center applications; worth cross-referencing if/when that local pause itself is logged as a siting restriction. No capex disclosed. Source date reported inconsistently as Dec 10 or Dec 16, 2026 across outlets -- used the dated press reprint (StorageNewsletter/investor page) as the firmer date.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 192.5,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated directly by CoreWeave as the planned compute capacity for the campus."
+        }
+      ]
+    },
+    {
+      "url": "https://penncapital-star.com/technology-information/neighbors-celebrate-as-judge-halts-construction-of-massive-cumberland-county-data-center/",
+      "title": "Neighbors celebrate as judge halts construction of massive Cumberland County data center",
+      "publisher": "Pennsylvania Capital-Star",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "cheaper to stay the proceedings and have [the developer] suffer pecuniary loss from idle construction machinery",
+      "suggestedProjectName": "PAX-1 / Pennsylvania Digital I - Middlesex Township, Cumberland County, PA",
+      "note": "SITING RESTRICTION: Cumberland County Judge Matthew P. Smith granted a stay on Dec 18, 2026 halting construction on the roughly $15B, ~693-acre, up-to-18-building PAX-1 campus, pending a land-use appeal (hearing set for March 2027) brought by five sets of neighboring property owners challenging Middlesex Township's data-center zoning overlay. This reverses the same judge's October ruling that had declined to stop construction. Not currently tracked. Developer identity is reported inconsistently across sources -- Carlisle Development Partners, PowerHouse, and Pennsylvania Data Center Partners all appear -- a human should confirm which entity(ies) actually control the project before creating/linking a record. The $15B figure is a secondary-source estimate not stated in the order itself, so no capex claim is submitted here; the quote above is the clearest verbatim figure-bearing language available (the court's own reasoning for the stay) even though it carries no dollar/MW number.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit",
+      "title": "Texas Presses Pause On 18 Data Center Projects' Grid Connection After Audit",
+      "publisher": "Bisnow",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Rowan Digital Infrastructure is stopping work on Project Stampede, a 400-megawatt development",
+      "suggestedProjectName": "Rowan Digital Infrastructure - Project Stampede, Temple, TX",
+      "note": "SITING RESTRICTION / DELAY: Rowan paused construction on Project Stampede (reported ~$4.2B project) in Temple, TX around Dec 10, 2026, after ERCOT reclassified its grid connection from 'base load' to 'studied load,' pulling it into Governor Abbott's statewide large-load interconnection audit; ERCOT reportedly delayed 18 AI-related interconnection requests in total as part of the same audit. Rowan filed a PUCT complaint (Docket 60396) arguing ERCOT unlawfully invalidated previously-approved stability studies; PUCT reviewed the matter Dec 17, with a hearing expected Feb 2027. Capacity is reported inconsistently -- most outlets say 400 MW, at least one says 300 MW for the same project -- treat as unresolved. Not currently tracked. Publication date of this specific article could not be confirmed, so left blank; the underlying events (pause, PUCT filing, review) are dated as described above.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 400,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Most secondary reports give 400 MW; at least one reports 300 MW for the same project -- figure is disputed across outlets, not a primary company disclosure."
+        }
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX (Gray Media)",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "a proposed one-year restriction on data centers above 2 megawatts",
+      "note": "SITING RESTRICTION: Town of Plattsburgh, NY (Clinton County) Town Board passed a one-year moratorium on Dec 17, 2026 covering any data center over 2 MW -- far below New York State's own 50 MW threshold used in its statewide data-center moratorium framework. Town Supervisor Chuck Kostyk cited grid-load and water-use concerns. Distinct from, and should not be merged with, the separate City of Plattsburgh Common Council proposal (Local Law P-2) targeting crypto-mining/AI facilities, which as of this report had not been adopted. No tracked projects in the current snapshot are sited in Plattsburgh/Clinton County, but this restricts any future siting there -- relevant to the siting-exposure page going forward.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 2,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Threshold stated in the town board measure as reported by local news; original ordinance text not independently retrieved (host not reachable from this sandbox)."
+        }
+      ]
+    },
+    {
+      "url": "https://www.unite.ai/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/",
+      "title": "Hyundai's Saemangeum AI data center plan grows to about KRW 10 trillion",
+      "publisher": "Unite.AI",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Saemangeum AI data center plan rose to about 10 trillion won",
+      "suggestedProjectName": "Hyundai Motor Group AI Data Center - Saemangeum, South Korea",
+      "note": "New project, not tracked. Total investment raised from 5.8 trillion to about 10 trillion KRW on Dec 18, 2026. Structure: two special-purpose companies -- 'HMG AI Data Center' (hyperscale data center) and 'HMG AI Factory' (GPU-based HPC services) -- funded by Hyundai (4.9tn KRW) plus 5.1tn KRW external investment including Korea's state-backed National Growth Fund and undisclosed overseas investors. Construction start reported inconsistently as March 2026 vs March 2027 across outlets; target completion 2029. Scale target reported as ~50,000 GPUs in phases. USD figure below is a conversion by trade press (estimates range ~$6.8-7.4B across outlets); Hyundai has not itself disclosed a USD figure in these reports.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 6800000000,
+          "unit": "USD (converted from ~10 trillion KRW; conversion varies by outlet)",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Multiple Korean and trade-press outlets report the 10 trillion KRW total investment figure; USD figure is a secondary-source conversion, not a Hyundai-stated USD amount."
+        }
+      ]
+    }
+  ]
+}
