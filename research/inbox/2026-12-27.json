@@ -1,0 +1,89 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run Rate Lease Revenue to Approximately $500 million",
+      "publisher": "TeraWulf Inc. (GlobeNewswire)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run Rate Lease Revenue to Approximately $500 million",
+      "suggestedProjectName": "TeraWulf Lake Mariner",
+      "note": "STATUS UPDATE for tracked project 'TeraWulf Lake Mariner' (slug terawulf-lake-mariner-fluidstack-anthropic in nightly snapshot, currently UNDER_CONSTRUCTION). CB-4, a new 168 MW critical-IT-load building (four 42 MW data halls), is now energized and generating lease revenue; capacity is leased to Fluidstack, which hosts Anthropic workloads, with Google providing credit support. Campus-wide revenue-generating critical IT capacity at Lake Mariner is now reported around 270 MW total (including 60 MW to Core42). Figure is IT/critical load, not site or generation power. A third building, CB-5 (also 168 MW), is still under construction, expected ~Q1 2027 — so the campus as a whole likely warrants PARTIALLY_OPERATIONAL rather than full OPERATIONAL. Separately (context only, not part of this submission): TeraWulf signed a 20-year, ~$19B Anthropic lease for a Kentucky campus in July 2026, with service from 2027 and 401MW online by early 2028.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 168, "unit": "MW", "confidenceLevel": "HIGH", "methodology": "Company press release states CB-4 critical IT capacity directly"}
+      ]
+    },
+    {
+      "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf",
+      "title": "Oracle Corporation Q2 FY2027 Earnings Call Transcript",
+      "publisher": "Oracle Corporation",
+      "publicationDate": "2026-12-14",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "completed its Abilene, Texas campus with 455,000 GB200 GPUs and 832 megawatts of IT load",
+      "suggestedProjectName": "Abilene Clean Campus (Crusoe)",
+      "note": "STATUS UPDATE for tracked project 'Abilene Clean Campus (Crusoe)' (slug abilene-clean-campus-crusoe, currently UNDER_CONSTRUCTION) — this is almost certainly the same physical Abilene, TX campus built by Crusoe and operated by Oracle for OpenAI's Stargate program (often called 'Stargate I'). On Oracle's Dec 14 2026 FY27 Q2 earnings call, co-CEO Clay Magouyrk said the campus is complete ahead of schedule: 455,000 Nvidia GB200 GPUs across 832 MW of IT load, against a design capacity of 1.2 GW (ERCOT interconnection already approved at 1.2GW). Figure is IT load per Oracle, not site/generation power. CAUTION: outbound network access to news sites was blocked for this research run, so I could not open Oracle's own transcript PDF or 8-K to confirm the figure is verbatim rather than a secondary paraphrase (it is reconstructed from Benzinga/Motley Fool/eWeek summaries of the call) — please verify wording against the linked transcript before treating as CONFIRMED. Context: in March 2026 Oracle/OpenAI dropped a planned expansion of this campus, and Microsoft instead leased the two expansion buildings from Crusoe. If confirmed, recommend status UNDER_CONSTRUCTION -> PARTIALLY_OPERATIONAL or OPERATIONAL.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 832, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Reported from Oracle's Dec 14 2026 earnings call by multiple secondary financial-media outlets; not independently verified against the primary transcript this run"},
+        {"metricType": "GPU_COUNT", "numericValue": 455000, "unit": "GPUs", "confidenceLevel": "MEDIUM", "methodology": "Same earnings call, GPU model stated as Nvidia GB200; not independently verified against the primary transcript this run"}
+      ]
+    },
+    {
+      "url": "https://utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+      "title": "Louisiana PSC approves 5.2 GW Entergy gas plants for Meta data center campus",
+      "publisher": "Utility Dive",
+      "publicationDate": "2026-12-16",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Louisiana PSC approves 5.2 GW Entergy gas plants for Meta data center campus",
+      "suggestedProjectName": "Meta Hyperion",
+      "note": "POWER/SITING UPDATE for tracked project 'Meta Hyperion' (slug meta-hyperion-louisiana, currently UNDER_CONSTRUCTION) — not a new project. The Louisiana Public Service Commission voted 4-1 on Dec 16 2026 to approve Entergy Louisiana's 'Project Evest': seven new gas-fired plants (four near the Richland Parish campus, three near Entergy's Big Cajun facility in Pointe Coupee Parish) plus transmission, to supply Meta's Hyperion campus under a 20-year contract. This is GENERATION/site-power infrastructure that Entergy will own and rate-base — it is NOT Meta's own confirmed IT load, which remains undisclosed/estimated in the tracker; do not conflate the two. Sources disagree on scale: Utility Dive reports ~5.3 GW at ~$16B; Construction Review Online reports 5,278 MW at a $12.9B generation-expansion cost (various outlets also cite $15B). One commissioner (Davante Lewis) dissented, and opponents sought an emergency court stay from a Baton Rouge judge the same evening. Please verify the exact MW/cost split against Entergy's own release (https://www.entergy.com/news/entergy-louisiana-receives-lpsc-approval-for-major-infrastructure-investments-to-support-metas-data-center-and-improve-reliability) or the LPSC docket before recording a figure.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 5300, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Secondary trade-press report of an LPSC order; conflicts with another outlet's 5,278 MW figure, and basis is new generation capacity, not the project's IT load"}
+      ]
+    },
+    {
+      "url": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "title": "CoreWeave plans to build a 140-megawatt AI data center in Ellisville, Mississippi",
+      "publisher": "CoreWeave",
+      "publicationDate": "2026-12-21",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "CoreWeave plans to invest more than $6.1 billion in phases tied to key project milestones.",
+      "suggestedProjectName": "CoreWeave Ellisville (Mississippi)",
+      "note": "NEW PROJECT, not currently tracked (CoreWeave's only other tracked US site is Lancaster, PA). Planned 140 MW AI data center at the I-59 South Industrial Site, Jones County/Ellisville, Mississippi; CoreWeave says it will invest more than $6.1B in phases tied to project milestones (no construction start/finish date or anchor customer disclosed in coverage). Mississippi Power is named as the power partner; CoreWeave says it will pay for the power infrastructure the project needs. State is providing its Data Center Incentive (sales/use tax exemption on computing equipment); local officials cite ~1,100 peak construction jobs, 40 permanent jobs, and >$300M in local tax revenue over the first decade. Treat the 140MW and $6.1B figures as company-stated ANNOUNCED estimates, not confirmed/metered.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 140, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Company factsheet/announcement states planned capacity directly"},
+        {"metricType": "CAPEX_USD", "numericValue": 6100000000, "unit": "USD", "confidenceLevel": "MEDIUM", "methodology": "Company-stated multiyear investment figure, phased to project milestones"}
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "a proposed one-year restriction on data centers above 2 megawatts",
+      "note": "SITING RESTRICTION: The Town of Plattsburgh, NY (Clinton County) board passed a one-year moratorium on Dec 17 2026 prohibiting any data center above 2 MW. That threshold is far stricter than New York State's own existing temporary statewide moratorium, which caps out at facilities over 50 MW. Town Supervisor Chuck Kostyk cited concerns about energy use as the reason for the low bar. No currently tracked project sits within this town per the nightly snapshot; flagging this for the siting-restrictions dataset since a 2MW threshold could block essentially any future AI or crypto-adjacent facility proposed there. I did not find the exact adopted ordinance text or vote tally, only secondary news coverage.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 2, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "News report of the adopted moratorium's threshold; exact ordinance text and vote tally not independently reviewed"}
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot, and that is in doubt",
+      "publisher": "Baxtel (citing The Wall Street Journal, Dec 12 2026)",
+      "publicationDate": "2026-12-12",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot, and that is in doubt",
+      "suggestedProjectName": "Stargate Lordstown",
+      "note": "STATUS CHANGE (downgrade/at-risk) for tracked project 'Stargate Lordstown' (slug stargate-lordstown-ohio, owner Related Digital, currently UNDER_CONSTRUCTION). Per a Dec 12 2026 Wall Street Journal report (relayed via Baxtel — I could not reach either the WSJ or Baxtel directly this run; outbound network access to news sites was blocked), OpenAI has withdrawn from its Stargate agreement at SoftBank's former GM plant in Lordstown, Ohio. The site is now described as a disputed 42 MW 'proof-of-concept' build, down from the multi-hundred-MW plan announced in Sept 2025, reportedly over concerns about the maturity of SoftBank's 'SkyVault' design. SoftBank booked a ¥72.5B impairment on the Lordstown property in its H1 (to-Sept) FY2026 results. CONFLICTING SIGNAL: Oracle separately told press its broader ~4.5GW Oracle-OpenAI Stargate buildout remains on track and pushed back on 'incorrect reporting' of cancellations — unclear whether that rebuttal was meant to cover Lordstown specifically, since SoftBank (not Oracle) is the counterparty there. Given this is secondhand sourcing I could not independently verify, confidence is LOW — recommend a human pull the original WSJ piece and/or SoftBank's filing before changing the tracked status.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 42, "unit": "MW", "confidenceLevel": "LOW", "methodology": "Secondary report (Baxtel) of WSJ reporting; not independently confirmed against a primary OpenAI/SoftBank statement this run"}
+      ]
+    }
+  ]
+}
