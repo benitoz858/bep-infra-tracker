@@ -1,0 +1,164 @@
+{
+  "submissions": [
+    {
+      "url": "https://baxtel.com/news/oracle-delivers-832mw-abilene-stargate-campus-to-openai-ahead-of-schedule",
+      "title": "Oracle Delivers 832MW Abilene Stargate Campus to OpenAI Ahead of Schedule",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-15",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "fully operational with 455,000 Nvidia GB200 GPUs across 832MW of IT load",
+      "projectId": "stargate-abilene-texas",
+      "note": "AUDIT: tracker confirmedMw=200 (sourced to Oracle's Apr 2026 \"In Abilene, 200MW is already operational\") vs Oracle's Dec 14, 2026 fiscal Q2 FY27 earnings call stating the campus is fully operational with 832 MW of IT load (455,000 GB200 GPUs), independently corroborated by Epoch AI's Nov 1, 2026 estimate of 824 MW IT. Recommend updating confirmedMw to 832 (basis: IT load, operator-stated), keep estimatedMw at 1200 (design ceiling, distinct figure), and consider whether status should move from PARTIALLY_OPERATIONAL toward OPERATIONAL given Oracle's own \"fully operational\" language for this specific campus.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 832,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Oracle stated on its Dec 14, 2026 fiscal Q2 FY27 earnings call that Abilene is fully operational with 455,000 GB200 GPUs across 832 MW of IT load; corroborated by Epoch AI's independent Nov 1, 2026 estimate of 824 MW IT. Basis: IT load (operator-stated)."
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate site is down to a 42 MW pilot, and that is in doubt",
+      "publisher": "Baxtel (reporting The Wall Street Journal, Dec 12, 2026)",
+      "publicationDate": "2026-12-12",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI has withdrawn from its Stargate agreement",
+      "projectId": "stargate-lordstown-ohio",
+      "note": "AUDIT: tracker lists status=UNDER_CONSTRUCTION with OpenAI as TENANT and SoftBank as INVESTOR, power blank. Per WSJ (Dec 12, 2026, via Baxtel): OpenAI has withdrawn from the Stargate agreement at Lordstown; SoftBank sold SkyVault (the site's data-center builder) back to its founders; only a disputed ~42MW proof-of-concept building remains, with zoning contested under Lordstown's data-center construction moratorium. SoftBank's Nov 10, 2026 half-year results reportedly recorded a ~¥72.5B impairment on the property (unverified against the primary filing). Recommend: caveat/remove OpenAI as confirmed tenant pending primary confirmation; consider PAUSED or a 'disputed/reduced scope' status; add the 42MW pilot detail at LOW confidence (single secondary source reporting a paywalled primary report).",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 42,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Per WSJ (Dec 12, 2026, reported by Baxtel), the only remaining structure at the Lordstown site is a disputed 42MW SkyVault proof-of-concept building, after OpenAI reportedly withdrew from the Stargate agreement; basis and tenancy unconfirmed by a primary source."
+        }
+      ]
+    },
+    {
+      "url": "https://seekingalpha.com/pr/20605376",
+      "title": "Cipher Digital Provides Second Quarter 2026 Business Update",
+      "publisher": "Cipher Digital (via Seeking Alpha PR wire)",
+      "publicationDate": "2026-08-04",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "We are proud to have delivered our first HPC data center capacity ahead of schedule and announce that rent has commenced at the site.",
+      "projectId": "cipher-black-pearl-for-aws",
+      "note": "AUDIT: tracker status=UNDER_CONSTRUCTION, expectedOpeningDate=2026-12-28 (today), no actualOpeningDate. Per Cipher Digital's own Q2 2026 Business Update (Aug 4, 2026), confirmed again in Q3 2026 earnings (Nov 2, 2026, which recognized first HPC lease revenue from the site): first HPC capacity delivered to AWS and rent-generating since Aug 2026. Recommend status -> PARTIALLY_OPERATIONAL (consistent with how Stargate Abilene/Galaxy Helios are treated elsewhere in this tracker), actualOpeningDate ~2026-08. Also add a confirmed critical-IT-load metric distinct from the existing 300MW gross-site estimate -- exact MW delivered to date is contested across secondary sources, hence MEDIUM not HIGH confidence.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 216,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Basis: critical IT load under contract to AWS at Black Pearl. First tranche delivered and rent-generating since Aug 2026 per Cipher's Q2 2026 Business Update, confirmed again in Q3 2026 earnings (Nov 2, 2026). Distinct from the existing 300MW gross-site estimate; exact MW-delivered-to-date figure is contested across secondary sources."
+        }
+      ]
+    },
+    {
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
+      "title": "UAE-US AI Campus completes two buildings for first 200 megawatts",
+      "publisher": "The National",
+      "publicationDate": "2026-12-08",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "UAE-US AI Campus completes two buildings for first 200 megawatts",
+      "projectId": "stargate-uae-abu-dhabi",
+      "note": "AUDIT: tracker shows status=UNDER_CONSTRUCTION, expectedOpeningDate=2026-12-31 (this week), estimatedMw=1000, confirmedMw=null. Per The National (Dec 8, 2026, citing G42/Khazna): the first two buildings (200MW design capacity) are construction-complete and commissioning has begun -- NOT yet energized, no tenant/IT load confirmed. Recommend: do not mark as opened/operational when the Dec 31 date passes without further primary confirmation; add a note on the 200MW phase-1 construction-complete/commissioning status; keep status UNDER_CONSTRUCTION and actualOpeningDate null absent a further announcement.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 200,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "First two buildings (200MW design capacity) construction-complete, commissioning phase begun per G42/Khazna statements (Dec 2026); not yet energized, no confirmed tenant/IT load. Basis: site/design capacity, not operating IT load."
+        }
+      ]
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2025/09/26/3157039/0/en/stack-infrastructure-delivers-digital-infrastructure-for-data-center-campus-in-new-mexico.html",
+      "title": "STACK Infrastructure Delivers Digital Infrastructure for Data Center Campus in New Mexico",
+      "publisher": "STACK Infrastructure (via GlobeNewswire)",
+      "publicationDate": "2025-09-26",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "next-generation AI data center site will provide more than 1 GW of capacity",
+      "projectId": "stargate-dona-ana-county",
+      "note": "AUDIT: tracker shows power blank with note 'no per-site capacity was published.' This predates a Sept 26, 2025 STACK Infrastructure release (the site's infrastructure developer, a direct contracted party on this site) stating the Doña Ana County/Project Jupiter campus 'will provide more than 1GW of capacity' -- a missed catch, not new news (release predates the tracker's 2026-07-27 last verification). Recommend adding estimatedMw ~1000 at MEDIUM confidence; basis (IT vs gross) unstated in the release.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1000,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "STACK Infrastructure (site developer) stated the Doña Ana County/Project Jupiter campus 'will provide more than 1 GW of capacity' (Sept 26, 2025 release); IT vs gross basis not specified."
+        }
+      ]
+    },
+    {
+      "url": "https://openai.com/index/stargate-sb-energy-partnership/",
+      "title": "Stargate: SB Energy Partnership",
+      "publisher": "OpenAI",
+      "publicationDate": "2026-01-09",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "selected SBE to build and operate its previously-announced 1.2 GW data center site in Milam County",
+      "projectId": "stargate-milam-county",
+      "note": "AUDIT: tracker shows power blank with note 'no per-site capacity published.' This predates OpenAI's own Jan 9, 2026 announcement naming SB Energy to build/operate the Milam County site at 1.2GW -- a missed catch (announcement predates the tracker's 2026-07-27 last verification). Recommend adding estimatedMw=1200 at MEDIUM confidence (basis IT vs gross/lease capacity unstated); add SB Energy as BUILDER/OPERATOR supplier. Epoch AI's Apr 2026 snapshot shows 0 GW operating with Q4 2028 projected completion -- do not record as confirmedMw.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1200,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "OpenAI's own Jan 9, 2026 announcement states a 1.2GW data center lease for the Milam County site, operated by SB Energy; basis (IT vs gross) not specified; nothing operating yet per Epoch AI (0GW as of Apr 2026, Q4 2028 projected)."
+        }
+      ]
+    },
+    {
+      "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+      "title": "Colossus 2 — Epoch AI Data Centers directory",
+      "publisher": "Epoch AI",
+      "publicationDate": "2026-11-27",
+      "sourceType": "INDUSTRY_REPORT",
+      "excerpt": "an estimated 1,475k H100-equivalents of compute, supported by 1,246 MW of IT power",
+      "projectId": "xai-colossus-2-memphis",
+      "note": "AUDIT: tracker's analystNotes cite Epoch's Aug 2026 estimate of 946MW IT operating. Epoch has since revised (Nov 27, 2026, still current as of its Dec 14, 2026 ranking page) to ~1,246MW IT / ~1,475k H100e / ~$47.2B capex, with its Q1 2027 projection raised from 1,531MW to 1,776MW. Recommend updating the analyst note's Epoch citation to the current estimate. NOTE: do not adopt Musk's unverified Dec 6, 2026 claim the site will 'roughly double' within ~30 days (~2,492MW implied) -- that is an unconfirmed operator target, not an Epoch estimate or primary confirmation, and adopting it would recreate the target-vs-current conflation this tracker is designed to avoid.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1246,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Epoch AI directory estimate (revised 2026-11-27, current as of Epoch's 2026-12-14 ranking page), a satellite/power-draw-based IT load estimate, not an xAI/operator confirmation. Supersedes Epoch's prior Aug 2026 946MW estimate cited in the tracker's analyst notes."
+        }
+      ]
+    },
+    {
+      "url": "https://www.arabnews.pk/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3010270",
+      "title": "Saudi Arabia's Humain targets early 2027 opening for AI campus",
+      "publisher": "Arab News (reporting an Asharq Bloomberg interview)",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "targeting the opening of its first campus in the first quarter of 2027",
+      "projectId": "humain-ai-factories-phase-1-riyadh-dammam",
+      "note": "AUDIT: tracker expectedOpeningDate=2026-06-30 (already past), status=UNDER_CONSTRUCTION, estimatedMw=200. Per HUMAIN CEO Tareq Amin (Asharq Bloomberg interview, reported mid-Dec 2026 by Arab News): the opening target has slipped to Q1 2027. This is a date-slip, not a fabricated-state error -- status UNDER_CONSTRUCTION remains accurate since no opening has occurred. Recommend updating expectedOpeningDate to ~2027-03-31 and adding an analyst note citing this interview. Separately, Amin now describes '250 MW of powered land... to come online in phases' at the renamed campus, slightly above the tracker's 200MW figure -- LOW confidence, likely the same program with modest reported variance, not confident enough to replace the existing 200MW figure outright.",
+      "submitterName": "BEP weekly self-audit agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 250,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "HUMAIN CEO Tareq Amin (Asharq Bloomberg, Dec 2026) describes 250 MW of powered land 'to come online in phases' at the first HUMAIN campus; not yet operational, basis/site split unclear -- treat as a revised target pending primary HUMAIN confirmation."
+        }
+      ]
+    }
+  ]
+}
