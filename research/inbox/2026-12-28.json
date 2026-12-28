@@ -1,0 +1,111 @@
+{
+  "submissions": [
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate Site Is Down to a 42 MW Pilot — And That's in Doubt",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-12",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI has withdrawn from its Stargate agreement at SoftBank's former General Motors plant in Lordstown, Ohio",
+      "suggestedProjectName": "Stargate Lordstown",
+      "note": "STATUS CHANGE on tracked project 'Stargate Lordstown' (slug: stargate-lordstown-ohio, currently UNDER_CONSTRUCTION in the data/ snapshot). Baxtel reports, citing a Dec 12 2026 WSJ story I could not reach directly (paywalled, and this session's network policy blocks outbound fetches to wsj.com and most other news hosts — only WebSearch's indexed summaries were reachable), that OpenAI has withdrawn from the Stargate agreement at the Lordstown site and what remains is a disputed 42 MW proof-of-concept building under SkyVault, sitting inside Lordstown's own data-center moratorium. SoftBank reportedly booked a ¥72.5B impairment on the property. This is a secondary report of a primary (WSJ) story I could not verify firsthand — treat as a strong signal needing a human check against the original WSJ piece before changing status away from UNDER_CONSTRUCTION. IT load vs site power: the 42 MW figure is described as the pilot building's scale, not a site power/generation figure.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 42,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Secondary report (Baxtel) describing the scaled-down Lordstown building as a '42 MW pilot', itself citing WSJ reporting not independently verified by this agent"
+        }
+      ]
+    },
+    {
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/17/khazna-secures-133bn-funding-for-ajman-and-abu-dhabi-data-centres-in-ai-push/",
+      "title": "Khazna secures $1.33bn funding for Ajman and Abu Dhabi data centres in AI push",
+      "publisher": "The National",
+      "publicationDate": "2026-12-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "up to Dh4.25 billion for the company's 100-megawatt AI-optimised data centre in Ajman",
+      "suggestedProjectName": "Khazna UAE Expansion",
+      "note": "New financing (not new capex disclosure — this is a debt facility, distinct from capex) for the tracked project 'Khazna UAE Expansion' (slug: microsoft-khazna-uae-expansion, currently UNDER_CONSTRUCTION). Khazna closed two UAE financing facilities totalling up to AED 4.9bn (~$1.33bn) on/around Dec 17 2026: up to AED 4.25bn for its 100 MW AI-optimised Ajman site, and up to AED 650m for an Abu Dhabi site starting at 30MW with headroom to 50MW. Lender identity (reported elsewhere as ADCB) is unconfirmed by Khazna itself per this source — treat that detail as LOW confidence. The MW figures here are facility/site capacities, not a new capex total; do not record the AED 4.9bn as CAPEX.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 100,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated capacity of the Ajman site tied to the AED 4.25bn financing facility, per company-sourced news report"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-17",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Town officials in Plattsburgh Thursday night passed a one-year moratorium on data centers",
+      "note": "SITING RESTRICTION: The Town of Plattsburgh, NY passed a one-year moratorium (Thursday Dec 17 2026 vote) prohibiting new data centers above 2 MW, following a public hearing. This is a town-level action, distinct from the separate City of Plattsburgh draft 'High Energy Use Facility' ordinance and from NY's existing statewide hyperscale (50MW+) permit moratorium from July 2026 (the state one is likely already in the tracker; this is a new, separate municipal action). No tracked project in this dataset appears sited in the Town of Plattsburgh, so this is logged as a new restriction record pending a reviewer's siting-risk assessment of any nearby projects.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council approves 90-day moratorium on data centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "council voted 6-0 on December 1 for a 90-day pause on new data center developments",
+      "note": "SITING RESTRICTION: Denton, TX city council voted 6-0 on Dec 1 2026 for a 90-day moratorium on new data center development while it drafts zoning rules; under Texas law a second 90-day extension is possible, which could stretch the pause to May 31 2027. Flagging despite being slightly outside the usual 24-72h window because I found no earlier BEP submission referencing it and it is a concrete, binding (not advisory) local action — a reviewer should confirm it isn't already in the queue from a prior day's run.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi",
+      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "publisher": "Data Center Dynamics",
+      "publicationDate": "2026-12-22",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "CoreWeave plans to invest more than $6.1 billion in a 140-megawatt AI data center",
+      "suggestedProjectName": "CoreWeave Ellisville",
+      "note": "NEW project, not currently in the tracked set. CoreWeave announced (~Dec 21-23 2026, via Mississippi state/local officials and its own site) a phased, multiyear $6.1B+ investment in a 140 MW AI data center at the I-59 South Industrial Site in Ellisville, Jones County, Mississippi, under an agreement with the State of Mississippi. CoreWeave says it will pay for the power infrastructure itself; Mississippi Power is the utility partner. Expected ~40 permanent jobs, ~1,100 peak construction jobs. The 140 MW figure's basis (IT load vs. site power) is not explicitly distinguished in coverage I could verify — flagging that ambiguity for a reviewer rather than guessing.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 140,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated facility capacity per company/state announcement, reported by multiple outlets; basis (IT vs site power) not explicitly specified in sources checked"
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 6100000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "'more than $6.1 billion' multiyear investment figure stated in company/state announcement and repeated across trade press"
+        }
+      ]
+    },
+    {
+      "url": "https://www.koreatimes.co.kr/business/companies/20261030/hyundai-motor-advances-63-bil-ai-hub-in-saemangeum",
+      "title": "Hyundai Motor Group expands Saemangeum AI data center plan to 10 trillion won",
+      "publisher": "Korea Times / Korea Herald (multiple outlets)",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "investment scale for the AI data center has increased from the previously planned 5.8 trillion won to 10 trillion won",
+      "suggestedProjectName": "Hyundai Motor Group Saemangeum AI Data Center",
+      "note": "NEW project (strategically notable: >$1B, backed by a major industrial principal, not MOU-stage — this is a signed first-phase investment agreement dated Dec 18 2026). Hyundai Motor Group, via special-purpose company HMG AI Data Center, raised its Saemangeum, South Korea AI data center plan to ~10 trillion won (~$7.4B): 4.9 trillion won from Hyundai itself, 5.1 trillion won from unnamed external investors. Paired with a separate 200MW solar facility (344.2B won) to power the site. Construction reportedly targeted to start March 2027, full operation ~2029. Sources disagree somewhat on the wider program total (9 vs 13.2 trillion won for the broader Saemangeum hub including robotics/hydrogen) — the 10 trillion won figure is specific to the AI data center piece and is the one I'm submitting.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 7400000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "~10 trillion KRW total AI data center investment (4.9tn won Hyundai + 5.1tn won external financing) converted at reported ~$7.4B equivalent across multiple Korean outlets; original figure is in KRW, not a dollar-denominated primary statement"
+        }
+      ]
+    }
+  ]
+}
