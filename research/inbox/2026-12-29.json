@@ -1,0 +1,148 @@
+{
+  "submissions": [
+    {
+      "url": "https://mgrid.org/2026/12/19/oracle-says-openais-abilene-campus-is-fully-operational-at-832-mw-of-it-load-on-a-1-2-gw-site/",
+      "title": "Oracle Says OpenAI's Abilene Campus Is Fully Operational at 832 MW of IT Load on a 1.2 GW Site",
+      "publisher": "mGrid",
+      "publicationDate": "2026-12-19",
+      "sourceType": "EARNINGS_CALL",
+      "excerpt": "fully delivered with 455,000 GB200s across 832 MW of IT load",
+      "note": "TRACKED PROJECT: Stargate Abilene (Oracle/OpenAI, Texas) \u2014 currently listed PARTIALLY_OPERATIONAL in the tracker. On Oracle's Q2 FY27 earnings call (Dec 14, 2026), president Clay Magouyrk said Abilene is now fully delivered: 455,000 Nvidia GB200 GPUs installed, 832 MW of IT load. The campus's design/site capacity is 1.2 GW, so 832 MW IT load leaves headroom \u2014 distinguish IT load (832 MW, delivered) from site design capacity (1.2 GW, not yet built out). Oracle had said 6 of 8 buildings (618 MW, 75%) were delivered as of its September 2026 call; this is the completion of the remaining buildings, ahead of schedule. Note: 'delivered' per Oracle's framing may mean GPUs installed and ready rather than fully energized/running workloads \u2014 recommend reviewer check for a separate energization confirmation before moving status to full OPERATIONAL. No project ID supplied: this session could not reach the live tracker API (network-restricted sandbox) to obtain the real database ID, only a local nightly data snapshot with slugs. The relevant project in the Dec 26, 2026 snapshot has slug 'stargate-abilene-texas'.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 832,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated by Oracle president Clay Magouyrk on the Dec 14, 2026 Q2 FY27 earnings call as IT load delivered at Abilene"
+        },
+        {
+          "metricType": "GPU_COUNT",
+          "numericValue": 455000,
+          "unit": "GPU",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated by Oracle president Clay Magouyrk on the Dec 14, 2026 earnings call: 455,000 GB200 GPUs installed at Abilene"
+        }
+      ]
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "publisher": "GlobeNewswire (TeraWulf press release)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner",
+      "note": "TRACKED PROJECT: TeraWulf Lake Mariner (Fluidstack/Anthropic, New York) \u2014 currently listed UNDER_CONSTRUCTION in the tracker. TeraWulf's CB-4 building (four 42 MW data halls, ~330,000 sq ft, liquid-cooled) at the Lake Mariner campus is now fully operational, leased to Fluidstack for Anthropic workloads, backed by Google credit support. This is IT load delivered, NOT capex \u2014 the ~$500M figure in the headline is average annual run-rate LEASE/RENTAL REVENUE, not a capital expenditure; do not record it as CAPEX. Across the campus, CB-3+CB-4+CB-5 leases to Fluidstack now total roughly 360\u2013378 MW of contracted critical IT capacity (sources vary slightly on the total \u2014 flag as estimate pending primary filing). No project ID supplied: live tracker API was unreachable from this session's network; local snapshot slug is 'terawulf-lake-mariner-fluidstack-anthropic'.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 168,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Company press release: CB-4 building critical IT load delivered and operational at Lake Mariner campus"
+        }
+      ]
+    },
+    {
+      "url": "https://bmmagazine.co.uk/ai/microsoft-exits-loughton-data-centre/",
+      "title": "Microsoft exits Loughton data centre",
+      "publisher": "Business Matters Magazine",
+      "publicationDate": "2026-11-15",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "planned to house 23,040 Nvidia GB300 GPUs from the first quarter of 2027",
+      "note": "TRACKED PROJECT: Nscale Loughton (for Microsoft), Essex, UK \u2014 currently listed ANNOUNCED in the tracker. Microsoft has withdrawn as anchor tenant from Nscale's Loughton campus (planned ~50 MW scaling to ~90 MW, reported investment ~$3bn / \u00a32bn \u2014 sources disagree on currency/figure, needs primary confirmation). Multiple outlets (DatacenterDynamics, Baxtel, ITBrew/IBTimes, Computing) corroborate the withdrawal, first reported mid-October to mid-November 2026. UK Power Networks reportedly told Nscale it cannot supply enough grid power to the site until the early-to-mid 2030s; reporting links the withdrawal to this grid delay, though neither company has confirmed causation on the record. Nscale says: 'We remain committed to both the Loughton project and the UK and we are exploring alternative power sources for the site.' No replacement tenant or revised timeline announced as of the most recent coverage found (mid-November 2026); nothing dated December 2026 located. SITING RESTRICTION angle: the root cause is a multi-year grid interconnection delay from the local DNO (UK Power Networks), relevant to the UK siting-restriction category even though this specific item is a tenant withdrawal, not a formal ban. Recommend reviewer consider moving status from ANNOUNCED toward DELAYED. No project ID supplied: live tracker API unreachable from this session; local snapshot slug is 'nscale-loughton-for-microsoft'.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "GPU_COUNT",
+          "numericValue": 23040,
+          "unit": "GPU",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Reported planned chip count (Nvidia GB300) for the Loughton site prior to Microsoft's withdrawal; figure from trade press, not independently confirmed by Microsoft or Nscale in coverage found"
+        }
+      ]
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council approves 90-day moratorium on data centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-01",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "City Council voted 6-0 to approve an ordinance enacting a 90-day moratorium",
+      "note": "SITING RESTRICTION: Denton, TX City Council passed a 90-day moratorium on new commercial data center development (vote 6-0, Dec 1, 2026), pausing acceptance/processing of new development applications, building permits, and utility service agreements citywide. Texas law allows one 90-day extension (up to 180 days total, through roughly May 31, 2027). Importantly, the moratorium explicitly EXEMPTS the city's two existing operators on city-owned land \u2014 Core Scientific and WAHA/Qumulus AI \u2014 so it does NOT restrict the tracked Core Scientific Denton project's current footprint (local snapshot slug 'core-scientific-denton-coreweave'), only new entrants or new expansions elsewhere in the city. Deliberately not attached to that project ID since the restriction carves it out; flagging for completeness and because it signals wider local pushback (Fort Worth, Lewisville, Irving have also added data-center zoning/permitting restrictions nearby).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "The proposal looks to prohibit any data center above 2 megawatts",
+      "note": "SITING RESTRICTION: The Town of Plattsburgh, NY passed a one-year moratorium on data centers on Dec 17, 2026, barring any facility above 2 MW \u2014 a notably low local threshold (New York State's own separate executive-order moratorium on hyperscale permitting reportedly uses a much larger cutoff, and a pending state bill would set 20 MW; outcome of that bill, due for Gov. Hochul's action around Dec 23, 2026, not confirmed in coverage found). Distinct from the separate City of Plattsburgh's earlier proposal (300 kW threshold, considered Sept 2026, adoption unconfirmed) \u2014 Town and City are different governing bodies. No tracked project located in Plattsburgh. Flagging as a template-setting low-threshold local restriction worth watching for copycat ordinances in other NY towns.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.akingump.com/en/insights/alerts/permitting-reform-law-establishes-new-framework-for-data-center-development",
+      "title": "Permitting Reform Law Establishes New Framework for Data Center Development",
+      "publisher": "Akin Gump",
+      "publicationDate": "2026-12-09",
+      "sourceType": "INDUSTRY_REPORT",
+      "excerpt": "utilities are barred from passing the added retail cost of serving a data center onto other customers",
+      "note": "SITING RESTRICTION: President Trump signed the Bipartisan American Affordability and Jobs Act (BAAJA) on Dec 3, 2026 \u2014 a federal permitting/ratepayer law, not project-specific. Section 2107 bars utilities from passing a qualifying data center's added grid-service cost onto other ratepayers (utilities may still require credit support such as letters of credit/parent guarantees); directs FERC to propose new transmission pricing rules for computational loads by Mar 3, 2027; requires EIA to separately track data-center load growth; creates a DOE Data Center Community Assistance Program for state/local/tribal technical review support. Does NOT override local zoning authority \u2014 moratoriums like Denton's and Plattsburgh's (see other findings in this batch) remain unaffected. Broad national policy shift affecting utility interconnection economics for every US project in the tracker; not tied to one project, so no project ID supplied. Some earlier (November 2026) coverage described the bill as still pending in the House \u2014 rely on the Dec 9, 2026 and later sources for enacted status.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": []
+    },
+    {
+      "url": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "title": "CoreWeave AI Data Center Development \u2014 Ellisville, Mississippi",
+      "publisher": "CoreWeave",
+      "publicationDate": "2026-12-21",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "CoreWeave plans to invest more than $6.1 billion to establish a 140 megawatt data center at the I-59 South site",
+      "suggestedProjectName": "CoreWeave Ellisville",
+      "note": "NEW PROJECT. CoreWeave plans a $6.1B+ multiyear investment in a 140 MW AI data center at the I-59 South Industrial Site, Ellisville, Jones County, Mississippi, announced with the Mississippi Development Authority around Dec 21\u201322, 2026. Spending is phased, tied to project milestones (figure is a planned/committed investment, not yet-incurred capex). Expected ~1,100 peak construction (skilled-trades) jobs and ~40 permanent jobs. Eligible for Mississippi's Data Center Incentive (sales/use tax exemption on qualifying computing equipment/software). CoreWeave says it will pay for the power infrastructure the project needs; the cost of that infrastructure build-out has not been disclosed. A related CoreWeave project (192.5 MW, Indiantown, Florida) is submitted separately in this same batch.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 140,
+          "unit": "MW",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated planned IT capacity in CoreWeave/Mississippi Development Authority joint announcement"
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 6100000000,
+          "unit": "USD",
+          "confidenceLevel": "HIGH",
+          "methodology": "Stated multiyear investment commitment ('more than $6.1 billion') in company/state announcement; phased, tied to milestones"
+        }
+      ]
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "publisher": "DatacenterDynamics",
+      "publicationDate": "2026-12-14",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "CoreWeave proposed a 192.5 MW AI data center campus on 146 acres of the former Florida Steel mill property",
+      "suggestedProjectName": "CoreWeave Indiantown",
+      "note": "NEW PROJECT ('Project Growler' in local filings). CoreWeave, with development partner Fontainebleau Digital and property owner Warfield 18 LLC, proposes a 192.5 MW AI campus on a 146-acre former Florida Steel mill site in Indiantown, Martin County, FL. CoreWeave would build/operate the infrastructure. Site is an EPA Superfund (National Priorities List since 1983) property with 'Ready for Anticipated Use' status; groundwater remediation ongoing. Proposed design uses closed-loop/air-cooled equipment, no cooling towers; power via Florida Power & Light. Expected ~1,200 building-trades jobs at peak construction, mostly Florida-based. SITING RESTRICTION context: the Indiantown Village Council passed a 365-day moratorium on new large-scale data center applications on Nov 19, 2026 (vote 4-1); this CoreWeave project is one of only three projects explicitly exempted/grandfathered from that pause \u2014 worth noting as a permitting-strategy angle, not a blocked project. No construction or operating dates announced; still subject to approvals, utility review, and final agreements. Capex not disclosed in coverage found.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 192.5,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Reported planned capacity in company release and trade press coverage; project not yet through final permitting"
+        }
+      ]
+    }
+  ]
+}
