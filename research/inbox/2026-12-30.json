@@ -1,0 +1,71 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "publisher": "TeraWulf Inc. (GlobeNewswire)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "projectId": "terawulf-lake-mariner-fluidstack-anthropic",
+      "note": "Status update: CB-4 building (168 MW critical IT, four 42 MW halls) delivered and operational, leased to Fluidstack for Anthropic workloads. This is IT capacity delivered, not capex; the $500M figure is annualized lease/contract revenue, not capex or a one-time payment -- do not record it as capex. Company says campus revenue-generating capacity now ~270 MW with ~438 MW expected total once CB-5 (168 MW) delivers, targeted Q1 2027. Company states the build came in within its stated $8-10M/critical-IT-MW development cost guidance (not an absolute capex figure for this building).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 168, "unit": "MW", "confidenceLevel": "HIGH", "methodology": "Company states CB-4 building delivered at 168 MW critical IT capacity, four 42 MW data halls, all operational"}
+      ]
+    },
+    {
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-confirms-32gw-texas-projects-included-ercot-batch-zero-base",
+      "title": "IREN Confirms 3.2GW of Texas Projects Included in ERCOT Batch Zero Base Load",
+      "publisher": "IREN Limited",
+      "publicationDate": "2026-12-18",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "IREN Confirms 3.2GW of Texas Projects Included in ERCOT Batch Zero Base Load",
+      "projectId": "iren-sweetwater",
+      "note": "Status update: utility partners confirmed 3.2 GW across four Texas sites as 'Base Load' under ERCOT's new Batch Zero large-load review: Sweetwater 1 (1.4 GW), Sweetwater 2 (0.6 GW), Childress (0.6 GW), and a newly disclosed site in Roscoe, TX (0.6 GW) not previously in any announcement. IMPORTANT: 'Base Load' is a grid-interconnection/planning designation (these loads are now counted as background demand in ERCOT studies and don't compete for Batch Zero allocation) -- it is NOT confirmation of energized capacity, built IT load, or a timeline. Per reporting, the release itself gave no executive quote, cost, customer, or energization date. A separate 0.15 GW slice of Childress's existing 0.75 GW grid agreement was left out of Base Load status, which IREN attributes to an administrative matter and is pursuing with ERCOT/PUCT. Roscoe is a new site name for this tracker to consider adding separately if not already tracked.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 3200, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "Company-confirmed combined grid interconnection 'Base Load' status across 4 Texas sites; this is a planning/interconnection status, not confirmed built IT load or energized capacity"}
+      ]
+    },
+    {
+      "url": "https://utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+      "title": "Louisiana PSC approves 5.2 GW Entergy gas plants for Meta data center campus",
+      "publisher": "Utility Dive",
+      "publicationDate": "2026-12-16",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Louisiana PSC approves 5.2 GW Entergy gas plants for Meta data center campus",
+      "projectId": "meta-hyperion-louisiana",
+      "note": "Power-supply development for the Hyperion campus: Louisiana PSC voted 4-1 on Dec 16, 2026 to approve Entergy Louisiana's plan (publicly discussed as 'Project Evest') for 7 additional gas-fired combined-cycle plants totaling roughly 5,278 MW (~5.2-5.3 GW), to serve Meta's Hyperion data center under a 20-year minimum-bill contract. This is NEW GENERATION capacity Entergy will build/own to power the site -- it is site/generation power, NOT Meta's IT load and NOT Meta capex (cost is borne by Entergy and recovered via Meta's contract plus, disputed, ratepayers). Cost estimates for this tranche vary significantly across outlets ($10B-$16B), so no capex claim is submitted -- reviewer should pull the PSC order/docket directly for the authoritative figure. Combined with an earlier Aug-2025 PSC approval of 3 plants (~2,262 MW), cumulative approved generation for this campus is now ~7,540 MW. Commission also separately approved (4-1) Entergy's acquisition of the 1.26 GW Cottonwood, TX gas facility, tied to the same Meta arrangement. Opposed by Sierra Club, Earthjustice, and other ratepayer/consumer advocates, who dispute claims that non-Meta customers won't bear cost -- worth noting given the siting/ratepayer-impact angle this tracker cares about even though it's not a formal siting restriction.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 5278, "unit": "MW", "confidenceLevel": "MEDIUM", "methodology": "News reporting of PSC-approved new generation (gas plant) capacity for the campus; this is site/generation power, not Meta's IT load"}
+      ]
+    },
+    {
+      "url": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "title": "CoreWeave to Build 140MW, $6.1 Billion AI Data Center in Ellisville, Mississippi",
+      "publisher": "CoreWeave",
+      "publicationDate": "2026-12-21",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "CoreWeave to Build 140MW, $6.1 Billion AI Data Center in Ellisville, Mississippi",
+      "suggestedProjectName": "CoreWeave Ellisville (Jones County, Mississippi)",
+      "note": "NEW PROJECT candidate, not currently in the tracker (checked against 103-project snapshot, no Ellisville/Jones County entry). CoreWeave plans >$6.1B multi-year investment for a 140 MW facility at the I-59 South Industrial Site, Jones County/Ellisville, MS, under a multi-year agreement with the state, with spending tied to project milestones (i.e. not all committed upfront -- flag as phased capex, not a lump sum). Eligible for Mississippi's Data Center Incentive (sales/use tax exemption on computing equipment). Reported ~40 permanent jobs, ~1,100 peak construction jobs. CoreWeave says it will cover its own power-infrastructure buildout costs; Mississippi Power has separately said large customers should bear their own cost share -- worth watching for a ratepayer dispute similar to Louisiana's. Publication date is approximate (coverage clustered Dec 21-22, 2026); reviewer should confirm exact date from the company's own page or the state's press release.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {"metricType": "POWER_MW", "numericValue": 140, "unit": "MW", "confidenceLevel": "HIGH", "methodology": "Company's own project page states 140 MW facility"},
+        {"metricType": "CAPEX_USD", "numericValue": 6100000000, "unit": "USD", "confidenceLevel": "HIGH", "methodology": "Company states >$6.1 billion multiyear investment, phased and tied to project milestones under state agreement"}
+      ]
+    },
+    {
+      "url": "https://governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "title": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law",
+      "publisher": "Office of Governor Kathy Hochul",
+      "publicationDate": "2026-12-24",
+      "sourceType": "GOVERNMENT_FILING",
+      "excerpt": "ends state sales tax breaks and discounted hydropower incentives for data centers of 20 MW or more",
+      "note": "SITING RESTRICTION: Gov. Hochul signed the Responsible Data Center Development Act (S.10642/Gonzalez / A.11560) on Dec 23-24, 2026 (sources split on the 23rd vs 24th; governor's release is dated Dec 24). CAUTION ON FIGURES: this session's network access could not reach the primary governor.ny.gov release or the enrolled bill text directly (host blocked), so the quoted excerpt above is drawn from secondary reporting (24/7 Wall St) describing the tax-break provision, NOT a verbatim quote from the bill or the governor's own release -- treat as a paraphrase pending verification, which is why no numeric claims are attached. Outlets disagree materially on core terms: the MW threshold is variously reported as 20 MW, 36 MW, or 50 MW depending on provision (tax breaks vs. moratorium extension vs. community-fund payments), and the moratorium extension is described as anywhere from 'six months' to 'one year' to 'through 2027'. One quoted Hochul statement: \"When massive data centers started expanding across New York, I made clear that New Yorkers would not be left footing the bill.\" Reported provisions needing confirmation: extends the existing statewide hyperscale (>=36MW, per the original July 2026 executive moratorium) development pause; ends sales-tax exemptions for >=20MW facilities; may require community-investment-fund payments (one outlet cites $1M per MW for facilities >=36MW) and new NYSERDA/DPS energy-efficiency design standards. Affects New York data center development broadly; no single tracked project is the subject, though TeraWulf's planned Lansing, NY site (uncontracted, per reporting) was specifically flagged as exposed to the law's cost impact. STRONGLY recommend a human pull the actual signed bill text or the governor's press release before entering specific thresholds.",
+      "submitterName": "BEP daily research agent (automated)"
+    }
+  ]
+}
