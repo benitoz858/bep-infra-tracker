@@ -1,0 +1,81 @@
+{
+  "submissions": [
+    {
+      "url": "https://investinglive.com/stocks/ercot-disqualifies-18-texas-data-center-projects-worth-11-gw-in-abbott-ordered-audit",
+      "title": "ERCOT disqualifies 18 Texas data center projects worth 11 GW in Abbott-ordered audit",
+      "publisher": "InvestingLive",
+      "publicationDate": "2026-12-11",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "ERCOT disqualifies 18 Texas data center projects worth 11 GW in Abbott-ordered audit",
+      "note": "SITING RESTRICTION: ERCOT released results (per Texas Tribune, dated Dec 10, 2026) of the grid-interconnection audit Gov. Abbott ordered in August 2026, disqualifying 18 of 362 large-load projects in the first review batch -- reported combined capacity ~11 GW -- from their existing queue position; ~344 projects (~180 GW) stayed eligible. ERCOT did not publicly name the 18 projects, so this cannot be attached to a specific tracked project; it is a grid-connection/queue-eligibility status, NOT a site cancellation -- Construction Review Online reports disqualified projects may still seek connection via a future batch study. The PUCT was scheduled to review ERCOT's findings around Dec 17, 2026; this search could not confirm the outcome of that review. Given how many tracked Texas UNDER_CONSTRUCTION/ANNOUNCED projects sit in ERCOT's queue (Stargate sites, IREN, Crusoe, CoreWeave, etc.), a human should check whether any of them were among the 18. This session's network access could not reach ERCOT's or PUCT's own filings directly (host blocked), so figures are from secondary trade/news reporting that mostly agrees on 18 projects / ~11 GW but varies on exact framing (\"delayed\" vs. \"disqualified\").",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://news.bgov.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit",
+      "title": "CORRECT: Rowan Pauses 400MW Texas Data Center Amid Grid Audit",
+      "publisher": "Bloomberg Government",
+      "publicationDate": "2026-12-11",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "ERCOT's reclassification means Rowan no longer has certainty on when the project can connect to the grid at full capacity",
+      "suggestedProjectName": "Rowan Digital Infrastructure \u2013 Project Stampede (Temple, Texas)",
+      "note": "SITING RESTRICTION / project status: Rowan Digital Infrastructure paused construction on its ~400 MW Temple, TX campus (part of a company-described $4.2B development, intended for lease to an undisclosed major US tech company) after the ERCOT grid-connection audit above reclassified its queue position, per CEO Charley Daitch. Rowan has filed a complaint with the PUCT and says the pause holds until that review concludes. This is a grid-connection/site-power status change, NOT a confirmed cancellation, and NOT IT load -- no energization or capex has been confirmed by the company in sources found. NEW project, not present in the 103-project tracker snapshot (checked by name/location/operator -- no 'Rowan' or 'Temple' entry). Publication date is approximate: multiple outlets covered this in the days around ERCOT's Dec 10 audit release and I could not pin an exact byline date; this session's network access could not reach bgov.com, Bisnow, or the Texas Tribune directly to confirm (host blocked), so treat the date and the $4.2B figure as needing verification.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 400,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "News reporting of company statement describing the paused Temple, TX facility as 400 MW; grid-connection timing now uncertain due to ERCOT audit reclassification, not an energized or confirmed-built figure"
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 4200000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "News reporting describes the project as 'part of a $4.2 billion development'; not confirmed against a primary company filing in this search"
+        }
+      ]
+    },
+    {
+      "url": "https://constructionreviewonline.com/pennsylvania-data-center-pause-halts-15bn-pax-1-build/",
+      "title": "Pennsylvania Data Center Pause Halts $15bn PAX-1 Build",
+      "publisher": "Construction Review Online",
+      "publicationDate": "2026-12-19",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Pennsylvania Data Center Pause Halts $15bn PAX-1 Build",
+      "suggestedProjectName": "PAX-1 (Carlisle Development Partners / PowerHouse, Middlesex Township, Cumberland County, PA)",
+      "note": "SITING RESTRICTION: Cumberland County (PA) Court of Common Pleas Judge Matthew Smith ordered all land development halted at the PAX-1 campus (Carlisle Development Partners, ~700 acres, Middlesex Township) pending a final ruling on a zoning appeal brought by five local families, or further court order. Order reported dated Friday, Dec 18, 2026; this reverses an earlier ruling in which the same judge had declined to stop construction (exact date of that earlier ruling unclear from sources). No hearing is scheduled; the judge is reviewing a ~21,000-page record. The $15B figure is the reported total project value; sources disagree on scale (opponents describe 16 buildings, other reporting describes three campuses of six buildings each), so treat capex/building-count as unconfirmed pending the actual site plan. NEW project, not present in the 103-project tracker snapshot. This session's network access could not reach abc27.com or the Cumberland County court docket directly (host blocked), so this is built from secondary trade-press reporting (Construction Review Online, Baxtel, PennCapital-Star) -- a human should pull the actual court order before recording a firm status.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 15000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Secondary news reporting cites a $15 billion total project value for the PAX-1 campus; basis (confirmed vs. estimated, full build vs. one phase) not verified against a primary filing"
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/loudoun-county-rejects-substation-for-stack-s-144mw-data-center-campus",
+      "title": "Loudoun County Rejects Substation for STACK's 144MW Data Center Campus",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-15",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Loudoun County Rejects Substation for STACK's 144MW Data Center Campus",
+      "suggestedProjectName": "STACK Infrastructure \u2013 Brambleton Campus (Loudoun County, VA)",
+      "note": "SITING RESTRICTION: Loudoun County (VA) Board of Supervisors voted 7-1-1 on Dec 15, 2026 to uphold the Planning Commission's Nov 19 denial (6-0) of NOVEC's 'Deimos' substation meant to power STACK's two-building, 144 MW Brambleton-area campus -- leaving STACK with approved data-center land but no approved grid connection. Supervisor Kristen Umstattd cast the lone no vote; Supervisor Juli Briskman was absent. STACK filed a petition (Dec 16, 2026) in Loudoun County Circuit Court asking the court to compel approval, arguing the Planning Commission permit became final by operation of law; no hearing scheduled yet. This follows a county-wide pause on final votes on data-center/substation applications, and other Loudoun developers have separately sued the county for $344M over similar denials. NEW project, not present in the 103-project tracker snapshot. This session's network access could not reach loudoun.gov or the circuit court filing directly (host blocked), so figures/dates are from Baxtel/CRE Daily secondary reporting -- a human should confirm against the county's Legistar record.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 144,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Trade press describes STACK's Brambleton campus (two 72MW buildings) as 144MW planned capacity pending grid connection; not confirmed by a primary STACK filing or announcement in this search"
+        }
+      ]
+    }
+  ]
+}
