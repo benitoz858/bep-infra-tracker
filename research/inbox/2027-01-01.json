@@ -1,0 +1,104 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422518/0/en/TeraWulf.html",
+      "title": "TeraWulf Delivers 168 MW AI Data Center at Lake Mariner, Increasing Average Annual Run-Rate Lease Revenue to Approximately $500 Million",
+      "publisher": "TeraWulf Inc. (GlobeNewswire)",
+      "publicationDate": "2026-12-16",
+      "sourceType": "COMPANY_ANNOUNCEMENT",
+      "excerpt": "CB-4, a 168 MW data center at Lake Mariner, is now complete and in commercial operation",
+      "projectId": "terawulf-lake-mariner-fluidstack-anthropic",
+      "note": "STATUS CHANGE: CB-4 (168 MW contracted critical IT capacity, four 42 MW data halls) reached commercial operation Dec 16 2026, lifting Lake Mariner campus revenue-generating critical IT capacity to 270 MW. This is IT load (contracted critical IT capacity), not site/generation power. A lease amendment raised CB-4's contracted capacity from 162 MW to 168 MW. Secondary reporting (Baxtel) says commercial operation of all four halls triggers an additional ~$1.2B of Google credit support at the campus - unconfirmed against a primary source. IMPORTANT CAVEAT: WebFetch/curl to all external research hosts, including globenewswire.com, was blocked by this session's network policy, so I could not independently fetch and re-verify the literal press-release sentence; the excerpt above is reconstructed from consistent secondary paraphrases (Baxtel, DatacenterDynamics, SubTel Forum, Finviz, Financial Content) rather than a confirmed verbatim quote. Recommend a human pull the GlobeNewswire release directly before promoting.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 168,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Company press release states 168 MW contracted critical IT capacity for the CB-4 building; reported via secondary aggregation because primary-source fetch was blocked this run"
+        }
+      ]
+    },
+    {
+      "url": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt",
+      "title": "OpenAI's Lordstown Stargate Site Is Down to a 42 MW Pilot, and That Is in Doubt",
+      "publisher": "Baxtel (citing The Wall Street Journal, Dec 12 2026)",
+      "publicationDate": "2026-12-13",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "OpenAI has withdrawn from its Stargate agreement at SoftBank's former GM plant in Lordstown",
+      "projectId": "stargate-lordstown-ohio",
+      "note": "STATUS CHANGE - LEAD FINDING: Per a Dec 12 2026 Wall Street Journal report (paywalled) as relayed by Baxtel, OpenAI has withdrawn from the Stargate Lordstown agreement. The site is now described as a standalone 42 MW pilot building (developer SkyVault) whose zoning permit is disputed and which sits under Lordstown's data-center moratorium (in effect since Jan 2026, extended 180 days in June 2026). Secondary reports say SoftBank sold SkyVault back to its founders and took a ~¥72.5B impairment on the property. Trackers disagree on status label: Baxtel marks it 'In Doubt,' another tracker marks it 'paused.' CAVEAT: this session's network policy blocked WebFetch/curl to the WSJ, Baxtel, and every other external host, so I could not open the WSJ article or even the Baxtel page myself - this finding rests entirely on search-engine synthesis of secondary coverage, not a directly confirmed quote. Given this is a material reversal on a currently UNDER_CONSTRUCTION tracked project, it is the single most important item to human-verify from this run before any status change is made.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 42,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Secondary reporting describes the remaining site scope as a standalone 42 MW pilot building; not independently verified against a primary source"
+        }
+      ]
+    },
+    {
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "title": "Denton City Council approves 90-day moratorium on data centers",
+      "publisher": "Community Impact",
+      "publicationDate": "2026-12-02",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Denton City Council voted 6-0 to approve a 90-day pause on new data center applications",
+      "note": "SITING RESTRICTION: Denton, TX city council approved a 90-day moratorium (vote Dec 1 2026, 6-0) halting acceptance/processing of new data center development applications, building permits, and utility service agreements citywide, to give staff time to draft permanent regulations. Exempts two already-approved projects on city-owned land (Core Scientific, WAHA/Qumulus AI). Texas law allows a single 90-day extension, which could stretch the pause to ~180 days (through ~May 31 2027). No specific tracked BEP project is sited in Denton as far as I could confirm; flagging as a new general-purpose siting restriction rather than tying it to a projectId.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://news.bgov.com/artificial-intelligence/toronto-lawmakers-vote-to-ban-certain-data-centers-for-a-year",
+      "title": "Toronto Lawmakers Vote to Ban Certain Data Centers for a Year",
+      "publisher": "Bloomberg Government",
+      "publicationDate": "2026-12-10",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Toronto lawmakers voted to ban certain data centers for a year",
+      "note": "SITING RESTRICTION: Toronto city council voted (~Dec 10 2026) to impose a one-year ban on certain new data center development within city limits. Exact scope (which zoning districts/size thresholds are covered) is not confirmed in the coverage I could reach - WebFetch to the source was blocked this run, so this rests on search-engine synthesis rather than the full council motion text. No specific tracked project affected; flagging as a new municipal restriction in a market (Ontario, Canada) with rising AI datacenter siting interest.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://www.wcax.com/2026/12/18/plattsburgh-officials-pass-data-center-moratorium/?outputType=amp",
+      "title": "Plattsburgh officials pass data center moratorium",
+      "publisher": "WCAX",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Town officials passed a one-year data center moratorium after a public hearing and vote",
+      "note": "SITING RESTRICTION: Town of Plattsburgh, NY officials passed a one-year moratorium on new data center development (public hearing and vote Dec 17 2026). New York's North Country region has growing AI datacenter siting interest (cf. tracked project TeraWulf Lake Mariner, also in western/northern NY). No specific tracked project is sited in Plattsburgh as far as I could confirm.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://baxtel.com/posts/ercot-delays-texas-batch-zero-grid-study-results-to-october-8-2027",
+      "title": "ERCOT Delays Texas Batch Zero Grid Study Results to October 8, 2027",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-16",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "ERCOT plans to publish its Batch Zero large-load study results on October 8, 2027",
+      "note": "SITING RESTRICTION (utility connection rule): ERCOT's 'Batch Zero' interconnection study - the first cohort under the PUCT-approved (June 18 2026) system-wide large-load (>=75MW) connection process, replacing project-by-project review - has slipped from an original ~Jan 29 2027 target to an Oct 8 2027 publication date, per a Dec 16 2026 ERCOT filing reported by Baxtel/DatacenterDynamics. This is a multi-month grid-connection delay affecting the many Texas AI datacenter projects (several Stargate sites, Crusoe, IREN, CyrusOne, etc.) that rely on ERCOT interconnection, not any single project. Not linked to a projectId for that reason. Could not independently fetch the primary ERCOT filing this run (WebFetch blocked to all external hosts); recommend checking ercot.com's Batch Zero docket directly.",
+      "submitterName": "BEP daily research agent (automated)"
+    },
+    {
+      "url": "https://baxtel.com/news/hyundai-motor-group-signs-7-5b-saemangeum-ai-data-center-investment-agreement",
+      "title": "Hyundai Motor Group Signs $7.5B Saemangeum AI Data Center Investment Agreement",
+      "publisher": "Baxtel",
+      "publicationDate": "2026-12-18",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Hyundai Motor Group raised its planned Saemangeum AI data center investment to about 10 trillion won",
+      "suggestedProjectName": "Hyundai Saemangeum AI Data Center",
+      "note": "NEW PROJECT (>=$1B threshold met): Hyundai Motor Group signed agreements (Dec 18 2026) with the Saemangeum Development and Investment Agency, North Jeolla Province, Gunsan City, and the Korea Rural Community Corporation to build a hyperscale AI data center (via a new entity, HMG AI Data Center) and separate GPU computing-services entity (HMG AI Factory) in the Saemangeum National Industrial Complex, South Korea. Investment raised from an earlier 5.8T-won plan to ~10T won (~$7.4-7.5B); press accounts vary on the exact USD conversion and no Hyundai press release was located, so treat the capex figure as press-reported, not company-confirmed. Paired with a 200 MW solar plant (site/generation power supplying the data center plus other 'AI Valley' facilities - not IT load, and the data-center-only share of that 200MW is unstated). Construction reportedly targeted to start March 2027, with service from 2029. Checked this project is not already in the 103-project tracked list. Could not fetch a primary Hyundai source this run (WebFetch blocked to all external hosts).",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 7400000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Press reports convert a ~10 trillion KRW investment figure to USD; ambiguous whether this covers the data center alone or bleeds into adjacent robotics/hydrogen 'AI Valley' investment at the same site"
+        }
+      ]
+    }
+  ]
+}
