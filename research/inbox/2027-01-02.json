@@ -1,0 +1,144 @@
+{
+  "submissions": [
+    {
+      "url": "https://www.gadgetreview.com/judge-freezes-tax-break-for-oracles-43-billion-michigan-data-center-in-major-legal-setback",
+      "title": "Judge Freezes Tax Break for Oracle's $43 Billion Michigan Data Center in Major Legal Setback",
+      "publisher": "GadgetReview",
+      "publicationDate": "2026-12-29",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "Judge Freezes Tax Break for Oracle's $43 Billion Michigan Data Center in Major Legal Setback",
+      "projectId": "stargate-michigan-saline-township",
+      "note": "SITING RESTRICTION: Ingham County Circuit Court (Judge Rosemarie Aquilina) granted an emergency stay on Dec. 29, 2026, pausing the Michigan State Tax Commission's Dec. 15 certificate for Oracle America Cloud Services LLC's tax abatement at the Saline Township campus, after a neighboring landowner (Kathryn Haushalter) appealed on Dec. 23. Construction itself is NOT halted, only the tax certificate, pending a Jan. 5, 2027 merits hearing in Ingham County Circuit Court. A separate Haushalter suit over township procedure is pending in Washtenaw County Circuit Court. Reported consistently across several secondary outlets (GadgetReview, Neoteo, CloudsPress) citing MLive/local reporting; I could not WebFetch the original article text or court docket this run because outbound WebFetch/curl to non-search hosts was blocked in this session's network policy, so the excerpt above is the article headline rather than a verified body quote -- worth a human double-check against MLive or the Ingham County docket directly.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 43000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Project value as repeatedly cited across press coverage of this tax dispute; not independently verified against a primary filing this run."
+        }
+      ]
+    },
+    {
+      "url": "https://abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040",
+      "title": "NM Supreme Court Temporarily Halts Lea County's $130 Billion Deal With Project Rancho Developers",
+      "publisher": "Albuquerque Journal",
+      "publicationDate": "2026-12-30",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "NM Supreme Court Temporarily Halts Lea County's $130 Billion Deal With Project Rancho Developers",
+      "suggestedProjectName": "Google Project Rancho (Lea County, New Mexico)",
+      "note": "SITING RESTRICTION: New Mexico Supreme Court issued a stay around Dec. 29-30, 2026 freezing the issuance/closing of roughly $130-135B in industrial revenue bonds Lea County approved Nov. 19, 2026 for Google's 'Project Rancho' data center near Hobbs, NM, after the NM Attorney General (Raul Torrez) sued to void the bonds. The stay is described as narrow and procedural -- it blocks the bond transactions, not the project's underlying permits/approvals. Parties must respond to the state's petition by Jan. 5, 2027. This is NOT currently a tracked project in our database; suggest adding as a new entry (status likely ANNOUNCED or PLANNING) once a reviewer confirms site/MW/IT-load details from a primary source. Bond-amount figures are inconsistent across outlets ($130B vs $135B). Could not WebFetch the court order, the county's bond resolution, or Google's own statement this run -- outbound WebFetch/curl to non-search hosts was blocked by this session's network policy, so confirm these figures directly before treating them as solid.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 130000000000,
+          "unit": "USD",
+          "confidenceLevel": "LOW",
+          "methodology": "Bond amount as reported across multiple outlets with inconsistent figures ($130B vs $135B); not verified against the county's own bond resolution."
+        }
+      ]
+    },
+    {
+      "url": "https://americanbazaaronline.com/2026/12/30/nrg-energy-to-build-3-2-billion-texas-plant-for-ai-data-center-495713/",
+      "title": "NRG Energy to Build $3.2 Billion Texas Plant for AI Data Center",
+      "publisher": "American Bazaar",
+      "publicationDate": "2026-12-30",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "NRG Energy to Build $3.2 Billion Texas Plant for AI Data Center",
+      "suggestedProjectName": "NRG Donie Gas Plant / unnamed AI hyperscaler (Donie, Texas)",
+      "note": "NEW PROJECT SIGNAL (power-generation-led, customer unnamed): NRG Energy will develop, own and operate a 1.2 GW natural-gas plant near Donie, Texas under a reported 15-year agreement, supplying about 1 GW to an unnamed 'investment-grade global cloud and AI hyperscaler' data center operation and ~200 MW to the ERCOT grid; NRG's own capex estimate is ~$3.2B; plant targeted operational late 2029. IMPORTANT: the 1.2 GW / 1 GW figures are GENERATION capacity being built to serve the customer, not the customer's own site power draw or IT load -- keep these bases distinct if this becomes a tracked project. Customer identity and the actual data center site/MW/IT-load are undisclosed. One secondary source (Utility Dive, undated in my search) described the deal as only 'aligned on principal commercial terms' rather than fully signed, so the finality of the agreement should be confirmed. Could not WebFetch NRG's press release directly this run -- outbound WebFetch/curl to non-search hosts was blocked by this session's network policy.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 1200,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Generation nameplate capacity of the planned plant per company-sourced press coverage; about 1,000 MW of that is earmarked for the data center customer and ~200 MW for the ERCOT grid per the same reporting."
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 3200000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "NRG's own capex estimate for the generation plant as reported; this is generation capex, not the data center site's own capex."
+        }
+      ]
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+      "title": "Xcel Energy Signs 20-Year, 4,400 MW Power Deal for Hyperscaler",
+      "publisher": "Bloomberg",
+      "publicationDate": "2026-12-31",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "a 20-year electric service agreement with an unnamed hyperscaler backed by approximately 4,400 MW of new generation resources",
+      "suggestedProjectName": "Unnamed Xcel Energy hyperscaler site (customer and location undisclosed)",
+      "note": "NEW PROJECT SIGNAL: Xcel Energy disclosed in an 8-K filed Dec. 31, 2026 a 20-year electric service agreement with an unnamed hyperscale cloud/AI customer, backed by ~4,400 MW of new generation (~3,000 MW company-owned, ~1,400 MW via PPA) and ~$8B of incremental capital investment, with the customer covering incremental service costs over the term. Xcel plans to seek regulatory approval for the generation resources in 2027. Customer name and data center site location are NOT disclosed anywhere in coverage, so this cannot yet be matched to a specific project -- flagging for awareness so a reviewer can watch for the site reveal. Source here is Bloomberg's report of the primary 8-K; I could not WebFetch the filing itself (SEC EDGAR) or Bloomberg's full article text this run because outbound WebFetch/curl to non-search hosts was blocked by this session's network policy -- recommend confirming the exact 8-K language before treating figures as HIGH confidence.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 4400,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "New generation capacity backing the service agreement, as Xcel stated in its 8-K per Bloomberg's report; this is planned generation, not a confirmed site/IT load for any named facility."
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 8000000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Incremental capital investment figure as reported from the company's own filing."
+        }
+      ]
+    },
+    {
+      "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+      "title": "Batch Zero Verification and Audit Report (PUCT Project No. 59142)",
+      "publisher": "ERCOT",
+      "publicationDate": "2026-12-10",
+      "sourceType": "GOVERNMENT_FILING",
+      "excerpt": "ERCOT disqualified 18 large-load projects totaling approximately 11.2 GW; 344 projects totaling approximately 180 GW passed",
+      "note": "SITING RESTRICTION (statewide, Texas/ERCOT -- not attached to one project): Following Gov. Abbott's Aug. 3, 2026 directive pausing new data-center grid approvals pending audit, ERCOT filed its Batch Zero Eligibility Verification and Audit Report with the PUCT on Dec. 10, 2026. Result: 18 large-load projects (~11.2 GW) were DISQUALIFIED for gaps such as site control, equipment orders, customer contracts, or financial security; 344 projects (~180 GW) passed and may proceed toward interconnection study; disqualification is reportedly not necessarily permanent (developers may resubmit in a future batch). ERCOT/press coverage does NOT name the 18 disqualified projects, so this cannot be linked to a specific tracked project. Several of our tracked Texas projects (Crusoe Goodnight, Cipher Black Pearl, Fluidstack Abernathy, IREN Childress, IREN Sweetwater, Stargate Milam County, Stargate Shackelford County, Stargate Dona Ana County, Aligned Project Caprock, QTS-Lancium Hall County, Nscale Barstow, Microsoft Pecos, CyrusOne Freestone) were in ERCOT's interconnection queue and could in principle be among either group -- worth a human checking each against ERCOT's list if developer names surface. NOTE ON TIMING: this filing is from Dec. 10, 2026 (about 3 weeks before today), older than the usual 24-72h window this sweep targets, but I'm flagging it because of its scale and because I found no evidence an earlier daily run already surfaced it, and it could materially affect multiple tracked Texas statuses. Could not open the primary PDF directly this run (WebFetch/curl to ercot.com was blocked by this session's network policy); the figures above are triangulated from several secondary outlets (FourWeekMBA, CryptoBriefing, InvestingLive) that independently agree on the same totals, but the primary document itself should still be read before these numbers are relied on.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 11200,
+          "unit": "MW",
+          "confidenceLevel": "LOW",
+          "methodology": "Aggregate MW of the 18 disqualified projects as reported by multiple secondary outlets summarizing ERCOT's filing; the primary PDF was not directly read this run."
+        }
+      ]
+    },
+    {
+      "url": "https://constructionreviewonline.com/coreweave-to-build-140mw-6-1-billion-ai-data-center-in-ellisville-mississippi/",
+      "title": "CoreWeave to Build 140MW, $6.1 Billion AI Data Center in Ellisville, Mississippi",
+      "publisher": "Construction Review Online",
+      "publicationDate": "2026-12-21",
+      "sourceType": "NEWS_ARTICLE",
+      "excerpt": "CoreWeave to Build 140MW, $6.1 Billion AI Data Center in Ellisville, Mississippi",
+      "suggestedProjectName": "CoreWeave Ellisville (Jones County, Mississippi)",
+      "note": "NEW PROJECT: CoreWeave announced, jointly with the Mississippi governor's office, around Dec. 21, 2026 a $6.1B multiyear phased investment for a 140 MW AI data center at the I-59 South Industrial Site in Jones County (Ellisville), MS. CoreWeave says it will cover the cost of power infrastructure the project needs. CoreWeave also has its own project page for this site (https://www.coreweave.com/ai-data-center-development/ellisville-mississippi), which I treat as the company's primary confirmation even though I could not load its exact text this run. Energization/opening timeline not disclosed in coverage. Whether the 140 MW figure is IT load or site power basis is not specified by secondary sources -- flag for a reviewer to confirm against CoreWeave's own materials. This is ~12 days old (older than the ideal 24-72h window) but is a new, not-yet-tracked, >=100MW/>=$1B project announced by the principal company, so I judged it worth including. Could not WebFetch CoreWeave's page or the governor's release directly this run because outbound WebFetch/curl to non-search hosts was blocked by this session's network policy.",
+      "submitterName": "BEP daily research agent (automated)",
+      "claims": [
+        {
+          "metricType": "POWER_MW",
+          "numericValue": 140,
+          "unit": "MW",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Stated in the company/state joint announcement as reported; IT-load vs. site-power basis not specified in secondary coverage."
+        },
+        {
+          "metricType": "CAPEX_USD",
+          "numericValue": 6100000000,
+          "unit": "USD",
+          "confidenceLevel": "MEDIUM",
+          "methodology": "Multiyear, phased investment figure tied to project milestones, as stated in the company/state announcement."
+        }
+      ]
+    }
+  ]
+}
